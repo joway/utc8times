@@ -4,6 +4,87 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "68706",
+      "title": "酒水免费",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-03-free-drinks.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-02T23:40:03.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68708",
+      "title": "读书小结二十",
+      "link": "https://jubeny.com/2026/12/book-summaries-20/",
+      "rsslink": "https://jubeny.com/feed.xml",
+      "blogname": "渚碧",
+      "createdat": "2026-12-02T15:29:31.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68704",
+      "title": "32 开的小书才是最适合阅读的书",
+      "link": "https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books",
+      "rsslink": "https://huhuhang.com/feed",
+      "blogname": "HUHUHANG",
+      "createdat": "2026-12-02T15:09:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68701",
+      "title": "超越 Coding Agent：重新构建一个持续运转的 Loop 软件工厂",
+      "link": "http://www.phodal.com/blog/software-factory-beyond-coding-agent/",
+      "rsslink": "https://www.phodal.com/blog/feeds/rss/",
+      "blogname": "全栈应用开发:精益实践",
+      "createdat": "2026-12-02T14:25:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68699",
+      "title": "世界即数学，数学即世界",
+      "link": "https://time-friend.com/zh/archive/world-is-math-math-is-world/",
+      "rsslink": "https://time-friend.com/zh/index.xml",
+      "blogname": "Time Friend",
+      "createdat": "2026-12-02T12:00:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68702",
+      "title": "LLMs are prokaryotes: AI slop as the Great Oxidation Event",
+      "link": "https://blog.est.im/2026/stderr-34",
+      "rsslink": "http://feeds.feedburner.com/initiative",
+      "blogname": "Est's Blog",
+      "createdat": "2026-12-02T07:44:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68710",
+      "title": "Markon Review Weekly Express #37",
+      "link": "https://markonreview.com/2026/12/02/markon-review-weekly-express-37/",
+      "rsslink": "https://markonreview.com/rss/",
+      "blogname": "Markon Review",
+      "createdat": "2026-12-02T06:50:48.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68703",
+      "title": "假如没有两次世界大战",
+      "link": "https://blog.est.im/2026/stdin-23",
+      "rsslink": "http://feeds.feedburner.com/initiative",
+      "blogname": "Est's Blog",
+      "createdat": "2026-12-02T05:14:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68709",
+      "title": "白天不懂夜的黑色星期五",
+      "link": "https://jefftay.com/inescapable-system",
+      "rsslink": "https://jefftay.com/index.xml",
+      "blogname": "按钮与磁带",
+      "createdat": "2026-12-02T00:00:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
       "id": "68698",
       "title": "算不出明天",
       "link": "https://www.seis-jun.xyz/blog/2026-12-02-tomorrow-cannot-be-foretold.html",
@@ -11,6 +92,24 @@
       "blogname": "seisamuse",
       "createdat": "2026-12-01T23:40:06.000Z",
       "crawledat": "2026-12-02T01:13:28.801Z"
+    },
+    {
+      "id": "68707",
+      "title": "UCG Fiber等所有A73路由器和网络设备平台可能多数存在极低概率的短暂cpu freeze卡死缺陷",
+      "link": "https://wusiyu.me/ucg-fiber-and-other-a73-router-lack-erratum-858921-may-system-freeze/",
+      "rsslink": "https://wusiyu.me/feed/",
+      "blogname": "WuSiYu Blog",
+      "createdat": "2026-12-01T19:37:06.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68700",
+      "title": "Leios 上主网还差五步：Dijkstra 硬分叉现在走到哪一步",
+      "link": "https://time-friend.com/zh/archive/cardano-dijkstra-hard-fork-progress/",
+      "rsslink": "https://time-friend.com/zh/index.xml",
+      "blogname": "Time Friend",
+      "createdat": "2026-12-01T10:00:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
     },
     {
       "id": "68688",
@@ -76,112 +175,13 @@
       "crawledat": "2026-12-01T05:30:36.402Z"
     },
     {
-      "id": "68673",
-      "title": "把已安装的 Ubuntu 迁移到 Btrfs 子卷布局",
-      "link": "https://www.imaegoo.com/2026/ubuntu-btrfs-subvolume-migration/",
-      "rsslink": "https://www.imaegoo.com/atom.xml",
-      "blogname": "iMaeGoo's Blog",
-      "createdat": "2026-11-30T14:00:00.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68691",
-      "title": "我的代码我做主 - 肘子的 Swift 周报 #164",
-      "link": "https://fatbobman.com/zh/weekly/issue-164/",
-      "rsslink": "https://fatbobman.com/zh/rss.xml",
-      "blogname": "肘子的 Swift 记事本",
-      "createdat": "2026-11-30T14:00:00.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68690",
-      "title": "#1558",
-      "link": "https://ramble.imzh.me/1558/",
-      "rsslink": "https://ramble.imzh.me/index.xml",
-      "blogname": "JZ's Rambles",
-      "createdat": "2026-11-30T13:38:24.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68674",
-      "title": "没人再关灯了",
-      "link": "https://www.iccat.cn/blog/2026/11/30/p-20261130-62b1c2.html",
-      "rsslink": "https://www.iccat.cn/feed",
-      "blogname": "屹铭说",
-      "createdat": "2026-11-30T13:29:09.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68597",
-      "title": "AI 时代，组织该怎么变？三家大厂刚给出三个答案",
-      "link": "https://zxs.io/article/2241",
-      "rsslink": "https://zxs.io/feed",
-      "blogname": "XINDOO的博客",
-      "createdat": "2026-11-30T13:25:09.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68595",
-      "title": "做自己的第一位客户：一人公司的数据治理公开实践",
-      "link": "https://ourai.ws/posts/launching-build-in-public-experiment-as-soho-professional/",
-      "rsslink": "https://ourai.ws/atom.xml",
-      "blogname": "欧雷流",
-      "createdat": "2026-11-30T12:33:35.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68696",
-      "title": "随想录V",
-      "link": "https://www.wsh233.cn/post/随想录v",
-      "rsslink": "https://www.wsh233.cn/feed.xml",
-      "blogname": "WSH",
-      "createdat": "2026-11-30T11:56:53.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68692",
-      "title": "#24徒步看秋的十一月月报",
-      "link": "https://isming.me/2026-11-november-summary/?utm_source=rss",
-      "rsslink": "https://isming.me/index.xml",
-      "blogname": "码农明明桑",
-      "createdat": "2026-11-30T11:52:24.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68588",
-      "title": "软件工厂",
-      "link": "https://blog.lyric.im/p/software-factory",
-      "rsslink": "https://quaily.com/lyric/feed/atom",
-      "blogname": "Lyric",
-      "createdat": "2026-11-30T10:27:17.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68584",
-      "title": "用波段点分清趋势与震荡：Tim Fairweather 的逐根 K 线刻意练习",
-      "link": "https://blog.forecho.com/price-action-swing-points-trend-vs-trading-range.html",
-      "rsslink": "https://blog.forecho.com/atom.xml",
-      "blogname": "forecho 的独立博客",
-      "createdat": "2026-11-30T10:00:00.000Z",
-      "crawledat": "2026-11-30T12:56:47.256Z"
-    },
-    {
-      "id": "68593",
-      "title": "20261127",
-      "link": "https://61.life/2026/1127",
-      "rsslink": "https://61.life/feed.xml",
-      "blogname": "61's life",
-      "createdat": "2026-11-30T09:34:00.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68554",
-      "title": "太阳饼和老婆饼",
-      "link": "https://leimao.github.io/essay/%E5%A4%AA%E9%98%B3%E9%A5%BC%E5%92%8C%E8%80%81%E5%A9%86%E9%A5%BC/",
-      "rsslink": "https://leimao.github.io/atom.xml",
-      "blogname": "Lei Mao's Log Book",
-      "createdat": "2026-11-30T08:00:00.000Z",
-      "crawledat": "2026-11-30T02:25:55.636Z"
+      "id": "68711",
+      "title": "HyperOS 自定义主题-纯黑",
+      "link": "https://elmagnifico.tech/2026/12/01/HyperOS4-Theme/",
+      "rsslink": "http://elmagnifico.tech/feed.xml",
+      "blogname": "elmagnifico",
+      "createdat": "2026-11-30T16:00:00.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
     }
   ]
 }
