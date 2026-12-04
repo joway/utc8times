@@ -4,6 +4,60 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "67947",
+      "title": "两次售后，几番折腾",
+      "link": "https://www.skyue.com/26112323.html",
+      "rsslink": "https://www.skyue.com/feed/",
+      "blogname": "SKYue's Home",
+      "createdat": "2026-11-23T15:41:00.000Z",
+      "crawledat": "2026-11-23T23:23:41.419Z"
+    },
+    {
+      "id": "67934",
+      "title": "三种学习",
+      "link": "https://blog.est.im/2026/stderr-32",
+      "rsslink": "http://feeds.feedburner.com/initiative",
+      "blogname": "Est's Blog",
+      "createdat": "2026-11-23T15:32:00.000Z",
+      "crawledat": "2026-11-23T23:23:41.419Z"
+    },
+    {
+      "id": "67939",
+      "title": "AI 时代，中台软件的大败退",
+      "link": "https://zxs.io/article/2239",
+      "rsslink": "https://zxs.io/feed",
+      "blogname": "XINDOO的博客",
+      "createdat": "2026-11-23T15:31:54.000Z",
+      "crawledat": "2026-11-23T23:23:41.419Z"
+    },
+    {
+      "id": "67946",
+      "title": "荷塘",
+      "link": "https://zhurongshuo.com/posts/2026/11/2301/",
+      "rsslink": "https://zhurongshuo.com/index.xml",
+      "blogname": "祝融说",
+      "createdat": "2026-11-23T15:27:17.000Z",
+      "crawledat": "2026-11-23T23:23:41.419Z"
+    },
+    {
+      "id": "67935",
+      "title": "2025 PISA 和 科举",
+      "link": "https://blog.est.im/2026/stderr-31",
+      "rsslink": "http://feeds.feedburner.com/initiative",
+      "blogname": "Est's Blog",
+      "createdat": "2026-11-23T14:20:00.000Z",
+      "crawledat": "2026-11-23T23:23:41.419Z"
+    },
+    {
+      "id": "67937",
+      "title": "2027年的新数字来了：税档、标准抵扣、HSA、401(k)，一篇看完",
+      "link": "https://chattymoney.com/2027-tax-brackets-401k-limits/",
+      "rsslink": "https://chattymoney.com/feed/",
+      "blogname": "chattymoney(跟我一起来谈钱)",
+      "createdat": "2026-11-23T14:00:00.000Z",
+      "crawledat": "2026-11-23T23:23:41.419Z"
+    },
+    {
       "id": "67957",
       "title": "大众的 macOS，还是开发者的 macOS？ - 肘子的 Swift 周报 #163",
       "link": "https://fatbobman.com/zh/weekly/issue-163/",
@@ -127,60 +181,6 @@
       "rsslink": "https://white-ceiling.bearblog.dev/feed/",
       "blogname": "鵝庵筆記",
       "createdat": "2026-11-23T09:10:30.952Z",
-      "crawledat": "2026-11-25T03:56:37.785Z"
-    },
-    {
-      "id": "68045",
-      "title": "如何制作 AI 短剧？Higgsfield + ChatGPT 实战：从剧本到成片全流程",
-      "link": "https://mingnify.com/zh/blog/p/ai-short-drama-workflow/",
-      "rsslink": "https://mingnify.com/zh/blog/atom.xml",
-      "blogname": "明立非(Mingnify)的博客",
-      "createdat": "2026-11-23T08:00:00.000Z",
-      "crawledat": "2026-11-25T03:56:37.785Z"
-    },
-    {
-      "id": "68464",
-      "title": "命中罪爱",
-      "link": "https://leimao.github.io/essay/%E5%91%BD%E4%B8%AD%E7%BD%AA%E7%88%B1-2025/",
-      "rsslink": "https://leimao.github.io/atom.xml",
-      "blogname": "Lei Mao's Log Book",
-      "createdat": "2026-11-23T08:00:00.000Z",
-      "crawledat": "2026-11-26T20:55:45.426Z"
-    },
-    {
-      "id": "68091",
-      "title": "Agent 评测怎么做：从一次『没人要求』的退款说起",
-      "link": "https://cubxxw.com/zh/ai-agent/posts/agent-eval-from-failures/",
-      "rsslink": "https://cubxxw.com/zh/index.xml",
-      "blogname": "Xinwei's Blog",
-      "createdat": "2026-11-23T06:00:00.000Z",
-      "crawledat": "2026-11-25T03:56:37.785Z"
-    },
-    {
-      "id": "68113",
-      "title": "游戏攻略 | How They Built the Pyramids 0.43 建造顺序、全金产线配比与全 18 成就",
-      "link": "https://warpnav.com/built-the-pyramids-guide",
-      "rsslink": "https://warpnav.com/feed",
-      "blogname": "WarpBlog · WarpNav 曲速导航",
-      "createdat": "2026-11-23T05:50:35.000Z",
-      "crawledat": "2026-11-25T03:56:37.785Z"
-    },
-    {
-      "id": "68114",
-      "title": "C++26 第二次「完工」：契约为何挡下首次 DIS 投票，草案改了什么？",
-      "link": "https://warpnav.com/cpp26-contracts-dis-ballot",
-      "rsslink": "https://warpnav.com/feed",
-      "blogname": "WarpBlog · WarpNav 曲速导航",
-      "createdat": "2026-11-23T05:48:22.000Z",
-      "crawledat": "2026-11-25T03:56:37.785Z"
-    },
-    {
-      "id": "68115",
-      "title": "[Github] fast-anything – 不重写整站，只让 AI 代理把最慢的函数改成 Rust 并实录验收",
-      "link": "https://warpnav.com/fast-anything-rust-hotspot",
-      "rsslink": "https://warpnav.com/feed",
-      "blogname": "WarpBlog · WarpNav 曲速导航",
-      "createdat": "2026-11-23T05:46:24.000Z",
       "crawledat": "2026-11-25T03:56:37.785Z"
     }
   ]
