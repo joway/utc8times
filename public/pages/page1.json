@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "68736",
+      "title": "本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测",
+      "link": "https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html",
+      "rsslink": "https://paugram.com/feed",
+      "blogname": "保罗的小宇宙",
+      "createdat": "2026-12-04T13:06:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68723",
+      "title": "修复 Hugo 博客文章修改日期全被 CI 刷新的问题",
+      "link": "https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/",
+      "rsslink": "http://scottyeung.top/atom.xml",
+      "blogname": "YeungYeah 的乱写地",
+      "createdat": "2026-12-04T11:50:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68739",
+      "title": "风骚律师s03e01",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-04-better-call-saul-s03e01.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-04T11:36:08.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
       "id": "68719",
       "title": "x86的Windows上用QEMU仿真运行银河麒麟V10 SP1 龙芯版",
       "link": "https://blog.xulihang.me/try-kylin-os-loongarch-version-with-qemu",
@@ -11,6 +38,15 @@
       "blogname": "xulihang's blog",
       "createdat": "2026-12-04T08:06:50.000Z",
       "crawledat": "2026-12-04T14:19:22.064Z"
+    },
+    {
+      "id": "68740",
+      "title": "S-net 连续波形下载工具",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-04-snet-waveform-tools.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-04T08:00:01.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
     },
     {
       "id": "68718",
@@ -38,6 +74,51 @@
       "blogname": "seisamuse",
       "createdat": "2026-12-03T23:39:03.000Z",
       "crawledat": "2026-12-04T03:54:02.647Z"
+    },
+    {
+      "id": "68741",
+      "title": "断崖(3)",
+      "link": "https://lenciel.com/2026/12/the-cliff-3/",
+      "rsslink": "https://lenciel.com/feed.xml",
+      "blogname": "@Lenciel",
+      "createdat": "2026-12-03T19:27:38.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68721",
+      "title": "The DeepSeek price trap  / Deepseek价格陷阱",
+      "link": "https://blog.lushuyu.site/646.html",
+      "rsslink": "https://blog.lushuyu.site/feed/",
+      "blogname": "Lu Shuyu",
+      "createdat": "2026-12-03T17:22:10.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68720",
+      "title": "文章组件示例",
+      "link": "https://glumes.com/components/",
+      "rsslink": "https://glumes.com/index.xml",
+      "blogname": "音视频开发进阶",
+      "createdat": "2026-12-03T16:00:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68746",
+      "title": "可能不可能",
+      "link": "https://tianheg.co/posts/possible-impossible/",
+      "rsslink": "https://tianheg.co/index.xml",
+      "blogname": "一大加贝",
+      "createdat": "2026-12-03T16:00:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68744",
+      "title": "再见了，巴菲特老爷爷",
+      "link": "https://chattymoney.com/warren-buffett-1930-2026/",
+      "rsslink": "https://chattymoney.com/feed/",
+      "blogname": "chattymoney(跟我一起来谈钱)",
+      "createdat": "2026-12-03T14:00:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
     },
     {
       "id": "68713",
@@ -85,103 +166,22 @@
       "crawledat": "2026-12-03T01:36:42.465Z"
     },
     {
-      "id": "68708",
-      "title": "读书小结二十",
-      "link": "https://jubeny.com/2026/12/book-summaries-20/",
-      "rsslink": "https://jubeny.com/feed.xml",
-      "blogname": "渚碧",
-      "createdat": "2026-12-02T15:29:31.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
+      "id": "68742",
+      "title": "断崖(2)",
+      "link": "https://lenciel.com/2026/12/the-cliff-2/",
+      "rsslink": "https://lenciel.com/feed.xml",
+      "blogname": "@Lenciel",
+      "createdat": "2026-12-02T20:44:18.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
     },
     {
-      "id": "68704",
-      "title": "32 开的小书才是最适合阅读的书",
-      "link": "https://huhuhang.com/post/thinking/why-i-prefer-pocket-sized-books",
-      "rsslink": "https://huhuhang.com/feed",
-      "blogname": "HUHUHANG",
-      "createdat": "2026-12-02T15:09:00.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68701",
-      "title": "超越 Coding Agent：重新构建一个持续运转的 Loop 软件工厂",
-      "link": "http://www.phodal.com/blog/software-factory-beyond-coding-agent/",
-      "rsslink": "https://www.phodal.com/blog/feeds/rss/",
-      "blogname": "全栈应用开发:精益实践",
-      "createdat": "2026-12-02T14:25:00.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68699",
-      "title": "世界即数学，数学即世界",
-      "link": "https://time-friend.com/zh/archive/world-is-math-math-is-world/",
-      "rsslink": "https://time-friend.com/zh/index.xml",
-      "blogname": "Time Friend",
-      "createdat": "2026-12-02T12:00:00.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68702",
-      "title": "LLMs are prokaryotes: AI slop as the Great Oxidation Event",
-      "link": "https://blog.est.im/2026/stderr-34",
-      "rsslink": "http://feeds.feedburner.com/initiative",
-      "blogname": "Est's Blog",
-      "createdat": "2026-12-02T07:44:00.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68710",
-      "title": "Markon Review Weekly Express #37",
-      "link": "https://markonreview.com/2026/12/02/markon-review-weekly-express-37/",
-      "rsslink": "https://markonreview.com/rss/",
-      "blogname": "Markon Review",
-      "createdat": "2026-12-02T06:50:48.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68703",
-      "title": "假如没有两次世界大战",
-      "link": "https://blog.est.im/2026/stdin-23",
-      "rsslink": "http://feeds.feedburner.com/initiative",
-      "blogname": "Est's Blog",
-      "createdat": "2026-12-02T05:14:00.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68709",
-      "title": "白天不懂夜的黑色星期五",
-      "link": "https://jefftay.com/inescapable-system",
-      "rsslink": "https://jefftay.com/index.xml",
-      "blogname": "按钮与磁带",
-      "createdat": "2026-12-02T00:00:00.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68698",
-      "title": "算不出明天",
-      "link": "https://www.seis-jun.xyz/blog/2026-12-02-tomorrow-cannot-be-foretold.html",
-      "rsslink": "https://www.seis-jun.xyz/atom.xml",
-      "blogname": "seisamuse",
-      "createdat": "2026-12-01T23:40:06.000Z",
-      "crawledat": "2026-12-02T01:13:28.801Z"
-    },
-    {
-      "id": "68707",
-      "title": "UCG Fiber等所有A73路由器和网络设备平台可能多数存在极低概率的短暂cpu freeze卡死缺陷",
-      "link": "https://wusiyu.me/ucg-fiber-and-other-a73-router-lack-erratum-858921-may-system-freeze/",
-      "rsslink": "https://wusiyu.me/feed/",
-      "blogname": "WuSiYu Blog",
-      "createdat": "2026-12-01T19:37:06.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
-    },
-    {
-      "id": "68700",
-      "title": "Leios 上主网还差五步：Dijkstra 硬分叉现在走到哪一步",
-      "link": "https://time-friend.com/zh/archive/cardano-dijkstra-hard-fork-progress/",
-      "rsslink": "https://time-friend.com/zh/index.xml",
-      "blogname": "Time Friend",
-      "createdat": "2026-12-01T10:00:00.000Z",
-      "crawledat": "2026-12-03T01:36:42.465Z"
+      "id": "68737",
+      "title": "10条用好AI的简明实战经验技巧",
+      "link": "https://tumutanzi.com/archives/17663/",
+      "rsslink": "https://tumutanzi.com/feed",
+      "blogname": "土木坛子",
+      "createdat": "2026-12-02T16:00:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
     }
   ]
 }
