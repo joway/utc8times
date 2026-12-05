@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "71108",
+      "title": "Snabbdom Diff：双端比较与节点更新",
+      "link": "https://note.noxussj.top/document/snabbdom/guide/diff",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71109",
+      "title": "Snabbdom h 函数与虚拟节点结构",
+      "link": "https://note.noxussj.top/document/snabbdom/guide/h",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71110",
+      "title": "Snabbdom key 与列表更新",
+      "link": "https://note.noxussj.top/document/snabbdom/guide/key",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71111",
+      "title": "Snabbdom 模块：样式、属性与事件",
+      "link": "https://note.noxussj.top/document/snabbdom/guide/modules",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "71112",
       "title": "Snabbdom patch：初次渲染与更新",
       "link": "https://note.noxussj.top/document/snabbdom/guide/patch",
@@ -142,42 +178,6 @@
       "id": "71127",
       "title": "Vue 2 初始化源码：new Vue 与 $mount",
       "link": "https://note.noxussj.top/document/source-vue2/guide/init",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71128",
-      "title": "Vue 2 源码：异步更新队列与 nextTick 原理",
-      "link": "https://note.noxussj.top/document/source-vue2/guide/nexttick",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71129",
-      "title": "Vue 2 响应式源码：Observer 与 defineReactive",
-      "link": "https://note.noxussj.top/document/source-vue2/guide/reactive",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71130",
-      "title": "Vue 2 虚拟 DOM 与 patch 源码",
-      "link": "https://note.noxussj.top/document/source-vue2/guide/vnode-patch",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71131",
-      "title": "Vue 3 源码阅读与调试环境搭建",
-      "link": "https://note.noxussj.top/document/source-vue3/guide",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",

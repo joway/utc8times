@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "70688",
+      "title": "Express AI 接口：向浏览器返回流式回答",
+      "link": "https://note.noxussj.top/document/ai-sdk/application/express-api",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70689",
+      "title": "MySQL 聊天记录持久化与多轮对话",
+      "link": "https://note.noxussj.top/document/ai-sdk/application/persistence",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70690",
+      "title": "OpenAI SDK Function Calling 工具调用流程",
+      "link": "https://note.noxussj.top/document/ai-sdk/capabilities/function-calling",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70691",
+      "title": "OpenAI SDK 多模态输入：图片与 PDF",
+      "link": "https://note.noxussj.top/document/ai-sdk/capabilities/multimodal",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "70692",
       "title": "OpenAI SDK 结构化输出：JSON Schema 与 Zod",
       "link": "https://note.noxussj.top/document/ai-sdk/capabilities/structured-output",
@@ -142,42 +178,6 @@
       "id": "70707",
       "title": "BFF：用 Node.js 实现接口聚合",
       "link": "https://note.noxussj.top/document/backend-architecture/guide/aggregation",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70708",
-      "title": "Node.js 服务拆分：从单体到多服务",
-      "link": "https://note.noxussj.top/document/backend-architecture/services",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70709",
-      "title": "Nginx 统一 API 入口与服务请求转发",
-      "link": "https://note.noxussj.top/document/backend-architecture/services/api-entry",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70710",
-      "title": "BFF 调用失败处理：超时、404 与 502",
-      "link": "https://note.noxussj.top/document/backend-architecture/services/failure-handling",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70711",
-      "title": "Node.js 服务间 HTTP 通信与订单创建",
-      "link": "https://note.noxussj.top/document/backend-architecture/services/http-collaboration",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",
