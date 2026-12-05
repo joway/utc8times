@@ -4,6 +4,114 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "71136",
+      "title": "Vue 3 ref 与 computed 源码：包装、缓存与懒计算",
+      "link": "https://note.noxussj.top/document/source-vue3/guide/ref-computed",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71137",
+      "title": "Vue 3 调度器源码：批量更新与 nextTick",
+      "link": "https://note.noxussj.top/document/source-vue3/guide/scheduler-nexttick",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71138",
+      "title": "Vue 3 patch 源码：VNode、PatchFlag 与 Block",
+      "link": "https://note.noxussj.top/document/source-vue3/guide/vnode-patch",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71139",
+      "title": "Three.js 基础入门与第一个三维场景",
+      "link": "https://note.noxussj.top/document/threejs/basics",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71140",
+      "title": "Three.js：相机与视角控制",
+      "link": "https://note.noxussj.top/document/threejs/basics/camera-controls",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71141",
+      "title": "Three.js：物体的变换与坐标系",
+      "link": "https://note.noxussj.top/document/threejs/basics/transform",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71142",
+      "title": "Three.js：渲染器配置与性能基础",
+      "link": "https://note.noxussj.top/document/threejs/engineering/renderer-performance",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71143",
+      "title": "Three.js：动画循环与模型动画",
+      "link": "https://note.noxussj.top/document/threejs/model-interaction/animation-loop",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71144",
+      "title": "Three.js：glTF 与 GLB 模型加载",
+      "link": "https://note.noxussj.top/document/threejs/model-interaction/model-loading",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71145",
+      "title": "Three.js：Raycaster 与对象交互",
+      "link": "https://note.noxussj.top/document/threejs/model-interaction/raycast-interaction",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71146",
+      "title": "Three.js：Geometry 与 Mesh",
+      "link": "https://note.noxussj.top/document/threejs/scene/geometry",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71147",
+      "title": "Three.js：材质、颜色与灯光",
+      "link": "https://note.noxussj.top/document/threejs/scene/material-light",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "71148",
       "title": "Three.js：场景树与对象管理",
       "link": "https://note.noxussj.top/document/threejs/scene/scene-graph",
@@ -70,114 +178,6 @@
       "id": "71155",
       "title": "TypeScript：第三方库类型支持与声明",
       "link": "https://note.noxussj.top/document/typescript/guide/declare",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71156",
-      "title": "TypeScript：泛型与类型复用",
-      "link": "https://note.noxussj.top/document/typescript/guide/generic",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71157",
-      "title": "Vercel 简介与快速上手",
-      "link": "https://note.noxussj.top/document/vercel/guide",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71158",
-      "title": "使用 Vercel CLI 部署",
-      "link": "https://note.noxussj.top/document/vercel/guide/cli",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71159",
-      "title": "Vercel：自定义域名与 HTTPS",
-      "link": "https://note.noxussj.top/document/vercel/guide/domain",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71160",
-      "title": "Vercel：预览部署与版本回滚",
-      "link": "https://note.noxussj.top/document/vercel/guide/preview",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71161",
-      "title": "Vercel：Serverless Functions 入门",
-      "link": "https://note.noxussj.top/document/vercel/guide/serverless",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71162",
-      "title": "Vercel：项目设置与环境变量",
-      "link": "https://note.noxussj.top/document/vercel/guide/settings",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71163",
-      "title": "vercel.json 常用配置",
-      "link": "https://note.noxussj.top/document/vercel/guide/vercel-json",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71164",
-      "title": "Vite 简介与安装",
-      "link": "https://note.noxussj.top/document/vite/guide",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71165",
-      "title": "Vite 构建与部署",
-      "link": "https://note.noxussj.top/document/vite/guide/build-deploy",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71166",
-      "title": "Vite 基础配置",
-      "link": "https://note.noxussj.top/document/vite/guide/config",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71167",
-      "title": "Vite 环境变量与模式",
-      "link": "https://note.noxussj.top/document/vite/guide/env",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",

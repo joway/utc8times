@@ -4,6 +4,96 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "68698",
+      "title": "算不出明天",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-02-tomorrow-cannot-be-foretold.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-01T23:40:06.000Z",
+      "crawledat": "2026-12-02T01:13:28.801Z"
+    },
+    {
+      "id": "69900",
+      "title": "Claude 编码账单为何多付 23%？5 分钟缓存卡在暂停上",
+      "link": "https://anymesgs.com/article/claude-cache-ttl-billing/",
+      "rsslink": "https://anymesgs.com/rss.xml",
+      "blogname": "听说了吗？· AI 解读站",
+      "createdat": "2026-12-01T22:44:27.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "68707",
+      "title": "UCG Fiber等所有A73路由器和网络设备平台可能多数存在极低概率的短暂cpu freeze卡死缺陷",
+      "link": "https://wusiyu.me/ucg-fiber-and-other-a73-router-lack-erratum-858921-may-system-freeze/",
+      "rsslink": "https://wusiyu.me/feed/",
+      "blogname": "WuSiYu Blog",
+      "createdat": "2026-12-01T19:37:06.000Z",
+      "crawledat": "2026-12-03T01:36:42.465Z"
+    },
+    {
+      "id": "68743",
+      "title": "断崖(1)",
+      "link": "https://lenciel.com/2026/12/the-cliff-1/",
+      "rsslink": "https://lenciel.com/feed.xml",
+      "blogname": "@Lenciel",
+      "createdat": "2026-12-01T18:47:38.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "69956",
+      "title": "Issue 261201 · OpenAI Sues Apple: Trade Secret Theft and Blocked Suppliers",
+      "link": "https://surfing.salty.vip/posts/20261201-261201-openai",
+      "rsslink": "https://surfing.salty.vip/rss.xml",
+      "blogname": "Surfing（Robin Min）",
+      "createdat": "2026-12-01T17:54:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "68724",
+      "title": "Toots 446 2026 Nov.15 - Nov.21",
+      "link": "https://z.arlmy.me/posts/MastodonArchives/2026/MastodonTootsArchives_20261121/",
+      "rsslink": "http://z.arlmy.me/atom.xml",
+      "blogname": "素生",
+      "createdat": "2026-12-01T16:07:27.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "69530",
+      "title": "FooCloud 不是 NFS",
+      "link": "http://afoo.me/posts/2026-12-02-foocloud-is-NOT-NFS.html",
+      "rsslink": "https://afoo.me/feeds.xml",
+      "blogname": "福强说 一个架构士的思考与沉淀",
+      "createdat": "2026-12-01T16:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69633",
+      "title": "如何管理一个 Agent 舰队",
+      "link": "https://wener.me/story/how-to-manage-an-agent-fleet",
+      "rsslink": "https://wener.me/story/rss.xml",
+      "blogname": "Wener's Live & Life",
+      "createdat": "2026-12-01T16:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69555",
+      "title": "圣寿寺：偷个大足不要钱的晚秋",
+      "link": "https://macin.org/2026/12/01/da-zu-sheng-shou-si/",
+      "rsslink": "https://www.macin.org/atom.xml",
+      "blogname": "Macin",
+      "createdat": "2026-12-01T15:28:20.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "68722",
+      "title": "Serving DeepSeek, Ascend now rivals NVL72 on cost / 推理 DeepSeek，昇腾的性价比已能和 NVL72 掰手腕",
+      "link": "https://blog.lushuyu.site/641.html",
+      "rsslink": "https://blog.lushuyu.site/feed/",
+      "blogname": "Lu Shuyu",
+      "createdat": "2026-12-01T15:02:56.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
       "id": "69545",
       "title": "2026年12月JR站台推人事件",
       "link": "https://springwood.me/JR-accident-2026-12/",
@@ -91,96 +181,6 @@
       "rsslink": "https://stometa.dev/index.xml",
       "blogname": "Stometa",
       "createdat": "2026-12-01T12:26:23.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71468",
-      "title": "翻了一周 token 日志，Claude 的大头花在重读上",
-      "link": "https://stometa.dev/posts/token-diagnosis-auto-compact",
-      "rsslink": "https://stometa.dev/index.xml",
-      "blogname": "Stometa",
-      "createdat": "2026-12-01T12:11:49.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70024",
-      "title": "Clash 连上却打不开？Mihomo 排障指南（2026）：8 类症状对症排查",
-      "link": "https://aikits.cc/clash-troubleshooting/",
-      "rsslink": "https://aikits.cc/rss.xml",
-      "blogname": "AI 冲浪指南",
-      "createdat": "2026-12-01T12:00:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69559",
-      "title": "从韩国满分考生作弊，到 AI 代理生成博客文章，「博客圈子」的游戏还有公平吗？",
-      "link": "https://www.suiyan.cc/blog/20261201192859",
-      "rsslink": "https://suiyan.cc/rss.xml",
-      "blogname": "碎言博客",
-      "createdat": "2026-12-01T11:28:59.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69902",
-      "title": "Apple把新闻报道接进Siri，答案入口开始分流",
-      "link": "https://anymesgs.com/article/apple-siri-ai-news-partnerships/",
-      "rsslink": "https://anymesgs.com/rss.xml",
-      "blogname": "听说了吗？· AI 解读站",
-      "createdat": "2026-12-01T10:46:31.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69556",
-      "title": "轻量 Claude Code 多账号切换方案",
-      "link": "https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/",
-      "rsslink": "https://blog.dejavu.moe/index.xml",
-      "blogname": "Dejavu's Blog",
-      "createdat": "2026-12-01T10:43:10.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69988",
-      "title": "ImageFree 免费用 Z-Image-Turbo 生图：无需注册、不限量，方形 1024×1024 直出 PNG",
-      "link": "https://vpslu.com/yangmao/imagefree-z-image-turbo-free.html",
-      "rsslink": "https://vpslu.com/feed.xml",
-      "blogname": "VPS录",
-      "createdat": "2026-12-01T10:29:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69989",
-      "title": "GitHub Copilot 免费档：每月 2,000 次补全，免绑卡，Haiku 4.5 与 GPT-5 mini 也能用",
-      "link": "https://vpslu.com/yangmao/github-copilot-free-2000-completions.html",
-      "rsslink": "https://vpslu.com/feed.xml",
-      "blogname": "VPS录",
-      "createdat": "2026-12-01T10:29:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69544",
-      "title": "将武大 MAAS 发的鸡蛋添加到 Magpie",
-      "link": "https://www.miaoer.net/posts/blog/magpie-whu-maas",
-      "rsslink": "https://www.miaoer.net/feed",
-      "blogname": "喵二の小博客",
-      "createdat": "2026-12-01T10:19:52.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69891",
-      "title": "我试了试极搜 JISOU：用中文搜索 Telegram 群组、频道和资源",
-      "link": "https://www.shuijingwanwq.com/2026/12/01/28097/",
-      "rsslink": "https://www.shuijingwanwq.com/feed/",
-      "blogname": "永夜",
-      "createdat": "2026-12-01T10:13:35.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69990",
-      "title": "2026年12月免费VPS大全：最高2核12G、部分免绑卡，AWS最高送200美元",
-      "link": "https://vpslu.com/yangmao/free-vps-roundup-2026-12.html",
-      "rsslink": "https://vpslu.com/feed.xml",
-      "blogname": "VPS录",
-      "createdat": "2026-12-01T10:05:00.000Z",
       "crawledat": "2026-12-05T06:03:18.033Z"
     }
   ]

@@ -4,6 +4,114 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "71421",
+      "title": "One Brain, Many Agents: A Reviewed Memory Shared by Claude Code and Codex",
+      "link": "https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html",
+      "rsslink": "https://mm7382.github.io/pec-ai-agent-training/journal-feed.xml",
+      "blogname": "未來實驗室 · Michael 的 AI 創作與未來日記",
+      "createdat": "2026-12-01T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71422",
+      "title": "Where the Tokens Actually Go: Measuring a Claude Code Session",
+      "link": "https://mm7382.github.io/pec-ai-agent-training/journal-where-the-tokens-go.html",
+      "rsslink": "https://mm7382.github.io/pec-ai-agent-training/journal-feed.xml",
+      "blogname": "未來實驗室 · Michael 的 AI 創作與未來日記",
+      "createdat": "2026-12-01T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71492",
+      "title": "Claude 登上 Apple Watch 了：抬腕就能说话，OpenAI 这次慢了一步",
+      "link": "https://yggf.net/claude-apple-watch-app/",
+      "rsslink": "https://yggf.net/index.xml",
+      "blogname": "一个果粉",
+      "createdat": "2026-12-01T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "72630",
+      "title": "使用 Anubis 拦截 AI 爬虫",
+      "link": "https://www.himiku.com/archives/anubis.html",
+      "rsslink": "https://www.himiku.com/feed",
+      "blogname": "初之音",
+      "createdat": "2026-12-01T00:00:00.000Z",
+      "crawledat": "2026-12-05T23:50:11.910Z"
+    },
+    {
+      "id": "68591",
+      "title": "负重前行",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-01-carry-the-weight.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-11-30T23:40:42.000Z",
+      "crawledat": "2026-12-01T05:30:36.402Z"
+    },
+    {
+      "id": "69992",
+      "title": "DatabaseMart Lite Linux VPS 三年 $35.64：Cyber Monday $0.99/月，续费同价",
+      "link": "https://vpslu.com/yangmao/databasemart-lite-cyber-monday-099.html",
+      "rsslink": "https://vpslu.com/feed.xml",
+      "blogname": "VPS录",
+      "createdat": "2026-11-30T22:54:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69903",
+      "title": "Claude Projects 进入团队测试：一个项目，后台并行开工",
+      "link": "https://anymesgs.com/article/claude-projects-team-enterprise-beta/",
+      "rsslink": "https://anymesgs.com/rss.xml",
+      "blogname": "听说了吗？· AI 解读站",
+      "createdat": "2026-11-30T22:40:23.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69957",
+      "title": "Issue 261130 · OpenAI Sues Apple in California, Alleging Trade Secret Theft",
+      "link": "https://surfing.salty.vip/posts/20261130-261130-openai",
+      "rsslink": "https://surfing.salty.vip/rss.xml",
+      "blogname": "Surfing（Robin Min）",
+      "createdat": "2026-11-30T21:01:10.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69746",
+      "title": "拆解注意力机制：Q、K、V 到底在做什么",
+      "link": "https://jaketao.com/transformer-attention-qkv",
+      "rsslink": "https://jaketao.com/feed/",
+      "blogname": "Jake Blog",
+      "createdat": "2026-11-30T20:58:22.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69747",
+      "title": "为什么加了索引，SQL 反而更慢：一份按「代价」而不是「有没有」来判断的清单",
+      "link": "https://jaketao.com/12209",
+      "rsslink": "https://jaketao.com/feed/",
+      "blogname": "Jake Blog",
+      "createdat": "2026-11-30T20:46:28.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69969",
+      "title": "WorkBuddy and TokenHub - When AI Office Is Worth Paying For",
+      "link": "https://zhuzihan.com/sop/ads/tencent-workbuddy.html",
+      "rsslink": "https://zhuzihan.com/feed.rss",
+      "blogname": "SIMON BLOG",
+      "createdat": "2026-11-30T20:30:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69773",
+      "title": "Anthropic 工程师的 24 分钟 Claude Code 教程，哪些功能最容易被忽略？",
+      "link": "https://yangxuan.ai/claude-code-plan-memory-and-verification/",
+      "rsslink": "https://yangxuan.ai/feed/",
+      "blogname": "杨轩的博客:AI×投资实盘记录",
+      "createdat": "2026-11-30T20:03:22.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "68586",
       "title": "盐酸度洛西汀",
       "link": "https://daimajia.com/2026/12/01/%e7%9b%90%e9%85%b8%e5%ba%a6%e6%b4%9b%e8%a5%bf%e6%b1%80/",
@@ -74,114 +182,6 @@
       "blogname": "Peter267",
       "createdat": "2026-11-30T15:59:00.000Z",
       "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71258",
-      "title": "博客二周年，兼谈：创作的“灵魂”",
-      "link": "https://blog.neoluminos.net/2026/11/30/2nd-Anniversary/",
-      "rsslink": "https://blog.neoluminos.net/atom.xml",
-      "blogname": "Neoluminos",
-      "createdat": "2026-11-30T15:40:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69547",
-      "title": "昨天我过生日",
-      "link": "https://www.skyue.com/26113023.html",
-      "rsslink": "https://www.skyue.com/feed/",
-      "blogname": "SKYue's Home",
-      "createdat": "2026-11-30T15:14:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69732",
-      "title": "寫作的動機",
-      "link": "https://blog.supergrey.uk/motivation-of-writing/",
-      "rsslink": "https://supergrey.bearblog.dev/rss/",
-      "blogname": "SuperGrey的笔记本",
-      "createdat": "2026-11-30T15:06:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69838",
-      "title": "用错地方的小聪明",
-      "link": "https://blog.solazy.me/20261130/",
-      "rsslink": "https://blog.solazy.me/feed/",
-      "blogname": "solazy",
-      "createdat": "2026-11-30T15:00:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "68673",
-      "title": "把已安装的 Ubuntu 迁移到 Btrfs 子卷布局",
-      "link": "https://www.imaegoo.com/2026/ubuntu-btrfs-subvolume-migration/",
-      "rsslink": "https://www.imaegoo.com/atom.xml",
-      "blogname": "iMaeGoo's Blog",
-      "createdat": "2026-11-30T14:00:00.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68691",
-      "title": "我的代码我做主 - 肘子的 Swift 周报 #164",
-      "link": "https://fatbobman.com/zh/weekly/issue-164/",
-      "rsslink": "https://fatbobman.com/zh/rss.xml",
-      "blogname": "肘子的 Swift 记事本",
-      "createdat": "2026-11-30T14:00:00.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68690",
-      "title": "#1558",
-      "link": "https://ramble.imzh.me/1558/",
-      "rsslink": "https://ramble.imzh.me/index.xml",
-      "blogname": "JZ's Rambles",
-      "createdat": "2026-11-30T13:38:24.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68674",
-      "title": "没人再关灯了",
-      "link": "https://www.iccat.cn/blog/2026/11/30/p-20261130-62b1c2.html",
-      "rsslink": "https://www.iccat.cn/feed",
-      "blogname": "屹铭说",
-      "createdat": "2026-11-30T13:29:09.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "68597",
-      "title": "AI 时代，组织该怎么变？三家大厂刚给出三个答案",
-      "link": "https://zxs.io/article/2241",
-      "rsslink": "https://zxs.io/feed",
-      "blogname": "XINDOO的博客",
-      "createdat": "2026-11-30T13:25:09.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
-    },
-    {
-      "id": "70636",
-      "title": "金秋果园，硕果待摘",
-      "link": "https://www.honglonglong.com/album/136",
-      "rsslink": "https://www.honglonglong.com/rss.xml",
-      "blogname": "轰隆隆小站",
-      "createdat": "2026-11-30T12:56:30.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70637",
-      "title": "待摘的苹果",
-      "link": "https://www.honglonglong.com/album/135",
-      "rsslink": "https://www.honglonglong.com/rss.xml",
-      "blogname": "轰隆隆小站",
-      "createdat": "2026-11-30T12:47:39.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "68595",
-      "title": "做自己的第一位客户：一人公司的数据治理公开实践",
-      "link": "https://ourai.ws/posts/launching-build-in-public-experiment-as-soho-professional/",
-      "rsslink": "https://ourai.ws/atom.xml",
-      "blogname": "欧雷流",
-      "createdat": "2026-11-30T12:33:35.000Z",
-      "crawledat": "2026-12-01T05:30:36.402Z"
     }
   ]
 }

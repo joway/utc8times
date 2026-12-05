@@ -4,6 +4,78 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "69734",
+      "title": "招商银行万事达人民币借记卡实办：学生怎么领卡，Google Pay 能不能绑？",
+      "link": "https://xingwangzhe.fun/posts/cmb-mastercard-debit-card-google-pay/",
+      "rsslink": "https://xingwangzhe.fun/rss.xml",
+      "blogname": "姓王者的博客",
+      "createdat": "2026-12-04T13:17:17.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "68736",
+      "title": "本地 AMD 显卡部署 vLLM 复盘：从 Ubuntu 到并发压测",
+      "link": "https://paugram.com/tech/local-amd-gpu-vllm-review-from-ubuntu-to-testing.html",
+      "rsslink": "https://paugram.com/feed",
+      "blogname": "保罗的小宇宙",
+      "createdat": "2026-12-04T13:06:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68723",
+      "title": "修复 Hugo 博客文章修改日期全被 CI 刷新的问题",
+      "link": "https://scottyeung.top/2026/fix-hugo-lastmod-in-ci/",
+      "rsslink": "http://scottyeung.top/atom.xml",
+      "blogname": "YeungYeah 的乱写地",
+      "createdat": "2026-12-04T11:50:00.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "68739",
+      "title": "风骚律师s03e01",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-04-better-call-saul-s03e01.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-04T11:36:08.000Z",
+      "crawledat": "2026-12-04T22:18:36.507Z"
+    },
+    {
+      "id": "69625",
+      "title": "Linux如何优先IPv4避免IPv6不稳定影响网络栈",
+      "link": "https://localfreedom.pages.dev/p/linux%E5%A6%82%E4%BD%95%E4%BC%98%E5%85%88ipv4%E9%81%BF%E5%85%8Dipv6%E4%B8%8D%E7%A8%B3%E5%AE%9A%E5%BD%B1%E5%93%8D%E7%BD%91%E7%BB%9C%E6%A0%88/",
+      "rsslink": "https://localfreedom.pages.dev/index.xml",
+      "blogname": "局域自由",
+      "createdat": "2026-12-04T11:24:05.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69896",
+      "title": "摘要笔记保住记忆准确率，单次上下文缩到全历史的 0.7%",
+      "link": "https://anymesgs.com/article/agent-memory-summary-notes/",
+      "rsslink": "https://anymesgs.com/rss.xml",
+      "blogname": "听说了吗？· AI 解读站",
+      "createdat": "2026-12-04T10:42:33.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69528",
+      "title": "我用Gemini开发了FoliaMD后卸载了Obsidian和VSCode",
+      "link": "https://mianao.info/gemini-foliamd-uninstall-vscode-obsidian/",
+      "rsslink": "https://mianao.info/atom.xml",
+      "blogname": "不吐不快",
+      "createdat": "2026-12-04T10:10:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71462",
+      "title": "Claude Code Auto Approve 实测：2.1.336 权限模式与钩子边界",
+      "link": "https://stometa.dev/posts/claude-code-auto-approve",
+      "rsslink": "https://stometa.dev/index.xml",
+      "blogname": "Stometa",
+      "createdat": "2026-12-04T10:04:56.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "71463",
       "title": "Claude Code Cost Explorer 实测：/usage 与 ccusage 拆账",
       "link": "https://stometa.dev/posts/claude-code-cost-explorer",
@@ -109,78 +181,6 @@
       "rsslink": "https://www.shuijingwanwq.com/feed/",
       "blogname": "永夜",
       "createdat": "2026-12-04T07:27:30.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69794",
-      "title": "VisionPsy2 490M 与 850M 深度研究：端侧 AI 私人助理、中文 OCR 与数据隐私",
-      "link": "https://www.xbstack.com/ai/visionpsy-on-device-ai/",
-      "rsslink": "https://www.xbstack.com/rss.xml",
-      "blogname": "XBSTACK",
-      "createdat": "2026-12-04T06:51:48.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71465",
-      "title": "从 strawberry 到 300 米修车厂：怎么向 AI 提对问题",
-      "link": "https://stometa.dev/posts/ask-ai-good-questions",
-      "rsslink": "https://stometa.dev/index.xml",
-      "blogname": "Stometa",
-      "createdat": "2026-12-04T06:40:18.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "68718",
-      "title": "深度思考的框架",
-      "link": "https://blog.devtang.com/2026/12/04/deep-thinking-steps/",
-      "rsslink": "https://blog.devtang.com/atom.xml",
-      "blogname": "唐巧的博客",
-      "createdat": "2026-12-04T04:35:13.000Z",
-      "crawledat": "2026-12-04T14:19:22.064Z"
-    },
-    {
-      "id": "69749",
-      "title": "摄影习作: 秋影斑斓",
-      "link": "https://fengcblog.880200.xyz/article/000369/.html",
-      "rsslink": "https://rssweball.top/feed/afaf2a3c-e11a-4783-a358-9e2d20d76a69.xml",
-      "blogname": "fengc's Blog",
-      "createdat": "2026-12-04T03:44:49.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69830",
-      "title": "WordPress 建站教程：用 WP PANEL 从 VPS 到 HTTPS 上线",
-      "link": "https://blog.naibabiji.com/tutorial/wp-panel-vps-ssl.html",
-      "rsslink": "https://blog.naibabiji.com/feed",
-      "blogname": "奶爸建站笔记",
-      "createdat": "2026-12-04T02:55:06.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70052",
-      "title": "🎞️影史百佳电影综合评分榜",
-      "link": "https://xn--9myv52d.xn--udsye.art/#/%E6%B5%B7%E5%BA%95%E5%AE%9D%E8%97%8F/%E6%96%87%E5%AD%97%E7%A9%BA%E9%97%B4/%F0%9F%8E%9E%EF%B8%8F%E5%BD%B1%E5%8F%B2%E7%99%BE%E4%BD%B3%E7%94%B5%E5%BD%B1%E7%BB%BC%E5%90%88%E8%AF%84%E5%88%86%E6%A6%9C.md",
-      "rsslink": "https://xn--9myv52d.xn--udsye.art/feed.xml",
-      "blogname": "GallantTarry",
-      "createdat": "2026-12-04T02:42:17.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69982",
-      "title": "RakSmart 年末活动核实：VPS 月付 $3.99 起，年付 $49.90 起，续费同价",
-      "link": "https://vpslu.com/yangmao/raksmart-yearend-2026-12.html",
-      "rsslink": "https://vpslu.com/feed.xml",
-      "blogname": "VPS录",
-      "createdat": "2026-12-04T02:41:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69628",
-      "title": "#1565",
-      "link": "https://ramble.imzh.me/1565/",
-      "rsslink": "https://ramble.imzh.me/index.xml",
-      "blogname": "JZ's Rambles",
-      "createdat": "2026-12-04T02:32:39.000Z",
       "crawledat": "2026-12-05T06:03:18.033Z"
     }
   ]

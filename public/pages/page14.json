@@ -4,6 +4,96 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "71468",
+      "title": "翻了一周 token 日志，Claude 的大头花在重读上",
+      "link": "https://stometa.dev/posts/token-diagnosis-auto-compact",
+      "rsslink": "https://stometa.dev/index.xml",
+      "blogname": "Stometa",
+      "createdat": "2026-12-01T12:11:49.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70024",
+      "title": "Clash 连上却打不开？Mihomo 排障指南（2026）：8 类症状对症排查",
+      "link": "https://aikits.cc/clash-troubleshooting/",
+      "rsslink": "https://aikits.cc/rss.xml",
+      "blogname": "AI 冲浪指南",
+      "createdat": "2026-12-01T12:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69559",
+      "title": "从韩国满分考生作弊，到 AI 代理生成博客文章，「博客圈子」的游戏还有公平吗？",
+      "link": "https://www.suiyan.cc/blog/20261201192859",
+      "rsslink": "https://suiyan.cc/rss.xml",
+      "blogname": "碎言博客",
+      "createdat": "2026-12-01T11:28:59.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69902",
+      "title": "Apple把新闻报道接进Siri，答案入口开始分流",
+      "link": "https://anymesgs.com/article/apple-siri-ai-news-partnerships/",
+      "rsslink": "https://anymesgs.com/rss.xml",
+      "blogname": "听说了吗？· AI 解读站",
+      "createdat": "2026-12-01T10:46:31.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69556",
+      "title": "轻量 Claude Code 多账号切换方案",
+      "link": "https://blog.dejavu.moe/posts/claude-multi-account-switching-solution/",
+      "rsslink": "https://blog.dejavu.moe/index.xml",
+      "blogname": "Dejavu's Blog",
+      "createdat": "2026-12-01T10:43:10.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69988",
+      "title": "ImageFree 免费用 Z-Image-Turbo 生图：无需注册、不限量，方形 1024×1024 直出 PNG",
+      "link": "https://vpslu.com/yangmao/imagefree-z-image-turbo-free.html",
+      "rsslink": "https://vpslu.com/feed.xml",
+      "blogname": "VPS录",
+      "createdat": "2026-12-01T10:29:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69989",
+      "title": "GitHub Copilot 免费档：每月 2,000 次补全，免绑卡，Haiku 4.5 与 GPT-5 mini 也能用",
+      "link": "https://vpslu.com/yangmao/github-copilot-free-2000-completions.html",
+      "rsslink": "https://vpslu.com/feed.xml",
+      "blogname": "VPS录",
+      "createdat": "2026-12-01T10:29:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69544",
+      "title": "将武大 MAAS 发的鸡蛋添加到 Magpie",
+      "link": "https://www.miaoer.net/posts/blog/magpie-whu-maas",
+      "rsslink": "https://www.miaoer.net/feed",
+      "blogname": "喵二の小博客",
+      "createdat": "2026-12-01T10:19:52.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69891",
+      "title": "我试了试极搜 JISOU：用中文搜索 Telegram 群组、频道和资源",
+      "link": "https://www.shuijingwanwq.com/2026/12/01/28097/",
+      "rsslink": "https://www.shuijingwanwq.com/feed/",
+      "blogname": "永夜",
+      "createdat": "2026-12-01T10:13:35.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69990",
+      "title": "2026年12月免费VPS大全：最高2核12G、部分免绑卡，AWS最高送200美元",
+      "link": "https://vpslu.com/yangmao/free-vps-roundup-2026-12.html",
+      "rsslink": "https://vpslu.com/feed.xml",
+      "blogname": "VPS录",
+      "createdat": "2026-12-01T10:05:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "68700",
       "title": "Leios 上主网还差五步：Dijkstra 硬分叉现在走到哪一步",
       "link": "https://time-friend.com/zh/archive/cardano-dijkstra-hard-fork-progress/",
@@ -91,96 +181,6 @@
       "rsslink": "https://www.dot1q.cn/feed.xml",
       "blogname": "坐看云起时 · GitHub 开源情报局",
       "createdat": "2026-12-01T08:10:04.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70308",
-      "title": "vphone-cli：在 Apple Silicon Mac 上运行虚拟 iPhone (17137 Star)",
-      "link": "https://www.dot1q.cn/post/165",
-      "rsslink": "https://www.dot1q.cn/feed.xml",
-      "blogname": "坐看云起时 · GitHub 开源情报局",
-      "createdat": "2026-12-01T08:09:59.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70309",
-      "title": "BeefTV：AI 原生视频创作工作台开源版 (2733 Star)",
-      "link": "https://www.dot1q.cn/post/164",
-      "rsslink": "https://www.dot1q.cn/feed.xml",
-      "blogname": "坐看云起时 · GitHub 开源情报局",
-      "createdat": "2026-12-01T08:09:55.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70310",
-      "title": "汽水音乐自动看广告工具：自动领免费听歌时长 (79 Star)",
-      "link": "https://www.dot1q.cn/post/163",
-      "rsslink": "https://www.dot1q.cn/feed.xml",
-      "blogname": "坐看云起时 · GitHub 开源情报局",
-      "createdat": "2026-12-01T08:09:52.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70311",
-      "title": "TelemetryCleaner：免 Root 清理安卓预装隐私收集模块 (4761 Star)",
-      "link": "https://www.dot1q.cn/post/162",
-      "rsslink": "https://www.dot1q.cn/feed.xml",
-      "blogname": "坐看云起时 · GitHub 开源情报局",
-      "createdat": "2026-12-01T08:09:48.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70312",
-      "title": "Kiri：Rust 写的轻量容器运行时，Docker Desktop 平替 (15010 Star)",
-      "link": "https://www.dot1q.cn/post/161",
-      "rsslink": "https://www.dot1q.cn/feed.xml",
-      "blogname": "坐看云起时 · GitHub 开源情报局",
-      "createdat": "2026-12-01T08:09:44.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70313",
-      "title": "AI 副业赚钱宝典：AI 搞钱案例与工具合集 (8459 Star)",
-      "link": "https://www.dot1q.cn/post/160",
-      "rsslink": "https://www.dot1q.cn/feed.xml",
-      "blogname": "坐看云起时 · GitHub 开源情报局",
-      "createdat": "2026-12-01T08:09:40.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70049",
-      "title": "ComfyUI新手教程：本地AI绘画从安装到出图完整指南",
-      "link": "https://waynetalk.com/comfyui-beginner-guide/",
-      "rsslink": "https://waynetalk.com/feed/",
-      "blogname": "江狐说 WayneTalk - 开源软件、AI 应用与实用工具教程",
-      "createdat": "2026-12-01T08:00:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69627",
-      "title": "关我辟事 Vol.59：终点未至",
-      "link": "https://blog.douchi.space/spark-joy-digest-2026-11/?utm_source=rss",
-      "rsslink": "https://blog.douchi.space/index.xml",
-      "blogname": "椒盐豆豉",
-      "createdat": "2026-12-01T07:48:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69770",
-      "title": "AI 能帮营销做哪些过去做不起的事？先拿竞品广告监控试一遍",
-      "link": "https://yangxuan.ai/competitor-ad-weekly-review/",
-      "rsslink": "https://yangxuan.ai/feed/",
-      "blogname": "杨轩的博客:AI×投资实盘记录",
-      "createdat": "2026-12-01T07:07:40.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "69965",
-      "title": "2026开发者还能在哪些平台赚被动收入？我调研了几十个平台，给你一个答案",
-      "link": "https://koukyo.site/posts/developer-passive-income-platform-research/",
-      "rsslink": "https://koukyo.site/rss.xml",
-      "blogname": "koukyo.",
-      "createdat": "2026-12-01T07:00:00.000Z",
       "crawledat": "2026-12-05T06:03:18.033Z"
     }
   ]

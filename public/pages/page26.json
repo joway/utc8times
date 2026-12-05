@@ -4,6 +4,114 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "71472",
+      "title": "AI 攻破黎曼猜想后，死磕细节的护城河正在失效",
+      "link": "https://stometa.dev/posts/riemann-hypothesis-thinking-path",
+      "rsslink": "https://stometa.dev/index.xml",
+      "blogname": "Stometa",
+      "createdat": "2026-11-28T16:22:53.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "68585",
+      "title": "planetarian 22周年",
+      "link": "https://xiaochopin.github.io/2026/11/29/planetarian",
+      "rsslink": "https://xiaochopin.github.io/feed.xml",
+      "blogname": "重生云",
+      "createdat": "2026-11-28T16:00:00.000Z",
+      "crawledat": "2026-11-30T12:56:47.256Z"
+    },
+    {
+      "id": "69752",
+      "title": "杂谈2：混乱的大模型圈子与腐朽的互联网世界",
+      "link": "https://ftz.is-a.dev/blog/posts/杂谈2/",
+      "rsslink": "https://ftz.is-a.dev/rss.xml",
+      "blogname": "for_the_zero的小站",
+      "createdat": "2026-11-28T16:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70017",
+      "title": "卖治理的微软，自家没留一个开关",
+      "link": "https://lu.wiki/blog/2026-11-29-copilot-write-access/",
+      "rsslink": "https://lu.wiki/feed.xml",
+      "blogname": "迷鹿 MiLu · Leo Lu",
+      "createdat": "2026-11-28T16:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70680",
+      "title": "LangChain Agent 短期记忆：Checkpointer 与会话隔离",
+      "link": "https://note.noxussj.top/document/ai-agent/advanced",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70681",
+      "title": "LangChain Agent 长期记忆：Store 与用户隔离",
+      "link": "https://note.noxussj.top/document/ai-agent/advanced/long-term-memory",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70682",
+      "title": "LangChain Agent 中间件：重试、限流与人工确认",
+      "link": "https://note.noxussj.top/document/ai-agent/advanced/middleware",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70683",
+      "title": "AI Agent 概览",
+      "link": "https://note.noxussj.top/document/ai-agent/guide",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70684",
+      "title": "AI Agent Loop：OpenAI SDK 实现工具调用循环",
+      "link": "https://note.noxussj.top/document/ai-agent/guide/agent-loop",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70685",
+      "title": "LangChain.js createAgent：创建第一个 Agent",
+      "link": "https://note.noxussj.top/document/ai-agent/langchain",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70686",
+      "title": "LangChain Agent 集成 RAG 与 MCP 工具",
+      "link": "https://note.noxussj.top/document/ai-agent/langchain/rag-mcp",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70687",
+      "title": "LangChain Agent 流式输出与进度事件",
+      "link": "https://note.noxussj.top/document/ai-agent/langchain/streaming",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "70688",
       "title": "Express AI 接口：向浏览器返回流式回答",
       "link": "https://note.noxussj.top/document/ai-sdk/application/express-api",
@@ -70,114 +178,6 @@
       "id": "70695",
       "title": "OpenAI JavaScript SDK：流式输出",
       "link": "https://note.noxussj.top/document/ai-sdk/guide/streaming",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70696",
-      "title": "OpenAI JavaScript SDK：文本生成与模型参数",
-      "link": "https://note.noxussj.top/document/ai-sdk/guide/text-generation",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70697",
-      "title": "前端工程化入门：模块化、组件化与自动化",
-      "link": "https://note.noxussj.top/document/automation/guide",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70698",
-      "title": "前端工程化项目搭建：Node.js 与项目结构",
-      "link": "https://note.noxussj.top/document/automation/guide/start",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70699",
-      "title": "Axios 入门",
-      "link": "https://note.noxussj.top/document/axios/axios",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70700",
-      "title": "Axios 高级使用技巧",
-      "link": "https://note.noxussj.top/document/axios/axios/advenced",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70701",
-      "title": "CORS 跨域原理与 webpack 开发代理",
-      "link": "https://note.noxussj.top/document/axios/axios/cors",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70702",
-      "title": "Axios 请求基础",
-      "link": "https://note.noxussj.top/document/axios/axios/start",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70703",
-      "title": "HTTP 请求基础：URL、方法、响应与状态码",
-      "link": "https://note.noxussj.top/document/axios/guide",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70704",
-      "title": "JavaScript 网络请求：XMLHttpRequest 与 fetch",
-      "link": "https://note.noxussj.top/document/axios/guide/get",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70705",
-      "title": "BFF 是什么，为什么需要它",
-      "link": "https://note.noxussj.top/document/backend-architecture/guide",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70706",
-      "title": "BFF 的接口适配与职责边界",
-      "link": "https://note.noxussj.top/document/backend-architecture/guide/adaptation",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70707",
-      "title": "BFF：用 Node.js 实现接口聚合",
-      "link": "https://note.noxussj.top/document/backend-architecture/guide/aggregation",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",
