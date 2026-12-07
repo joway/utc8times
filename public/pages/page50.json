@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "71143",
+      "title": "Three.js：动画循环与模型动画",
+      "link": "https://note.noxussj.top/document/threejs/model-interaction/animation-loop",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71144",
+      "title": "Three.js：glTF 与 GLB 模型加载",
+      "link": "https://note.noxussj.top/document/threejs/model-interaction/model-loading",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71145",
+      "title": "Three.js：Raycaster 与对象交互",
+      "link": "https://note.noxussj.top/document/threejs/model-interaction/raycast-interaction",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "71146",
       "title": "Three.js：Geometry 与 Mesh",
       "link": "https://note.noxussj.top/document/threejs/scene/geometry",
@@ -151,33 +178,6 @@
       "id": "71162",
       "title": "Vercel：项目设置与环境变量",
       "link": "https://note.noxussj.top/document/vercel/guide/settings",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71163",
-      "title": "vercel.json 常用配置",
-      "link": "https://note.noxussj.top/document/vercel/guide/vercel-json",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71164",
-      "title": "Vite 简介与安装",
-      "link": "https://note.noxussj.top/document/vite/guide",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71165",
-      "title": "Vite 构建与部署",
-      "link": "https://note.noxussj.top/document/vite/guide/build-deploy",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",
