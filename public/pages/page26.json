@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "69822",
+      "title": "从 0 到 1 搭建自己的 Coding Agent（七）：Agentic Loop：让模型自己决定、设上限、流式输出",
+      "link": "https://www.echovic.com/blog/ai/coding-agent-series-07-loop",
+      "rsslink": "https://www.echovic.com/rss.xml",
+      "blogname": "青雲的博客",
+      "createdat": "2026-11-29T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69843",
+      "title": "独立开发周记 198：古有孔明舌战群儒，今有在下 Vibe Coding",
+      "link": "https://shudao.wang/blog/weekly/weekly-198",
+      "rsslink": "https://www.shudao.wang/feed.xml",
+      "blogname": "Indie Dev Weekly",
+      "createdat": "2026-11-29T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69858",
+      "title": "Papercraft：用铰链、纸片网格和固定时钟制作立体纸景",
+      "link": "https://yindongliang.com/docs/AI/Skills/papercraft-agent-skill/",
+      "rsslink": "https://yindongliang.com/index.xml",
+      "blogname": "LYon's Blog",
+      "createdat": "2026-11-29T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "69859",
       "title": "VibeSDK 从提示词到应用预览与发布",
       "link": "https://yindongliang.com/docs/Cloudflare/applications/vibesdk-ai-vibe-coding-architecture/",
@@ -154,33 +181,6 @@
       "rsslink": "https://lu.wiki/feed.xml",
       "blogname": "迷鹿 MiLu · Leo Lu",
       "createdat": "2026-11-28T16:00:00.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70680",
-      "title": "LangChain Agent 短期记忆：Checkpointer 与会话隔离",
-      "link": "https://note.noxussj.top/document/ai-agent/advanced",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70681",
-      "title": "LangChain Agent 长期记忆：Store 与用户隔离",
-      "link": "https://note.noxussj.top/document/ai-agent/advanced/long-term-memory",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70682",
-      "title": "LangChain Agent 中间件：重试、限流与人工确认",
-      "link": "https://note.noxussj.top/document/ai-agent/advanced/middleware",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
       "crawledat": "2026-12-05T06:03:18.033Z"
     }
   ]
