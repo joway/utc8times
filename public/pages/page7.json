@@ -4,6 +4,60 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "68712",
+      "title": "科技爱好者周刊（第 422 期）：Anthropic 员工如何看待 AI",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html",
+      "rsslink": "http://feeds.feedburner.com/ruanyifeng",
+      "blogname": "阮一峰的网络日志",
+      "createdat": "2026-12-04T00:08:05.000Z",
+      "crawledat": "2026-12-04T03:54:02.647Z"
+    },
+    {
+      "id": "69554",
+      "title": "2026 年我买到的 36 件好东西",
+      "link": "https://tw93.fun/2026-12-04/goods.html",
+      "rsslink": "https://tw93.fun/feed.xml",
+      "blogname": "Tw93 的博客",
+      "createdat": "2026-12-04T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69764",
+      "title": "做了6年C#后端，我用WorkBuddy做了4个微信小程序",
+      "link": "https://www.coderlog.net/post/6-years-csharp-backend-workbuddy-4-wechat-miniprograms",
+      "rsslink": "https://www.coderlog.net/rss.xml",
+      "blogname": "码录集（CoderLog）",
+      "createdat": "2026-12-04T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69790",
+      "title": "Some Skills I’m using",
+      "link": "https://liuqi.cc/Note Sharing/Skill Index",
+      "rsslink": "https://www.liuqi.cc/rss/feed.xml",
+      "blogname": "67的博客",
+      "createdat": "2026-12-04T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69811",
+      "title": "「快并不等于看不见」：微软把一起 ISP 入侵关联到 CyberStrikeAI，但证据撑不住完全自主",
+      "link": "https://notes.yachiyo.im/posts/microsoft-cyberstrikeai-linux-isp-intrusion/",
+      "rsslink": "https://notes.yachiyo.im/rss.xml",
+      "blogname": "AI Notes",
+      "createdat": "2026-12-04T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "69819",
+      "title": "搭建 Personal Agent（二）：闹钟响了以后",
+      "link": "https://www.echovic.com/blog/ai/personal-agent-series-02-after-the-alarm",
+      "rsslink": "https://www.echovic.com/rss.xml",
+      "blogname": "青雲的博客",
+      "createdat": "2026-12-04T00:00:00.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "69846",
       "title": "Cloudflare 后量子加密：已部署能力、2027 时间表与剩余问题",
       "link": "https://yindongliang.com/docs/Cloudflare/post-quantum-cryptography/",
@@ -127,60 +181,6 @@
       "rsslink": "https://warpnav.com/feed",
       "blogname": "WarpBlog · WarpNav 曲速导航",
       "createdat": "2026-12-03T19:56:08.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "68741",
-      "title": "断崖(3)",
-      "link": "https://lenciel.com/2026/12/the-cliff-3/",
-      "rsslink": "https://lenciel.com/feed.xml",
-      "blogname": "@Lenciel",
-      "createdat": "2026-12-03T19:27:38.000Z",
-      "crawledat": "2026-12-04T22:18:36.507Z"
-    },
-    {
-      "id": "68721",
-      "title": "The DeepSeek price trap  / Deepseek价格陷阱",
-      "link": "https://blog.lushuyu.site/646.html",
-      "rsslink": "https://blog.lushuyu.site/feed/",
-      "blogname": "Lu Shuyu",
-      "createdat": "2026-12-03T17:22:10.000Z",
-      "crawledat": "2026-12-04T22:18:36.507Z"
-    },
-    {
-      "id": "69644",
-      "title": "今天是十二月三日，周四",
-      "link": "https://www.wsh233.cn/post/jin-tian-shi-shi-er-yue-san-ri-zhou-si",
-      "rsslink": "https://www.wsh233.cn/feed.xml",
-      "blogname": "WSH",
-      "createdat": "2026-12-03T16:14:56.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "68720",
-      "title": "文章组件示例",
-      "link": "https://glumes.com/components/",
-      "rsslink": "https://glumes.com/index.xml",
-      "blogname": "音视频开发进阶",
-      "createdat": "2026-12-03T16:00:00.000Z",
-      "crawledat": "2026-12-04T22:18:36.507Z"
-    },
-    {
-      "id": "68746",
-      "title": "可能不可能",
-      "link": "https://tianheg.co/posts/possible-impossible/",
-      "rsslink": "https://tianheg.co/index.xml",
-      "blogname": "一大加贝",
-      "createdat": "2026-12-03T16:00:00.000Z",
-      "crawledat": "2026-12-04T22:18:36.507Z"
-    },
-    {
-      "id": "69557",
-      "title": "Memos 升级把 API v1 砍了，说说广场这样迁过来",
-      "link": "https://dusays.com/posts/901/",
-      "rsslink": "https://dusays.com/atom.xml",
-      "blogname": "杜老师说",
-      "createdat": "2026-12-03T16:00:00.000Z",
       "crawledat": "2026-12-05T06:03:18.033Z"
     }
   ]
