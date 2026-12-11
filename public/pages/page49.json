@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "71085",
+      "title": "Redis 原子操作、事务与 Pipeline",
+      "link": "https://note.noxussj.top/document/redis/mechanisms",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "71086",
+      "title": "Redis 内存管理与淘汰策略",
+      "link": "https://note.noxussj.top/document/redis/mechanisms/memory-eviction",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "71087",
       "title": "Redis 持久化机制",
       "link": "https://note.noxussj.top/document/redis/mechanisms/persistence",
@@ -160,24 +178,6 @@
       "id": "71104",
       "title": "SCSS：Mixin 与函数",
       "link": "https://note.noxussj.top/document/scss/guide/mixin",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71105",
-      "title": "webpack 配置 SCSS 与 sass-loader",
-      "link": "https://note.noxussj.top/document/scss/guide/start",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "71106",
-      "title": "SCSS 入门语法基础",
-      "link": "https://note.noxussj.top/document/scss/guide/syntax",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",
