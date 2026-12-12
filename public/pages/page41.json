@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "70921",
+      "title": "MCP 认证与授权",
+      "link": "https://note.noxussj.top/document/mcp/integration/auth-deployment",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70922",
+      "title": "MCP Prompts：提示词模板与参数",
+      "link": "https://note.noxussj.top/document/mcp/server/prompts",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70923",
+      "title": "MCP Resources：固定资源与资源模板",
+      "link": "https://note.noxussj.top/document/mcp/server/resources",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70924",
+      "title": "MCP Tools：参数校验、结果与错误处理",
+      "link": "https://note.noxussj.top/document/mcp/server/tools",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "70925",
       "title": "微服务数据库设计：数据归属与跨服务查询",
       "link": "https://note.noxussj.top/document/microservices/development",
@@ -142,42 +178,6 @@
       "id": "70940",
       "title": "Mongoose 入门：Schema、Model 与数据校验",
       "link": "https://note.noxussj.top/document/mongodb/guide/mongoose",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70941",
-      "title": "在 Node.js 中操作 MongoDB",
-      "link": "https://note.noxussj.top/document/mongodb/guide/nodejs",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70942",
-      "title": "MongoDB：用索引让查询更快",
-      "link": "https://note.noxussj.top/document/mongodb/guide/optimize",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70943",
-      "title": "MongoDB：条件查询与常用操作符",
-      "link": "https://note.noxussj.top/document/mongodb/guide/query",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70944",
-      "title": "前端监控概览",
-      "link": "https://note.noxussj.top/document/monitor/guide",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",

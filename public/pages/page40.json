@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "70901",
+      "title": "提示词工程入门：任务、背景与输出要求",
+      "link": "https://note.noxussj.top/document/llm/prompt-engineering",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70902",
+      "title": "Few-shot 提示：示例选择与分类引导",
+      "link": "https://note.noxussj.top/document/llm/prompt-engineering/few-shot",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70903",
+      "title": "LLM：角色设定与指令设计",
+      "link": "https://note.noxussj.top/document/llm/prompt-engineering/roles-and-instructions",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
+      "id": "70904",
+      "title": "LLM：结构化输出与复杂任务提示",
+      "link": "https://note.noxussj.top/document/llm/prompt-engineering/structured-output-and-complex-tasks",
+      "rsslink": "https://note.noxussj.top/rss.xml",
+      "blogname": "菜园前端",
+      "createdat": "2026-11-28T15:54:50.000Z",
+      "crawledat": "2026-12-05T06:03:18.033Z"
+    },
+    {
       "id": "70905",
       "title": "Mapbox GL JS：聚合与大量点数据展示",
       "link": "https://note.noxussj.top/document/mapbox-gl-js/business/clusters",
@@ -142,42 +178,6 @@
       "id": "70920",
       "title": "MCP 与 AI 应用集成",
       "link": "https://note.noxussj.top/document/mcp/integration/ai-integration",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70921",
-      "title": "MCP 认证与授权",
-      "link": "https://note.noxussj.top/document/mcp/integration/auth-deployment",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70922",
-      "title": "MCP Prompts：提示词模板与参数",
-      "link": "https://note.noxussj.top/document/mcp/server/prompts",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70923",
-      "title": "MCP Resources：固定资源与资源模板",
-      "link": "https://note.noxussj.top/document/mcp/server/resources",
-      "rsslink": "https://note.noxussj.top/rss.xml",
-      "blogname": "菜园前端",
-      "createdat": "2026-11-28T15:54:50.000Z",
-      "crawledat": "2026-12-05T06:03:18.033Z"
-    },
-    {
-      "id": "70924",
-      "title": "MCP Tools：参数校验、结果与错误处理",
-      "link": "https://note.noxussj.top/document/mcp/server/tools",
       "rsslink": "https://note.noxussj.top/rss.xml",
       "blogname": "菜园前端",
       "createdat": "2026-11-28T15:54:50.000Z",
