@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "72689",
+      "title": "父权解构之后，生物爹该何去何从",
+      "link": "https://blog.est.im/2026/stderr-35",
+      "rsslink": "http://feeds.feedburner.com/initiative",
+      "blogname": "Est's Blog",
+      "createdat": "2026-12-07T08:20:00.000Z",
+      "crawledat": "2026-12-07T22:29:13.636Z"
+    },
+    {
+      "id": "73830",
+      "title": "Qwen4-35B-A3B 本地部署：Strata、Ollama 显存与量化怎么选",
+      "link": "https://stometa.dev/posts/run-qwen4-35b-a3b-locally-strata-vs-ollama-vram-guide",
+      "rsslink": "https://stometa.dev/index.xml",
+      "blogname": "Stometa",
+      "createdat": "2026-12-07T08:08:16.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
+      "id": "73831",
+      "title": "Claude Code Autocompact Token Limit：400K 默认还是 1M",
+      "link": "https://stometa.dev/posts/claude-code-autocompact-token-limit-400k-guide",
+      "rsslink": "https://stometa.dev/index.xml",
+      "blogname": "Stometa",
+      "createdat": "2026-12-07T08:08:08.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
       "id": "72685",
       "title": "生化危机",
       "link": "https://leimao.github.io/essay/%E7%94%9F%E5%8C%96%E5%8D%B1%E6%9C%BA-Resident-Evil-2026/",
@@ -153,33 +180,6 @@
       "link": "https://ioerr.github.io/posts/you-lequ-cai-you-shengmingli/",
       "rsslink": "https://ioerr.github.io/index.xml",
       "blogname": "读写错误",
-      "createdat": "2026-12-07T00:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "72845",
-      "title": "游客们观测到了小球飞鱼在水面上游玩的讯息。",
-      "link": "/weekly/2026/major-snow/",
-      "rsslink": "https://mantyke.icu/index.xml",
-      "blogname": "小球飞鱼",
-      "createdat": "2026-12-07T00:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73338",
-      "title": "杂记#3",
-      "link": "https://blog.kawabatayasunari.com/posts/sundry/%E6%9D%82%E8%AE%B03/",
-      "rsslink": "https://blog.kawabatayasunari.com/rss.xml",
-      "blogname": "Kawabata",
-      "createdat": "2026-12-07T00:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73392",
-      "title": "Qwen4-35B-A3B 深度解析：本地部署、16GB 内存、GGUF 量化与百万 Token 上下文",
-      "link": "https://www.xbstack.com/ai/qwen4-local-deployment-memory/",
-      "rsslink": "https://www.xbstack.com/rss.xml",
-      "blogname": "XBSTACK",
       "createdat": "2026-12-07T00:00:00.000Z",
       "crawledat": "2026-12-14T18:32:22.321Z"
     }
