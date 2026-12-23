@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "74185",
+      "title": "祷告",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-17-pray.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-16T23:40:43.000Z",
+      "crawledat": "2026-12-17T21:47:06.957Z"
+    },
+    {
+      "id": "74750",
+      "title": "投研 Skill 的验收清单：先看它敢不敢说「数据不足」",
+      "link": "https://timyefi.github.io/posts/skill-acceptance-checklist.html",
+      "rsslink": "https://timyefi.github.io/feed.xml",
+      "blogname": "研究工程笔记",
+      "createdat": "2026-12-16T23:30:00.000Z",
+      "crawledat": "2026-12-17T21:47:06.957Z"
+    },
+    {
+      "id": "74683",
+      "title": "SideStore + iLoader 侧载完整步骤与避坑指南（2026 年底实测）",
+      "link": "https://bitsflow.org/engineering/sidestore-ios-sideloading-guide/",
+      "rsslink": "https://bitsflow.org/feed.xml",
+      "blogname": "观海听涛",
+      "createdat": "2026-12-16T20:16:30.000Z",
+      "crawledat": "2026-12-17T21:47:06.957Z"
+    },
+    {
+      "id": "72640",
+      "title": "AI 的第一版就是垃圾，然后呢",
+      "link": "https://time-friend.com/zh/archive/how-agent-teams-turn-ai-garbage-into-product/",
+      "rsslink": "https://time-friend.com/zh/index.xml",
+      "blogname": "Time Friend",
+      "createdat": "2026-12-16T20:00:00.000Z",
+      "crawledat": "2026-12-06T15:15:25.039Z"
+    },
+    {
+      "id": "74619",
+      "title": "HTB - Fluffy",
+      "link": "https://blog.abb00717.com/%E7%B4%80%E9%8C%84/Hack-The-Box/Machines/Fluffy",
+      "rsslink": "https://blog.abb00717.com/index.xml",
+      "blogname": "ABB00717's Blog",
+      "createdat": "2026-12-16T19:15:00.000Z",
+      "crawledat": "2026-12-17T21:47:06.957Z"
+    },
+    {
+      "id": "75659",
+      "title": "何必在意别人眼中的自己？",
+      "link": "https://yumieko.kikowiwu.com/posts/9a7e8ac5-8dc1-4ab2-940b-eb8006d2b37c.html",
+      "rsslink": "https://yumieko.kikowiwu.com/feed.xml",
+      "blogname": "明琪的日记",
+      "createdat": "2026-12-16T18:27:50.000Z",
+      "crawledat": "2026-12-17T21:47:06.957Z"
+    },
+    {
+      "id": "74200",
+      "title": "预习了三十年的人",
+      "link": "https://www.iccat.cn/blog/2026/12/17/yuxi.html",
+      "rsslink": "https://www.iccat.cn/feed",
+      "blogname": "屹铭说",
+      "createdat": "2026-12-16T16:45:59.000Z",
+      "crawledat": "2026-12-17T21:47:06.957Z"
+    },
+    {
       "id": "74201",
       "title": "钱的锚，换了三次",
       "link": "https://www.iccat.cn/blog/2026/12/17/money.html",
@@ -119,69 +182,6 @@
       "blogname": "碎言博客",
       "createdat": "2026-12-16T13:31:29.000Z",
       "crawledat": "2026-12-17T21:47:06.957Z"
-    },
-    {
-      "id": "76767",
-      "title": "Rust学习笔记：基础入门（对比 Python / JavaScript）",
-      "link": "https://suiyan.cc/blog/20261216213129",
-      "rsslink": "https://suiyan.cc/rss.xml",
-      "blogname": "碎言博客",
-      "createdat": "2026-12-16T13:31:29.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "74623",
-      "title": "复联五？看的我非常恼火！",
-      "link": "https://www.imcry.vip/post/2026-12-16-2040/",
-      "rsslink": "https://www.imcry.vip/index.xml",
-      "blogname": "初然忆",
-      "createdat": "2026-12-16T12:40:22.000Z",
-      "crawledat": "2026-12-17T21:47:06.957Z"
-    },
-    {
-      "id": "74158",
-      "title": "负面偏见：一句批评，为什么能压过十句赞美？",
-      "link": "https://www.jeffjade.com/2026/12/16/266-negativity-bias/",
-      "rsslink": "https://www.jeffjade.com/atom.xml",
-      "blogname": "晚晴幽草轩",
-      "createdat": "2026-12-16T12:20:00.000Z",
-      "crawledat": "2026-12-16T19:16:37.296Z"
-    },
-    {
-      "id": "76823",
-      "title": "小红书小工具从 0 到 1 上架实录",
-      "link": "https://happyfou.com/posts/xiaohongshu-minitool-from-0-to-1/",
-      "rsslink": "https://www.happyfou.com/index.xml",
-      "blogname": "元否的研究室",
-      "createdat": "2026-12-16T10:45:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "74213",
-      "title": "我是怎么低成本给 Claude 准备固定出口 IP 的",
-      "link": "https://blog.laoda.de/archives/claude-fixed-exit-ip",
-      "rsslink": "https://blog.laoda.de/rss.xml",
-      "blogname": "我不是咕咕鸽",
-      "createdat": "2026-12-16T10:37:07.000Z",
-      "crawledat": "2026-12-17T21:47:06.957Z"
-    },
-    {
-      "id": "76248",
-      "title": "国投证券叶青大模型观点：大模型距离现实世界尚有距离",
-      "link": "https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRxB0w",
-      "rsslink": "https://timyefi.github.io/feed.xml",
-      "blogname": "研究工程笔记",
-      "createdat": "2026-12-16T09:40:00.000Z",
-      "crawledat": "2026-12-18T17:37:55.850Z"
-    },
-    {
-      "id": "76988",
-      "title": "国投证券叶青大模型观点：大模型距离现实世界尚有距离",
-      "link": "https://mp.weixin.qq.com/s/1QY1ifW9mJA8NgwHTRx0Bw",
-      "rsslink": "https://timyefi.github.io/feed.xml",
-      "blogname": "研究工程笔记",
-      "createdat": "2026-12-16T09:40:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
     }
   ]
 }

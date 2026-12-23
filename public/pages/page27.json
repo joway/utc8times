@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "73837",
+      "title": "[BBP #07]《踩地盘》上线 App Store：走一圈 · 圈里就是你的",
+      "link": "https://apps.apple.com/cn/app/%E8%B8%A9%E5%9C%B0%E7%9B%98/id6843372328",
+      "rsslink": "https://bug.pm/rss.xml",
+      "blogname": "像素键盘手",
+      "createdat": "2026-12-14T08:00:00.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
+      "id": "76825",
+      "title": "Vol.130 从一次试错到下一轮学习：递归自我改进、评测交接与智能体工程实践",
+      "link": "https://liduos.com/weekly/the-weekly-gradient-130",
+      "rsslink": "https://liduos.com/atom.xml",
+      "blogname": "莫尔索",
+      "createdat": "2026-12-14T08:00:00.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "73432",
+      "title": "地址投毒是什么？从转账记录复制地址，为什么最危险",
+      "link": "https://chenbozheng.com/crypto/2244.html",
+      "rsslink": "https://www.chenbozheng.com/feed",
+      "blogname": "伯正博客",
+      "createdat": "2026-12-14T07:55:31.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
+      "id": "73291",
+      "title": "用终端查东北大学教务：NEU-JW CLI",
+      "link": "https://xingwangzhe.fun/posts/neu-jw-cli/",
+      "rsslink": "https://xingwangzhe.fun/rss.xml",
+      "blogname": "姓王者的博客",
+      "createdat": "2026-12-14T07:21:18.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
+      "id": "73334",
+      "title": "生活碎碎念：大城小梦",
+      "link": "https://blog.mfwt.top/index.php/archives/1779/",
+      "rsslink": "https://blog.mfwt.top/index.php/feed/",
+      "blogname": "枫林灯语",
+      "createdat": "2026-12-14T06:52:00.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
+      "id": "73783",
+      "title": "Three questions for a five-minute debate",
+      "link": "https://mm7382.github.io/pec-ai-agent-training/discussion-cards-en.html",
+      "rsslink": "https://mm7382.github.io/pec-ai-agent-training/journal-feed.xml",
+      "blogname": "未來實驗室 · Michael 的 AI 創作與未來日記",
+      "createdat": "2026-12-14T06:21:00.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
+      "id": "73784",
+      "title": "五分鐘討論，三道沒有直覺那麼簡單的題目",
+      "link": "https://mm7382.github.io/pec-ai-agent-training/discussion-cards.html",
+      "rsslink": "https://mm7382.github.io/pec-ai-agent-training/journal-feed.xml",
+      "blogname": "未來實驗室 · Michael 的 AI 創作與未來日記",
+      "createdat": "2026-12-14T06:21:00.000Z",
+      "crawledat": "2026-12-14T18:32:22.321Z"
+    },
+    {
       "id": "73785",
       "title": "Is it still Lucy?",
       "link": "https://mm7382.github.io/pec-ai-agent-training/same-lucy-en.html?utm_source=rss&utm_medium=referral&utm_campaign=same_lucy",
@@ -115,69 +178,6 @@
       "id": "73923",
       "title": "Claude Desktop 白屏卡住更新与日志排查",
       "link": "https://claudeu.com/guides/claude-desktop-blank-screen-update/",
-      "rsslink": "https://claudeu.com/feed.xml",
-      "blogname": "桌面任务手册（CChello 团队）",
-      "createdat": "2026-12-14T04:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73924",
-      "title": "Claude 429/529或转圈报错排查指南",
-      "link": "https://claudeu.com/guides/claude-status-and-errors/",
-      "rsslink": "https://claudeu.com/feed.xml",
-      "blogname": "桌面任务手册（CChello 团队）",
-      "createdat": "2026-12-14T04:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73925",
-      "title": "Windows Claude Code报Git required",
-      "link": "https://claudeu.com/guides/claude-code-desktop-windows-git-required/",
-      "rsslink": "https://claudeu.com/feed.xml",
-      "blogname": "桌面任务手册（CChello 团队）",
-      "createdat": "2026-12-14T04:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73926",
-      "title": "Claude Code桌面版找不到Node/npm排查",
-      "link": "https://claudeu.com/guides/claude-code-desktop-windows-command-not-found/",
-      "rsslink": "https://claudeu.com/feed.xml",
-      "blogname": "桌面任务手册（CChello 团队）",
-      "createdat": "2026-12-14T04:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73927",
-      "title": "Claude Code项目文件夹打不开与WSL排查",
-      "link": "https://claudeu.com/guides/claude-code-desktop-windows-project-folder/",
-      "rsslink": "https://claudeu.com/feed.xml",
-      "blogname": "桌面任务手册（CChello 团队）",
-      "createdat": "2026-12-14T04:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73928",
-      "title": "Claude Desktop、Code与Cowork怎么选",
-      "link": "https://claudeu.com/guides/choose-claude-workspace/",
-      "rsslink": "https://claudeu.com/feed.xml",
-      "blogname": "桌面任务手册（CChello 团队）",
-      "createdat": "2026-12-14T04:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73929",
-      "title": "Claude 账号被暂停，如何准备官方申诉？ · 桌面任务手册",
-      "link": "https://claudeu.com/guides/claude-account-appeal/",
-      "rsslink": "https://claudeu.com/feed.xml",
-      "blogname": "桌面任务手册（CChello 团队）",
-      "createdat": "2026-12-14T04:00:00.000Z",
-      "crawledat": "2026-12-14T18:32:22.321Z"
-    },
-    {
-      "id": "73930",
-      "title": "Claude支持地区与团队使用资格核对",
-      "link": "https://claudeu.com/guides/claude-supported-regions/",
       "rsslink": "https://claudeu.com/feed.xml",
       "blogname": "桌面任务手册（CChello 团队）",
       "createdat": "2026-12-14T04:00:00.000Z",
