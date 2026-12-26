@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77575",
+      "title": "JavaScript 与 C++ 互操作对比：原生 JSB/SWIG 绑定与 WebAssembly Embind",
+      "link": "https://perrinyong.com/notes/javascript-cpp-interop-jsb/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77576",
+      "title": "Jenkins SVN 凭据管理实践：withCredentials、禁用认证缓存与 macOS 钥匙串避坑",
+      "link": "https://perrinyong.com/notes/jenkins-svn-credential-management/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77577",
+      "title": "JS/TS 包发布与执行机制：npm publish、package.json 导出与 npx/bunx",
+      "link": "https://perrinyong.com/notes/js-ts-ecosystem-publish-install/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77578",
       "title": "Linux 端口占用、进程信号与防火墙排查指南：ss、lsof 与 firewalld/iptables",
       "link": "https://perrinyong.com/notes/unix-firewall-server-port-process/",
@@ -151,33 +178,6 @@
       "id": "77594",
       "title": "Python 桌面应用打包与代码保护：PyInstaller、Nuitka 与安装包签名",
       "link": "https://perrinyong.com/notes/python-desktop-app-build-publish-protection/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77595",
-      "title": "Python asyncio 异步 TCP 服务端与客户端：Task 调度、Stream 读写与分帧",
-      "link": "https://perrinyong.com/notes/async-tcp-implementation/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77596",
-      "title": "SmartAssembly .NET 混淆指南：混淆等级、反射排除与反编译边界",
-      "link": "https://perrinyong.com/notes/dotnet-obfuscation-smartassembly/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77597",
-      "title": "Snapdragon Profiler 安卓 Adreno GPU 性能分析：抓帧模式、硬件计数器与瓶颈排查",
-      "link": "https://perrinyong.com/notes/snapdragon-profiler-usage/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

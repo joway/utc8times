@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77615",
+      "title": "Unity 贴图 Alpha 通道与内存占用：ASTC 固定块及 ETC2/DXT 对比",
+      "link": "https://perrinyong.com/notes/uwa-answer-alpha-channel-image-size/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77616",
+      "title": "Unity 纹理导入与压缩详解：ASTC 内存计算、Mipmap、Read/Write 与 Alpha 溢色",
+      "link": "https://perrinyong.com/notes/unity-texture-knowledge/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77617",
+      "title": "Unity 相机与视口机制：视锥体投影计算、Clear Flags 与分层剔除",
+      "link": "https://perrinyong.com/notes/unity-camera-screen/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77618",
       "title": "Unity 性能优化排查清单：CPU、GPU 与内存瓶颈定位总纲",
       "link": "https://perrinyong.com/notes/unity-performance-optimization-knowledge-map/",
@@ -151,33 +178,6 @@
       "id": "77634",
       "title": "Unity Assembly Definition (.asmdef) 程序集编译隔离与包管理依赖机制",
       "link": "https://perrinyong.com/notes/unity-assembly-definition-package-manager/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77635",
-      "title": "Unity AssetBundle 内存生命周期：LZ4/LZMA 压缩、加载 API 与 Unload 卸载策略",
-      "link": "https://perrinyong.com/notes/unity-asset-bundle/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77636",
-      "title": "Unity AssetPostprocessor 动画导入后处理：曲线剔除、精度裁剪与缓存避坑",
-      "link": "https://perrinyong.com/notes/unity-asset-import-postprocess-animation-optimization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77637",
-      "title": "Unity AudioClip 加载方式：Vorbis、ADPCM 与内存开销取舍",
-      "link": "https://perrinyong.com/notes/unity-audio/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
