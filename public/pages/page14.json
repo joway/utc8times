@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77651",
+      "title": "Unity IL2CPP 原理剖析：AOT 编译管线、libil2cpp 运行时与常见误区",
+      "link": "https://perrinyong.com/notes/unity-il2cpp/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77652",
+      "title": "Unity iOS 自动化构建：导出 Xcode 工程、证书签名与 xcodebuild 打包 IPA",
+      "link": "https://perrinyong.com/notes/unity-xcode-ios-build-pipeline/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77653",
+      "title": "Unity Legacy 动画精度裁剪（f3）后 Rotation 曲线自动补帧与体积膨胀解析",
+      "link": "https://perrinyong.com/notes/uwa-answer-legacy-animation-compression-rotation-frames/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77654",
       "title": "Unity Linear 空间 RenderTexture 色值变大详解：sRGB 公式与 ReadWrite 设置",
       "link": "https://perrinyong.com/notes/uwa-answer-linear-color-space-render-texture-value/",
@@ -151,33 +178,6 @@
       "id": "77670",
       "title": "Unity UGUI 核心机制：Canvas 渲染模式、Canvas Scaler 适配公式与透明网格剔除",
       "link": "https://perrinyong.com/notes/unity-ugui/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77671",
-      "title": "Unity UGUI 频繁 SetActive 优化：Canvas 重建、CanvasGroup 与显隐方案权衡",
-      "link": "https://perrinyong.com/notes/uwa-answer-optimize-frequent-set-active-ui/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77672",
-      "title": "Unity UGUI Image 与 RawImage 区别详解：四种显示模式、UV Rect 与合批边界",
-      "link": "https://perrinyong.com/notes/unity-image-raw-image/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77673",
-      "title": "Unity Update 中 new struct 会产生 GC 吗？栈分配、装箱与五大堆分配边界",
-      "link": "https://perrinyong.com/notes/uwa-answer-new-struct-in-update/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
