@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77534",
+      "title": "C/C++ 项目构建全解：Makefile、现代 CMake 目标依赖与 Android NDK 配置",
+      "link": "https://perrinyong.com/notes/c-project-build-makefile-cmake/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77535",
       "title": "C/C++ 字符串指针传参与内存分配陷阱：char* 值传递、二级指针与悬垂指针",
       "link": "https://perrinyong.com/notes/cpp-string-pointer-param-memory-allocation/",
@@ -169,15 +178,6 @@
       "id": "77553",
       "title": "C++ 主流工具链对比与演进：GCC、Clang/LLVM 与 MSVC 的架构、LTO 及 ABI 边界",
       "link": "https://perrinyong.com/notes/cpp-toolchain-history/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77554",
-      "title": "C++ cpp-httplib 使用指南：客户端、服务端、Multipart 与流式传输",
-      "link": "https://perrinyong.com/notes/cpp-httplib-usage-guide/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

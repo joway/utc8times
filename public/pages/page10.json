@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77574",
+      "title": "Icosphere 正二十面体细分球详解：柏拉图对偶拓扑、顶点数公式与程序化网格生成",
+      "link": "https://perrinyong.com/notes/icosphere/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77575",
       "title": "JavaScript 与 C++ 互操作对比：原生 JSB/SWIG 绑定与 WebAssembly Embind",
       "link": "https://perrinyong.com/notes/javascript-cpp-interop-jsb/",
@@ -169,15 +178,6 @@
       "id": "77593",
       "title": "Python __main__.py 与 __init__.py：python -m 包入口与安全文件改写",
       "link": "https://perrinyong.com/notes/python-fundamentals-and-applications/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77594",
-      "title": "Python 桌面应用打包与代码保护：PyInstaller、Nuitka 与安装包签名",
-      "link": "https://perrinyong.com/notes/python-desktop-app-build-publish-protection/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

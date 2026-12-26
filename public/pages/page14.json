@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77654",
+      "title": "Unity Linear 空间 RenderTexture 色值变大详解：sRGB 公式与 ReadWrite 设置",
+      "link": "https://perrinyong.com/notes/uwa-answer-linear-color-space-render-texture-value/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77655",
       "title": "Unity LOD 技术与工具调研：LODGroup、HLOD、Shader LOD 与减面边界",
       "link": "https://perrinyong.com/notes/lod-tools-survey/",
@@ -169,15 +178,6 @@
       "id": "77673",
       "title": "Unity Update 中 new struct 会产生 GC 吗？栈分配、装箱与五大堆分配边界",
       "link": "https://perrinyong.com/notes/uwa-answer-new-struct-in-update/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77674",
-      "title": "Unity URP BRDF 公式与 SIGGRAPH 标准 PBR 差异推导：移动端 GGX 近似与实测",
-      "link": "https://perrinyong.com/notes/uwa-answer-urp-brdf-formula-difference/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

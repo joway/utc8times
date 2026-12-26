@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77514",
+      "title": "虚拟内存与物理内存的区别与联系：分页映射、缺页中断与 Swap",
+      "link": "https://perrinyong.com/notes/virtual-vs-physical-memory/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77515",
       "title": "游戏 UI 自动化参数化测试实践：pytest、Airtest 与 UnityPoco 状态隔离",
       "link": "https://perrinyong.com/notes/game-automation-parameterized-coverage/",
@@ -169,15 +178,6 @@
       "id": "77533",
       "title": "C/C++ 内存与系统编程陷阱：sigaction 生命周期、C 字符串与 malloc/calloc",
       "link": "https://perrinyong.com/notes/cpp-programming-pitfalls/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77534",
-      "title": "C/C++ 项目构建全解：Makefile、现代 CMake 目标依赖与 Android NDK 配置",
-      "link": "https://perrinyong.com/notes/c-project-build-makefile-cmake/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

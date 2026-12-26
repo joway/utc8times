@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77457",
+      "title": "Android 系统架构六层详解：Linux 内核、HAL、ART、NDK 与 Framework",
+      "link": "https://perrinyong.com/notes/android-system-architecture/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77458",
       "title": "C/C++ 静态链接库与动态链接库区别：.lib/.a 与 .dll/.so/.dylib 跨平台加载与 ABI 边界",
       "link": "https://perrinyong.com/notes/static-vs-dynamic-library/",
@@ -169,15 +178,6 @@
       "id": "77476",
       "title": "Python 3 核心机制与工程脚本实践：迭代器、生成器与 subprocess",
       "link": "https://perrinyong.com/notes/python3-fundamentals/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77477",
-      "title": "Sobel 算子边缘检测：梯度卷积核推导、方向角与 Shader 实现",
-      "link": "https://perrinyong.com/notes/sobel-operator/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-26T00:00:00.000Z",

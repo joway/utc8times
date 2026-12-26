@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77594",
+      "title": "Python 桌面应用打包与代码保护：PyInstaller、Nuitka 与安装包签名",
+      "link": "https://perrinyong.com/notes/python-desktop-app-build-publish-protection/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77595",
       "title": "Python asyncio 异步 TCP 服务端与客户端：Task 调度、Stream 读写与分帧",
       "link": "https://perrinyong.com/notes/async-tcp-implementation/",
@@ -169,15 +178,6 @@
       "id": "77613",
       "title": "Unity 特效 Overdraw 检测指标详解：峰值、均值公式失真与相机采样陷阱",
       "link": "https://perrinyong.com/notes/uwa-answer-effect-overdraw-in-local-resource-check/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77614",
-      "title": "Unity 剔除技术详解：视锥剔除、遮挡剔除、layerCullDistances 与 CullingGroup",
-      "link": "https://perrinyong.com/notes/unity-culling-techniques/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
