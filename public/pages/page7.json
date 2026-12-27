@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77509",
+      "title": "什么是语言运行时（Runtime）：C CRT、JVM、.NET、CPython 与 FFI 互操作机制",
+      "link": "https://perrinyong.com/notes/what-is-runtime/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77510",
+      "title": "实时渲染基础光照模型：辐射度学、Lambert 漫反射与 Phong/Blinn-Phong 着色",
+      "link": "https://perrinyong.com/notes/rendering-basic-lighting/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77511",
       "title": "手机游戏版本发布测试框架：六维上线门禁、真机分层与自动化分工清单",
       "link": "https://perrinyong.com/notes/mobile-game-release-testing-framework/",
@@ -160,24 +178,6 @@
       "id": "77528",
       "title": "Android Native PLT Hook 原理与实战：GOT 重定位偏移计算、页权限与 xHook",
       "link": "https://perrinyong.com/notes/native-hook-plt-hook/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77529",
-      "title": "Android OS 启动流程：内核、Init、Zygote 与 SystemServer",
-      "link": "https://perrinyong.com/notes/android-os-boot-sequence/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77530",
-      "title": "Android PSS 内存与 dumpsys meminfo：Unity 内存组成与排查方法",
-      "link": "https://perrinyong.com/notes/android-pss-memory-analysis/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

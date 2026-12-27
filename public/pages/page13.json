@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77629",
+      "title": "Unity 自定义实现 MeshRenderer 效果：脚本绘制 Mesh 与 Scene 视图点击拾取",
+      "link": "https://perrinyong.com/notes/uwa-answer-implement-mesh-renderer-effect/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77630",
+      "title": "Unity Android 跨语言互调实战：C#、Java JNI 与 Native C++ 链式调用",
+      "link": "https://perrinyong.com/notes/unity-csharp-java-native-interop/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77631",
       "title": "Unity Android 内存管理机制：分页映射、zRAM、kswapd 与 lmkd",
       "link": "https://perrinyong.com/notes/unity-android-memory-management/",
@@ -160,24 +178,6 @@
       "id": "77648",
       "title": "Unity GPU Instancing 详解：材质实例化、DrawMeshInstanced 与间接剔除",
       "link": "https://perrinyong.com/notes/gpu-instancing-applications/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77649",
-      "title": "Unity Graphics Tier 与 Quality Level 详解：Shader 变体、画质分档与 URP 演进",
-      "link": "https://perrinyong.com/notes/unity-graphics-tier-quality-level/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77650",
-      "title": "Unity Graphics.DrawMesh、GL 与 RenderTexture：直接绘制与 MRT 接口详解",
-      "link": "https://perrinyong.com/notes/unity-graphics-api/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

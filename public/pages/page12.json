@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77609",
+      "title": "Unity 光照衰减与阴影映射：衰减纹理、ShadowCaster Pass 与阴影宏",
+      "link": "https://perrinyong.com/notes/rendering-light-attenuation-shadows/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77610",
+      "title": "Unity 光照探针（Light Probes）详解：L2 球谐编码、四面体插值与布点规范",
+      "link": "https://perrinyong.com/notes/rendering-light-probes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77611",
       "title": "Unity 内存泄漏排查与修复：托管对象、原生资源与 Fake Null",
       "link": "https://perrinyong.com/notes/unity-memory-leak-optimization/",
@@ -160,24 +178,6 @@
       "id": "77628",
       "title": "Unity 自定义 UPM 资源包开发规范：目录布局、package.json 与 Git 分发",
       "link": "https://perrinyong.com/notes/unity-upm-custom-package/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77629",
-      "title": "Unity 自定义实现 MeshRenderer 效果：脚本绘制 Mesh 与 Scene 视图点击拾取",
-      "link": "https://perrinyong.com/notes/uwa-answer-implement-mesh-renderer-effect/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77630",
-      "title": "Unity Android 跨语言互调实战：C#、Java JNI 与 Native C++ 链式调用",
-      "link": "https://perrinyong.com/notes/unity-csharp-java-native-interop/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

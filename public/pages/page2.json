@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77454",
+      "title": "元认知（Metacognition）详解：Flavell 概念起源、计划-监控-评估模型与应用边界",
+      "link": "https://perrinyong.com/notes/metacognition-origin-development-application/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77455",
       "title": "云服务商 GPU 实例命名与芯片核验：NVIDIA、AMD 与出口管制边界",
       "link": "https://perrinyong.com/notes/cloud-provider-gpu-nvidia-analysis/",
@@ -169,15 +178,6 @@
       "id": "77473",
       "title": "OpenGL 核心机制与工具库详解：状态机上下文、GLFW/GLUT 与 GLAD/GLEW 选型",
       "link": "https://perrinyong.com/notes/opengl-notes/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77474",
-      "title": "OpenGL 与 Win32 C++ 窗口创建：WGL 上下文初始化与宽窄字符集（C2664）排查",
-      "link": "https://perrinyong.com/notes/computer-graphics-opengl-notes/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-26T00:00:00.000Z",
