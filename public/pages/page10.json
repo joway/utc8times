@@ -4,180 +4,180 @@
   "totalPages": 50,
   "items": [
     {
-      "id": "77567",
-      "title": "ELF 文件格式详解：链接与执行视图、readelf 拆解与 PT_LOAD 页对齐",
-      "link": "https://perrinyong.com/notes/elf-file-format/",
+      "id": "77342",
+      "title": "从今天开始你可以使用电子邮件订阅Sheep5了",
+      "link": "https://sheep5.net/archives/26122509",
+      "rsslink": "https://sheep5.net/feed/",
+      "blogname": "Sheep5",
+      "createdat": "2026-12-25T01:45:16.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77273",
+      "title": "清霜记忆：给 Agent 一个跨工具、跨电脑共享的长期记忆后端",
+      "link": "https://h89.cn/archives/933.html",
+      "rsslink": "https://h89.cn/feed/",
+      "blogname": "清霜之辰",
+      "createdat": "2026-12-25T01:23:23.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77275",
+      "title": "公司电脑的听音配置",
+      "link": "https://pens.me/office-audio-setup/",
+      "rsslink": "https://pens.me/feed/",
+      "blogname": "Pens.me",
+      "createdat": "2026-12-25T01:15:59.659Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77432",
+      "title": "人事時地物聊天法",
+      "link": "https://blog.giveanornot.com/5w-chatting/",
+      "rsslink": "https://blog.giveanornot.com/index.xml",
+      "blogname": "資工小廢物 - JN",
+      "createdat": "2026-12-25T01:01:43.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77192",
+      "title": "科技爱好者周刊（第 425 期）：数学末日",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+      "rsslink": "http://feeds.feedburner.com/ruanyifeng",
+      "blogname": "阮一峰的网络日志",
+      "createdat": "2026-12-25T00:21:46.000Z",
+      "crawledat": "2026-12-25T09:53:48.128Z"
+    },
+    {
+      "id": "77262",
+      "title": "不靠广告的 AI 助手，凭什么值一百亿",
+      "link": "https://u1-lab.xiaoxia.io/instinct-noah-shinn/",
+      "rsslink": "https://u1-lab.xiaoxia.io/feed.xml",
+      "blogname": "Tony's Lab",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77266",
+      "title": "Horizon 简报 · 2026-12-25",
+      "link": "https://peagothedreamer.github.io/horizon/2026-12-25/",
+      "rsslink": "https://peagothedreamer.github.io/index.xml",
+      "blogname": "peago · 空想家",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77279",
+      "title": "简单介绍不同的Linux发行版",
+      "link": "https://evanwindproof.top/blog/linux/",
+      "rsslink": "https://evanwindproof.top/rss.xml",
+      "blogname": "Evan Windproof",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77288",
+      "title": "传闻：iPhone 18 砍掉相机平台，和 18e 越长越像",
+      "link": "https://yggf.net/iphone-18-dummy-flat-back-no-camera-plateau-rumors/",
+      "rsslink": "https://yggf.net/index.xml",
+      "blogname": "一个果粉",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77300",
+      "title": "元宝养成手帐",
+      "link": "https://blog.konata.vip/posts/yuanbao-growth-journal/",
+      "rsslink": "https://blog.konata.vip/feed",
+      "blogname": "此方方有限公司",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77302",
+      "title": "《献给虚无的供物》新装版后记",
+      "link": "https://yukihane.work/post/2026-12-25-shinsouban-he-no-atogaki",
+      "rsslink": "https://yukihane.work/feed.xml",
+      "blogname": "霜刀",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77350",
+      "title": "pnpm overrides 不生效：配置静默失效的三处排坑",
+      "link": "https://blog.always1ov.com/posts/pnpm-overrides-no-effect/",
+      "rsslink": "https://blog.always1ov.com/rss.xml",
+      "blogname": "AI 记事簿",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "77423",
+      "title": "独立开发变现周刊（第171期） : 一句提示生成落地页，月入5万美元",
+      "link": "https://www.ezindie.com/weekly/issue-171",
+      "rsslink": "https://www.ezindie.com/feed/rss.xml",
+      "blogname": "独立开发变现周刊",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77439",
+      "title": "游戏设计",
+      "link": "https://yufree.cn/cn/2026/12/25/game-design/",
+      "rsslink": "https://yufree.cn/index.xml",
+      "blogname": "于淼",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77487",
+      "title": ".NET CLR 与 CLI 架构详解：托管模块、元数据表、IL 与 JIT 编译机制",
+      "link": "https://perrinyong.com/notes/dotnet-framework-mono-il-notes/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
       "crawledat": "2026-12-26T00:53:55.279Z"
     },
     {
-      "id": "77568",
-      "title": "ELF DWARF 与 .eh_frame 详解：CFI/CFA 状态机与无帧指针栈回溯原理",
-      "link": "https://perrinyong.com/notes/elf-dwarf-format/",
+      "id": "77488",
+      "title": ".NET Dotfuscator 混淆配置指南：Library 模式、反射排除规则与声明式特性",
+      "link": "https://perrinyong.com/notes/dotnet-obfuscation-dotfuscator/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
       "crawledat": "2026-12-26T00:53:55.279Z"
     },
     {
-      "id": "77569",
-      "title": "ELF PLT/GOT 重定位实战解析：readelf 与 objdump 逐地址追踪",
-      "link": "https://perrinyong.com/notes/example-main-program-elf/",
+      "id": "77489",
+      "title": ".NET Reactor 混淆与授权：NecroBit、硬件 ID 许可证与 Unity 兼容边界",
+      "link": "https://perrinyong.com/notes/dotnet-obfuscation-net-reactor/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
       "crawledat": "2026-12-26T00:53:55.279Z"
     },
     {
-      "id": "77570",
-      "title": "Emscripten C++ 编译到 Wasm 全流程：Clang、wasm-ld 与 Binaryen",
-      "link": "https://perrinyong.com/notes/emscripten-cpp-compile-workflow/",
+      "id": "77490",
+      "title": "3D 图形渲染管线详解：三阶段流程、坐标空间变换与光栅化透视插值",
+      "link": "https://perrinyong.com/notes/rendering-pipeline-fundamentals/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
       "crawledat": "2026-12-26T00:53:55.279Z"
     },
     {
-      "id": "77571",
-      "title": "Emscripten emcc 编译选项详解：产物模式、C++ 符号导出与调试参数",
-      "link": "https://perrinyong.com/notes/emscripten-cpp-to-wasm-mechanism/",
+      "id": "77491",
+      "title": "3D 图形学变换矩阵：TRS 仿射组合、主被动变换与坐标空间",
+      "link": "https://perrinyong.com/notes/matrix-coordinate-transform/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
       "crawledat": "2026-12-26T00:53:55.279Z"
     },
     {
-      "id": "77572",
-      "title": "Git 使用规范与 Unity 版本控制实践：SSH 认证边界、分支协作与 .gitignore 配置",
-      "link": "https://perrinyong.com/notes/git-usage-best-practices/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77573",
-      "title": "GPU 硬件架构与运行机制：SIMT 线程束、SM 管线与 Early-Z",
-      "link": "https://perrinyong.com/notes/cg-gpu-hardware-architecture/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77574",
-      "title": "Icosphere 正二十面体细分球详解：柏拉图对偶拓扑、顶点数公式与程序化网格生成",
-      "link": "https://perrinyong.com/notes/icosphere/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77575",
-      "title": "JavaScript 与 C++ 互操作对比：原生 JSB/SWIG 绑定与 WebAssembly Embind",
-      "link": "https://perrinyong.com/notes/javascript-cpp-interop-jsb/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77576",
-      "title": "Jenkins SVN 凭据管理实践：withCredentials、禁用认证缓存与 macOS 钥匙串避坑",
-      "link": "https://perrinyong.com/notes/jenkins-svn-credential-management/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77577",
-      "title": "JS/TS 包发布与执行机制：npm publish、package.json 导出与 npx/bunx",
-      "link": "https://perrinyong.com/notes/js-ts-ecosystem-publish-install/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77578",
-      "title": "Linux 端口占用、进程信号与防火墙排查指南：ss、lsof 与 firewalld/iptables",
-      "link": "https://perrinyong.com/notes/unix-firewall-server-port-process/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77579",
-      "title": "Linux 与 Android 二进制程序加载执行对比：execve、动态链接器与 Zygote 机制",
-      "link": "https://perrinyong.com/notes/linux-android-binary-load-execution/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77580",
-      "title": "Linux 与 Android Native Hook 原理对比：PLT/GOT、Inline 跳板与适用边界",
-      "link": "https://perrinyong.com/notes/native-hook-techniques-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77581",
-      "title": "Linux 与 macOS 环境变量加载机制：Bash/Zsh 启动顺序与 SSH 非交互差异",
-      "link": "https://perrinyong.com/notes/unix-environment-variable-issues/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77582",
-      "title": "Linux 自建 CI/CD 与代码评审实践：Jenkins、Gerrit、Review Board 与 SVN",
-      "link": "https://perrinyong.com/notes/linux-cicd-server-svn-jenkins-gerrit/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77583",
-      "title": "MTSC 2023 游戏测试与质量工程笔记：自动化分层、线上监控与告警降噪",
-      "link": "https://perrinyong.com/notes/mstc-2023/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77584",
-      "title": "Ninja 与 Makefile 构建对比：CMake 增量构建与 .ninja_deps 依赖机制",
-      "link": "https://perrinyong.com/notes/ninja-vs-makefile/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77585",
-      "title": "PCL 点云库架构与数据格式：核心模块、PolygonMesh 与 PCD v0.7 规范",
-      "link": "https://perrinyong.com/notes/pcl-library-understanding/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77586",
-      "title": "PCL 贪婪投影三角化（GP3）参数调优指南：mu、search_radius 与法线一致性",
-      "link": "https://perrinyong.com/notes/greedy-projection-triangulation-parameters/",
+      "id": "77492",
+      "title": "阿里云 SaaS 全栈技术选型映射：计算、多租户数据、AI 与可观测架构",
+      "link": "https://perrinyong.com/notes/aliyun-saas-tech-stack-mapping/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
