@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77527",
+      "title": "Android JAR、AAR 与 DEX 格式对比：归档结构、D8 编译与本地依赖陷阱",
+      "link": "https://perrinyong.com/notes/android-jar-aar/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77528",
+      "title": "Android Native PLT Hook 原理与实战：GOT 重定位偏移计算、页权限与 xHook",
+      "link": "https://perrinyong.com/notes/native-hook-plt-hook/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77529",
       "title": "Android OS 启动流程：内核、Init、Zygote 与 SystemServer",
       "link": "https://perrinyong.com/notes/android-os-boot-sequence/",
@@ -160,24 +178,6 @@
       "id": "77546",
       "title": "C# IEnumerable 与 foreach 机制详解：yield 状态机、结构体枚举器与 Cast/OfType 区别",
       "link": "https://perrinyong.com/notes/csharp-ienumerable/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77547",
-      "title": "C# Process 调用 Shell 命令：规避管道死锁与跨平台 CMD / Bash 实践",
-      "link": "https://perrinyong.com/notes/csharp-shell-command-invocation/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77548",
-      "title": "C# where 泛型约束详解：unmanaged、notnull 规则与免装箱机制",
-      "link": "https://perrinyong.com/notes/csharp-generic-where-constraint/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

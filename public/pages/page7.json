@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77507",
+      "title": "泊松表面重建（Poisson）数学原理：指示函数、散度变分与 Screened Poisson",
+      "link": "https://perrinyong.com/notes/poisson-reconstruction-concepts/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77508",
+      "title": "三维表面重建算法分类综述：显式（Delaunay/BPA/GP3）与隐式（RBF/MLS/Poisson）对比",
+      "link": "https://perrinyong.com/notes/surface-reconstruction-algorithm-taxonomy/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77509",
       "title": "什么是语言运行时（Runtime）：C CRT、JVM、.NET、CPython 与 FFI 互操作机制",
       "link": "https://perrinyong.com/notes/what-is-runtime/",
@@ -160,24 +178,6 @@
       "id": "77526",
       "title": "Android ART、Dalvik 与 JVM 对比：DEX 构建、混合编译与 JNI 原生边界",
       "link": "https://perrinyong.com/notes/android-app-runtime-environment/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77527",
-      "title": "Android JAR、AAR 与 DEX 格式对比：归档结构、D8 编译与本地依赖陷阱",
-      "link": "https://perrinyong.com/notes/android-jar-aar/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77528",
-      "title": "Android Native PLT Hook 原理与实战：GOT 重定位偏移计算、页权限与 xHook",
-      "link": "https://perrinyong.com/notes/native-hook-plt-hook/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

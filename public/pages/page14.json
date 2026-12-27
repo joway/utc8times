@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77647",
+      "title": "Unity GC 与 .NET GC 的关系：Boehm 垃圾回收、IL2CPP 与原生内存协同",
+      "link": "https://perrinyong.com/notes/uwa-answer-unity-and-dotnet-garbage-collection/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77648",
+      "title": "Unity GPU Instancing 详解：材质实例化、DrawMeshInstanced 与间接剔除",
+      "link": "https://perrinyong.com/notes/gpu-instancing-applications/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77649",
       "title": "Unity Graphics Tier 与 Quality Level 详解：Shader 变体、画质分档与 URP 演进",
       "link": "https://perrinyong.com/notes/unity-graphics-tier-quality-level/",
@@ -160,24 +178,6 @@
       "id": "77666",
       "title": "Unity SkinnedMeshRenderer 优化详解：Motion Vectors 双缓冲显存与蒙皮开销",
       "link": "https://perrinyong.com/notes/unity-skinned-mesh-renderer/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77667",
-      "title": "Unity Sprite Atlas 图集：延迟绑定、合批机制与 AB 分包策略",
-      "link": "https://perrinyong.com/notes/unity-atlas-sprite-atlas/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77668",
-      "title": "Unity SpriteAtlasManager.atlasRequested：编辑器与启动期过早触发排障",
-      "link": "https://perrinyong.com/notes/uwa-answer-editor-loaded-texture-atlas-conflict/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77587",
+      "title": "PCL GP3 贪婪投影三角化：算法原理、mu 与 search_radius 距离阈值",
+      "link": "https://perrinyong.com/notes/gpt-conceptual-understanding/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77588",
+      "title": "PyQt 与 PySide6 QSS 选择器语法指南：动态属性刷新与样式加载",
+      "link": "https://perrinyong.com/notes/pyqt-qss-selector-syntax/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77589",
       "title": "PySide6 多线程、信号槽与桌面 UI 模块化开发实践",
       "link": "https://perrinyong.com/notes/python-qt-overview/",
@@ -160,24 +178,6 @@
       "id": "77606",
       "title": "Unity 动画系统架构详解：Generic 与 Humanoid、Root Motion 与状态机",
       "link": "https://perrinyong.com/notes/unity-animation-system/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77607",
-      "title": "Unity 动画性能优化：AnimationClip 压缩格式（Stream/Dense）与常见误区纠偏",
-      "link": "https://perrinyong.com/notes/unity-animation-optimization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77608",
-      "title": "Unity 多平台自动打包脚本实战：Batchmode 命令行、Android 签名与 CI 排障",
-      "link": "https://perrinyong.com/notes/unity-auto-build-scripts/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

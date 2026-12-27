@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77567",
+      "title": "ELF 文件格式详解：链接与执行视图、readelf 拆解与 PT_LOAD 页对齐",
+      "link": "https://perrinyong.com/notes/elf-file-format/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77568",
+      "title": "ELF DWARF 与 .eh_frame 详解：CFI/CFA 状态机与无帧指针栈回溯原理",
+      "link": "https://perrinyong.com/notes/elf-dwarf-format/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77569",
       "title": "ELF PLT/GOT 重定位实战解析：readelf 与 objdump 逐地址追踪",
       "link": "https://perrinyong.com/notes/example-main-program-elf/",
@@ -160,24 +178,6 @@
       "id": "77586",
       "title": "PCL 贪婪投影三角化（GP3）参数调优指南：mu、search_radius 与法线一致性",
       "link": "https://perrinyong.com/notes/greedy-projection-triangulation-parameters/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77587",
-      "title": "PCL GP3 贪婪投影三角化：算法原理、mu 与 search_radius 距离阈值",
-      "link": "https://perrinyong.com/notes/gpt-conceptual-understanding/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77588",
-      "title": "PyQt 与 PySide6 QSS 选择器语法指南：动态属性刷新与样式加载",
-      "link": "https://perrinyong.com/notes/pyqt-qss-selector-syntax/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

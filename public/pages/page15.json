@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77667",
+      "title": "Unity Sprite Atlas 图集：延迟绑定、合批机制与 AB 分包策略",
+      "link": "https://perrinyong.com/notes/unity-atlas-sprite-atlas/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77668",
+      "title": "Unity SpriteAtlasManager.atlasRequested：编辑器与启动期过早触发排障",
+      "link": "https://perrinyong.com/notes/uwa-answer-editor-loaded-texture-atlas-conflict/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77669",
       "title": "Unity UGUI 动态列表项 Draw Call 优化：Canvas 深度合批与交叠边界",
       "link": "https://perrinyong.com/notes/uwa-answer-ugui-dynamic-item-draw-call/",
@@ -160,24 +178,6 @@
       "id": "77686",
       "title": "Unreal Engine UDIM 贴图与虚拟纹理（SVT）：1001 命名、导入参数与材质配置",
       "link": "https://perrinyong.com/notes/ue-udim-texture/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77687",
-      "title": "Unreal UI 架构实践：UMG 与 Slate 分工、C++ BindWidget 与蓝图解耦",
-      "link": "https://perrinyong.com/notes/unreal-ui-solution/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77688",
-      "title": "V8 中的 JavaScript 与 WebAssembly：编译分层、内存互调与 Unity WebGL 异常开销",
-      "link": "https://perrinyong.com/notes/webgl-logic-runtime-js-wasm/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

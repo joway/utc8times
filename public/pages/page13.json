@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77627",
+      "title": "Unity 资源路径与文件加载：特殊目录、StreamingAssets 与跨平台路径边界",
+      "link": "https://perrinyong.com/notes/unity-asset-path-file-loading/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77628",
+      "title": "Unity 自定义 UPM 资源包开发规范：目录布局、package.json 与 Git 分发",
+      "link": "https://perrinyong.com/notes/unity-upm-custom-package/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77629",
       "title": "Unity 自定义实现 MeshRenderer 效果：脚本绘制 Mesh 与 Scene 视图点击拾取",
       "link": "https://perrinyong.com/notes/uwa-answer-implement-mesh-renderer-effect/",
@@ -160,24 +178,6 @@
       "id": "77646",
       "title": "Unity Gamma 与 Linear 颜色空间详解：伽马校正、sRGB 公式与贴图采样排障",
       "link": "https://perrinyong.com/notes/gamma-correction-unity-linear-workflow/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77647",
-      "title": "Unity GC 与 .NET GC 的关系：Boehm 垃圾回收、IL2CPP 与原生内存协同",
-      "link": "https://perrinyong.com/notes/uwa-answer-unity-and-dotnet-garbage-collection/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77648",
-      "title": "Unity GPU Instancing 详解：材质实例化、DrawMeshInstanced 与间接剔除",
-      "link": "https://perrinyong.com/notes/gpu-instancing-applications/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
