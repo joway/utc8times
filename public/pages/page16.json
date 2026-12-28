@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77586",
+      "title": "PCL 贪婪投影三角化（GP3）参数调优指南：mu、search_radius 与法线一致性",
+      "link": "https://perrinyong.com/notes/greedy-projection-triangulation-parameters/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77587",
+      "title": "PCL GP3 贪婪投影三角化：算法原理、mu 与 search_radius 距离阈值",
+      "link": "https://perrinyong.com/notes/gpt-conceptual-understanding/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77588",
+      "title": "PyQt 与 PySide6 QSS 选择器语法指南：动态属性刷新与样式加载",
+      "link": "https://perrinyong.com/notes/pyqt-qss-selector-syntax/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77589",
+      "title": "PySide6 多线程、信号槽与桌面 UI 模块化开发实践",
+      "link": "https://perrinyong.com/notes/python-qt-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77590",
+      "title": "PySide6 与 PyQt .qrc 资源系统指南：pyside6-rcc 编译、图标与 QSS 路径",
+      "link": "https://perrinyong.com/notes/python-qt-resource-system/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77591",
+      "title": "PySide6 与 PyQt6 开发环境配置：Designer、UIC/RCC 工具链与 UI 主题库",
+      "link": "https://perrinyong.com/notes/pyqt-dev-resources-tools-env/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77592",
+      "title": "PySide6/Qt Model-View-Delegate 与 MVC 架构：职责边界与自定义 Model 实现",
+      "link": "https://perrinyong.com/notes/mvc-framework/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77593",
       "title": "Python __main__.py 与 __init__.py：python -m 包入口与安全文件改写",
       "link": "https://perrinyong.com/notes/python-fundamentals-and-applications/",
@@ -115,69 +178,6 @@
       "id": "77605",
       "title": "Unity 场景异步加载详解：LoadSceneAsync 0.9 卡点、Additive 与内存释放",
       "link": "https://perrinyong.com/notes/unity-scene-management/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77606",
-      "title": "Unity 动画系统架构详解：Generic 与 Humanoid、Root Motion 与状态机",
-      "link": "https://perrinyong.com/notes/unity-animation-system/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77607",
-      "title": "Unity 动画性能优化：AnimationClip 压缩格式（Stream/Dense）与常见误区纠偏",
-      "link": "https://perrinyong.com/notes/unity-animation-optimization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77608",
-      "title": "Unity 多平台自动打包脚本实战：Batchmode 命令行、Android 签名与 CI 排障",
-      "link": "https://perrinyong.com/notes/unity-auto-build-scripts/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77609",
-      "title": "Unity 光照衰减与阴影映射：衰减纹理、ShadowCaster Pass 与阴影宏",
-      "link": "https://perrinyong.com/notes/rendering-light-attenuation-shadows/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77610",
-      "title": "Unity 光照探针（Light Probes）详解：L2 球谐编码、四面体插值与布点规范",
-      "link": "https://perrinyong.com/notes/rendering-light-probes/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77611",
-      "title": "Unity 内存泄漏排查与修复：托管对象、原生资源与 Fake Null",
-      "link": "https://perrinyong.com/notes/unity-memory-leak-optimization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77612",
-      "title": "Unity 全局光照详解：Baked、Mixed 混合模式与光照探针",
-      "link": "https://perrinyong.com/notes/rendering-global-illumination/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

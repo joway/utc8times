@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77546",
+      "title": "C# IEnumerable 与 foreach 机制详解：yield 状态机、结构体枚举器与 Cast/OfType 区别",
+      "link": "https://perrinyong.com/notes/csharp-ienumerable/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77547",
+      "title": "C# Process 调用 Shell 命令：规避管道死锁与跨平台 CMD / Bash 实践",
+      "link": "https://perrinyong.com/notes/csharp-shell-command-invocation/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77548",
+      "title": "C# where 泛型约束详解：unmanaged、notnull 规则与免装箱机制",
+      "link": "https://perrinyong.com/notes/csharp-generic-where-constraint/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77549",
+      "title": "C++ 编译流程：Clang 预处理、AST、LLVM IR 与链接机制",
+      "link": "https://perrinyong.com/notes/cpp-compilation-pipeline/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77550",
+      "title": "C++ 构造、虚析构与生命周期规则：非虚构造、多态删除 UB 与局部指针返回",
+      "link": "https://perrinyong.com/notes/cpp-faq-and-notes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77551",
+      "title": "C++ 内置数组与 std::array 对比：零开销布局、指针退化与边界检查",
+      "link": "https://perrinyong.com/notes/cpp-builtin-array-vs-std-array/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77552",
+      "title": "C++ 虚函数与多态原理：vptr/vtable 内存布局与分派规则",
+      "link": "https://perrinyong.com/notes/cpp-virtual-function-polymorphism/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77553",
       "title": "C++ 主流工具链对比与演进：GCC、Clang/LLVM 与 MSVC 的架构、LTO 及 ABI 边界",
       "link": "https://perrinyong.com/notes/cpp-toolchain-history/",
@@ -115,69 +178,6 @@
       "id": "77565",
       "title": "ELF 程序装载与动态链接详解：PIC、重定位与 PLT/GOT 延迟绑定反汇编",
       "link": "https://perrinyong.com/notes/elf-execution-dynamic-linking/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77566",
-      "title": "ELF 符号表 .symtab 与 .dynsym 区别及 -fvisibility 符号可见性控制",
-      "link": "https://perrinyong.com/notes/elf-symbol-table-visibility/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77567",
-      "title": "ELF 文件格式详解：链接与执行视图、readelf 拆解与 PT_LOAD 页对齐",
-      "link": "https://perrinyong.com/notes/elf-file-format/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77568",
-      "title": "ELF DWARF 与 .eh_frame 详解：CFI/CFA 状态机与无帧指针栈回溯原理",
-      "link": "https://perrinyong.com/notes/elf-dwarf-format/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77569",
-      "title": "ELF PLT/GOT 重定位实战解析：readelf 与 objdump 逐地址追踪",
-      "link": "https://perrinyong.com/notes/example-main-program-elf/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77570",
-      "title": "Emscripten C++ 编译到 Wasm 全流程：Clang、wasm-ld 与 Binaryen",
-      "link": "https://perrinyong.com/notes/emscripten-cpp-compile-workflow/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77571",
-      "title": "Emscripten emcc 编译选项详解：产物模式、C++ 符号导出与调试参数",
-      "link": "https://perrinyong.com/notes/emscripten-cpp-to-wasm-mechanism/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77572",
-      "title": "Git 使用规范与 Unity 版本控制实践：SSH 认证边界、分支协作与 .gitignore 配置",
-      "link": "https://perrinyong.com/notes/git-usage-best-practices/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

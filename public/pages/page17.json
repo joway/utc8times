@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77606",
+      "title": "Unity 动画系统架构详解：Generic 与 Humanoid、Root Motion 与状态机",
+      "link": "https://perrinyong.com/notes/unity-animation-system/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77607",
+      "title": "Unity 动画性能优化：AnimationClip 压缩格式（Stream/Dense）与常见误区纠偏",
+      "link": "https://perrinyong.com/notes/unity-animation-optimization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77608",
+      "title": "Unity 多平台自动打包脚本实战：Batchmode 命令行、Android 签名与 CI 排障",
+      "link": "https://perrinyong.com/notes/unity-auto-build-scripts/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77609",
+      "title": "Unity 光照衰减与阴影映射：衰减纹理、ShadowCaster Pass 与阴影宏",
+      "link": "https://perrinyong.com/notes/rendering-light-attenuation-shadows/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77610",
+      "title": "Unity 光照探针（Light Probes）详解：L2 球谐编码、四面体插值与布点规范",
+      "link": "https://perrinyong.com/notes/rendering-light-probes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77611",
+      "title": "Unity 内存泄漏排查与修复：托管对象、原生资源与 Fake Null",
+      "link": "https://perrinyong.com/notes/unity-memory-leak-optimization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77612",
+      "title": "Unity 全局光照详解：Baked、Mixed 混合模式与光照探针",
+      "link": "https://perrinyong.com/notes/rendering-global-illumination/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77613",
       "title": "Unity 特效 Overdraw 检测指标详解：峰值、均值公式失真与相机采样陷阱",
       "link": "https://perrinyong.com/notes/uwa-answer-effect-overdraw-in-local-resource-check/",
@@ -115,69 +178,6 @@
       "id": "77625",
       "title": "Unity 转 Unreal Engine C++ 对照：Actor 架构、生命周期与蓝图加载",
       "link": "https://perrinyong.com/notes/unity-vs-unreal/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77626",
-      "title": "Unity 资源 GUID、FileID 与内存卸载机制：UnloadAsset 与 Destroy 边界",
-      "link": "https://perrinyong.com/notes/unity-asset-memory-load-unload/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77627",
-      "title": "Unity 资源路径与文件加载：特殊目录、StreamingAssets 与跨平台路径边界",
-      "link": "https://perrinyong.com/notes/unity-asset-path-file-loading/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77628",
-      "title": "Unity 自定义 UPM 资源包开发规范：目录布局、package.json 与 Git 分发",
-      "link": "https://perrinyong.com/notes/unity-upm-custom-package/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77629",
-      "title": "Unity 自定义实现 MeshRenderer 效果：脚本绘制 Mesh 与 Scene 视图点击拾取",
-      "link": "https://perrinyong.com/notes/uwa-answer-implement-mesh-renderer-effect/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77630",
-      "title": "Unity Android 跨语言互调实战：C#、Java JNI 与 Native C++ 链式调用",
-      "link": "https://perrinyong.com/notes/unity-csharp-java-native-interop/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77631",
-      "title": "Unity Android 内存管理机制：分页映射、zRAM、kswapd 与 lmkd",
-      "link": "https://perrinyong.com/notes/unity-android-memory-management/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77632",
-      "title": "Unity Android 真机调试全流程：ADB 无线连接、Profiler、断点与 Logcat",
-      "link": "https://perrinyong.com/notes/unity-android-debug-workflow/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

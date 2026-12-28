@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77646",
+      "title": "Unity Gamma 与 Linear 颜色空间详解：伽马校正、sRGB 公式与贴图采样排障",
+      "link": "https://perrinyong.com/notes/gamma-correction-unity-linear-workflow/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77647",
+      "title": "Unity GC 与 .NET GC 的关系：Boehm 垃圾回收、IL2CPP 与原生内存协同",
+      "link": "https://perrinyong.com/notes/uwa-answer-unity-and-dotnet-garbage-collection/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77648",
+      "title": "Unity GPU Instancing 详解：材质实例化、DrawMeshInstanced 与间接剔除",
+      "link": "https://perrinyong.com/notes/gpu-instancing-applications/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77649",
+      "title": "Unity Graphics Tier 与 Quality Level 详解：Shader 变体、画质分档与 URP 演进",
+      "link": "https://perrinyong.com/notes/unity-graphics-tier-quality-level/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77650",
+      "title": "Unity Graphics.DrawMesh、GL 与 RenderTexture：直接绘制与 MRT 接口详解",
+      "link": "https://perrinyong.com/notes/unity-graphics-api/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77651",
+      "title": "Unity IL2CPP 原理剖析：AOT 编译管线、libil2cpp 运行时与常见误区",
+      "link": "https://perrinyong.com/notes/unity-il2cpp/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77652",
+      "title": "Unity iOS 自动化构建：导出 Xcode 工程、证书签名与 xcodebuild 打包 IPA",
+      "link": "https://perrinyong.com/notes/unity-xcode-ios-build-pipeline/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77653",
       "title": "Unity Legacy 动画精度裁剪（f3）后 Rotation 曲线自动补帧与体积膨胀解析",
       "link": "https://perrinyong.com/notes/uwa-answer-legacy-animation-compression-rotation-frames/",
@@ -115,69 +178,6 @@
       "id": "77665",
       "title": "Unity ShaderLab 语法详解：标签、渲染状态与 HLSL 语义绑定",
       "link": "https://perrinyong.com/notes/unity-shader-shaderlab-syntax/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77666",
-      "title": "Unity SkinnedMeshRenderer 优化详解：Motion Vectors 双缓冲显存与蒙皮开销",
-      "link": "https://perrinyong.com/notes/unity-skinned-mesh-renderer/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77667",
-      "title": "Unity Sprite Atlas 图集：延迟绑定、合批机制与 AB 分包策略",
-      "link": "https://perrinyong.com/notes/unity-atlas-sprite-atlas/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77668",
-      "title": "Unity SpriteAtlasManager.atlasRequested：编辑器与启动期过早触发排障",
-      "link": "https://perrinyong.com/notes/uwa-answer-editor-loaded-texture-atlas-conflict/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77669",
-      "title": "Unity UGUI 动态列表项 Draw Call 优化：Canvas 深度合批与交叠边界",
-      "link": "https://perrinyong.com/notes/uwa-answer-ugui-dynamic-item-draw-call/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77670",
-      "title": "Unity UGUI 核心机制：Canvas 渲染模式、Canvas Scaler 适配公式与透明网格剔除",
-      "link": "https://perrinyong.com/notes/unity-ugui/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77671",
-      "title": "Unity UGUI 频繁 SetActive 优化：Canvas 重建、CanvasGroup 与显隐方案权衡",
-      "link": "https://perrinyong.com/notes/uwa-answer-optimize-frequent-set-active-ui/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77672",
-      "title": "Unity UGUI Image 与 RawImage 区别详解：四种显示模式、UV Rect 与合批边界",
-      "link": "https://perrinyong.com/notes/unity-image-raw-image/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

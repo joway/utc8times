@@ -4,6 +4,87 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "76892",
+      "title": "改个大小写，就能接管 LiteLLM 网关",
+      "link": "https://madneal.com/post/litellm-proxy-cvss-9-9-bypass/",
+      "rsslink": "https://madneal.com/index.xml",
+      "blogname": "Neal 的博客",
+      "createdat": "2026-12-19T06:46:00.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "77182",
+      "title": "先写些垃圾出来 & You are what you say",
+      "link": "https://timqian.com/posts/2026-12-19/",
+      "rsslink": "https://timqian.com/feed.xml",
+      "blogname": "Tim Qian",
+      "createdat": "2026-12-19T05:34:31.000Z",
+      "crawledat": "2026-12-22T20:40:53.890Z"
+    },
+    {
+      "id": "76246",
+      "title": "UU 远程收费后，我用开源方案把鸿蒙平板连回了工作电脑",
+      "link": "https://www.irubik.cn/life/harmony-pad-remote-office.html",
+      "rsslink": "https://www.irubik.cn/rss.xml",
+      "blogname": "irubik · 魔方与 AI 学习笔记",
+      "createdat": "2026-12-19T04:00:00.000Z",
+      "crawledat": "2026-12-18T17:37:55.850Z"
+    },
+    {
+      "id": "76830",
+      "title": "#192 – 六年的轉變 / 為什麼我沒有五年目標 / AI 剪輯課早鳥 ®️雷蒙週報",
+      "link": "https://raymondhouch.com/newsletter/192/",
+      "rsslink": "https://raymondhouch.com/feed",
+      "blogname": "雷蒙三十",
+      "createdat": "2026-12-19T03:23:59.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "76705",
+      "title": "风骚律师s03e07",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-19-better-call-saul-s03e07.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-19T03:22:46.000Z",
+      "crawledat": "2026-12-21T03:59:24.682Z"
+    },
+    {
+      "id": "76701",
+      "title": "AI 禁用与大公司",
+      "link": "https://scottyeung.top/2026/ai-ban-and-big-companies/",
+      "rsslink": "http://scottyeung.top/atom.xml",
+      "blogname": "YeungYeah 的乱写地",
+      "createdat": "2026-12-19T02:32:00.000Z",
+      "crawledat": "2026-12-21T03:59:24.682Z"
+    },
+    {
+      "id": "77196",
+      "title": "欧盟对TikTok开出137亿天价罚单，因为成瘾性设计",
+      "link": "https://www.techug.com/post/tiktok-europe-fine-addictive-design/",
+      "rsslink": "http://www.techug.com/feed",
+      "blogname": "程序师",
+      "createdat": "2026-12-19T02:25:58.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "76693",
+      "title": "职场上的霸凌式提问",
+      "link": "https://blog.est.im/2026/stderr-39",
+      "rsslink": "http://feeds.feedburner.com/initiative",
+      "blogname": "Est's Blog",
+      "createdat": "2026-12-19T01:14:00.000Z",
+      "crawledat": "2026-12-19T03:53:56.273Z"
+    },
+    {
+      "id": "76911",
+      "title": "无第三方库的图片灯箱：CSP nonce、SSR 不动、R2 原链路四条约束怎么同时守住",
+      "link": "https://exia.de5.net/p/lightbox-no-deps",
+      "rsslink": "https://exia.de5.net/rss.xml",
+      "blogname": "Exia Blog",
+      "createdat": "2026-12-19T01:00:00.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
       "id": "76829",
       "title": "你的博客值多少钱？Blog Worth",
       "link": "https://liudon.com/posts/blog-worth/",
@@ -100,87 +181,6 @@
       "rsslink": "https://yutengfei.com/zh/rss.xml",
       "blogname": "Andrew David W.Y. — 研究与实践",
       "createdat": "2026-12-19T00:00:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76932",
-      "title": "Apple Watch 两个 AI 功能被推迟：常听惹争议",
-      "link": "https://yggf.net/watchos-27-3-siri-recap-live-rewind-delayed/",
-      "rsslink": "https://yggf.net/index.xml",
-      "blogname": "一个果粉",
-      "createdat": "2026-12-19T00:00:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76989",
-      "title": "我是怎样构建 JOps for Jenkins 的",
-      "link": "https://www.pystone.net/notes/building-jops-for-jenkins/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-19T00:00:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76990",
-      "title": "AI Agent 已经可以执行构建了，为什么还需要 Jenkins？——谈谈 JOps for Jenkins 的设计",
-      "link": "https://www.pystone.net/notes/jenkins-build-identity-blog/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-19T00:00:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "77117",
-      "title": "我是怎样构建 JOps for Jenkins 的",
-      "link": "https://perrinyong.com/notes/building-jops-for-jenkins/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-19T00:00:00.000Z",
-      "crawledat": "2026-12-22T20:40:53.890Z"
-    },
-    {
-      "id": "77118",
-      "title": "AI Agent 已经可以执行构建了，为什么还需要 Jenkins？——谈谈 JOps for Jenkins 的设计",
-      "link": "https://perrinyong.com/notes/jenkins-build-identity-blog/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-19T00:00:00.000Z",
-      "crawledat": "2026-12-22T20:40:53.890Z"
-    },
-    {
-      "id": "76706",
-      "title": "顺心茶馆",
-      "link": "https://www.seis-jun.xyz/blog/2026-12-19-Satisfying-Teahouse.html",
-      "rsslink": "https://www.seis-jun.xyz/atom.xml",
-      "blogname": "seisamuse",
-      "createdat": "2026-12-18T23:40:43.000Z",
-      "crawledat": "2026-12-21T03:59:24.682Z"
-    },
-    {
-      "id": "76692",
-      "title": "How I Use My Android Phone to Direct My AI Assistant",
-      "link": "https://jimmysong.io/blog/android-personal-ai-control/",
-      "rsslink": "https://jimmysong.io/index.xml",
-      "blogname": "云原生",
-      "createdat": "2026-12-18T21:45:00.000Z",
-      "crawledat": "2026-12-19T03:53:56.273Z"
-    },
-    {
-      "id": "72638",
-      "title": "团队卡住，通常不是没人干活",
-      "link": "https://time-friend.com/zh/archive/how-agent-teams-keep-moving/",
-      "rsslink": "https://time-friend.com/zh/index.xml",
-      "blogname": "Time Friend",
-      "createdat": "2026-12-18T20:00:00.000Z",
-      "crawledat": "2026-12-06T15:15:25.039Z"
-    },
-    {
-      "id": "76743",
-      "title": "兔兔的新玩具，是一台树莓派 400",
-      "link": "https://www.yukicat.net/3872/",
-      "rsslink": "https://www.yukicat.net/feed/",
-      "blogname": "雪猫社",
-      "createdat": "2026-12-18T18:15:12.000Z",
       "crawledat": "2026-12-21T22:22:39.978Z"
     }
   ]

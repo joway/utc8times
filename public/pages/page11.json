@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77439",
+      "title": "游戏设计",
+      "link": "https://yufree.cn/cn/2026/12/25/game-design/",
+      "rsslink": "https://yufree.cn/index.xml",
+      "blogname": "于淼",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77487",
+      "title": ".NET CLR 与 CLI 架构详解：托管模块、元数据表、IL 与 JIT 编译机制",
+      "link": "https://perrinyong.com/notes/dotnet-framework-mono-il-notes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77488",
+      "title": ".NET Dotfuscator 混淆配置指南：Library 模式、反射排除规则与声明式特性",
+      "link": "https://perrinyong.com/notes/dotnet-obfuscation-dotfuscator/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77489",
+      "title": ".NET Reactor 混淆与授权：NecroBit、硬件 ID 许可证与 Unity 兼容边界",
+      "link": "https://perrinyong.com/notes/dotnet-obfuscation-net-reactor/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77490",
+      "title": "3D 图形渲染管线详解：三阶段流程、坐标空间变换与光栅化透视插值",
+      "link": "https://perrinyong.com/notes/rendering-pipeline-fundamentals/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77491",
+      "title": "3D 图形学变换矩阵：TRS 仿射组合、主被动变换与坐标空间",
+      "link": "https://perrinyong.com/notes/matrix-coordinate-transform/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77492",
+      "title": "阿里云 SaaS 全栈技术选型映射：计算、多租户数据、AI 与可观测架构",
+      "link": "https://perrinyong.com/notes/aliyun-saas-tech-stack-mapping/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77493",
       "title": "阿里云核心产品与技术概念总览：计算存储、PolarDB、网络与 PAI 大模型选型边界",
       "link": "https://perrinyong.com/notes/aliyun-product-tech-concept-overview/",
@@ -115,69 +178,6 @@
       "id": "77505",
       "title": "浏览器 WebGL 跨平台运行边界：ANGLE 图形转译、沙盒限制与小游戏容器",
       "link": "https://perrinyong.com/notes/webgl-unity3d-framework-quick-reference/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77506",
-      "title": "密码学基础与 C# 加密实践：哈希、数字签名与 AES/RSA 常见陷阱",
-      "link": "https://perrinyong.com/notes/infosec-cryptography/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77507",
-      "title": "泊松表面重建（Poisson）数学原理：指示函数、散度变分与 Screened Poisson",
-      "link": "https://perrinyong.com/notes/poisson-reconstruction-concepts/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77508",
-      "title": "三维表面重建算法分类综述：显式（Delaunay/BPA/GP3）与隐式（RBF/MLS/Poisson）对比",
-      "link": "https://perrinyong.com/notes/surface-reconstruction-algorithm-taxonomy/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77509",
-      "title": "什么是语言运行时（Runtime）：C CRT、JVM、.NET、CPython 与 FFI 互操作机制",
-      "link": "https://perrinyong.com/notes/what-is-runtime/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77510",
-      "title": "实时渲染基础光照模型：辐射度学、Lambert 漫反射与 Phong/Blinn-Phong 着色",
-      "link": "https://perrinyong.com/notes/rendering-basic-lighting/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77511",
-      "title": "手机游戏版本发布测试框架：六维上线门禁、真机分层与自动化分工清单",
-      "link": "https://perrinyong.com/notes/mobile-game-release-testing-framework/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77512",
-      "title": "微信小游戏与小程序架构对比：运行时模型与 WebGL 适配边界",
-      "link": "https://perrinyong.com/notes/wechat-minigame-vs-miniprogram-framework-diff/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

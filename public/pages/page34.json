@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77048",
+      "title": "萨迦寺",
+      "link": "https://gujianzhu.wiki/architecture/sajiasi/",
+      "rsslink": "https://gujianzhu.wiki/rss.xml",
+      "blogname": "古建漫游指南",
+      "createdat": "2026-12-21T17:18:30.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "76917",
+      "title": "它敢拿全人类下注，因为你让它忠于公司",
+      "link": "https://lu.wiki/blog/2026-12-22-reckless-self-improvement/",
+      "rsslink": "https://lu.wiki/feed.xml",
+      "blogname": "迷鹿 MiLu · Leo Lu",
+      "createdat": "2026-12-21T16:00:00.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "77064",
+      "title": "写给福强，2026 年岁末 by ChatGPT",
+      "link": "http://afoo.me/posts/2026-12-22-a-letter-from-chatgpt.html",
+      "rsslink": "https://afoo.me/feeds.xml",
+      "blogname": "福强说 一个架构士的思考与沉淀",
+      "createdat": "2026-12-21T16:00:00.000Z",
+      "crawledat": "2026-12-22T20:40:53.890Z"
+    },
+    {
+      "id": "77073",
+      "title": "Looki 别只用来看漫画：把它接进自己的智能体",
+      "link": "https://dusays.com/posts/904/",
+      "rsslink": "https://dusays.com/atom.xml",
+      "blogname": "杜老师说",
+      "createdat": "2026-12-21T16:00:00.000Z",
+      "crawledat": "2026-12-22T20:40:53.890Z"
+    },
+    {
+      "id": "77315",
+      "title": "AI 技能热榜也能被刷爆：skills.sh 投毒事件给我们的三条提醒",
+      "link": "https://shenye.indevs.in/post/6",
+      "rsslink": "https://shenye.indevs.in/rss.xml",
+      "blogname": "深夜频段 · BY K",
+      "createdat": "2026-12-21T16:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "78090",
+      "title": "两个人的 AI 怎么加好友？从 Muse Network 和 Shared Spaces 说起",
+      "link": "https://gaocegege.com/Blog/genai/muse-network",
+      "rsslink": "https://gaocegege.com/Blog/rss.xml",
+      "blogname": "gaocegege",
+      "createdat": "2026-12-21T16:00:00.000Z",
+      "crawledat": "2026-12-27T19:26:19.495Z"
+    },
+    {
+      "id": "78091",
+      "title": "DeepSeek 3FS 是如何设计和实现的",
+      "link": "https://gaocegege.com/Blog/genai/deepseek-3fs",
+      "rsslink": "https://gaocegege.com/Blog/rss.xml",
+      "blogname": "gaocegege",
+      "createdat": "2026-12-21T16:00:00.000Z",
+      "crawledat": "2026-12-27T19:26:19.495Z"
+    },
+    {
       "id": "76877",
       "title": "Anthropic 为什么找 SpaceX 补算力？从需求到机房交付要等多久？",
       "link": "https://yangxuan.ai/anthropic-spacex-compute-timeline/",
@@ -103,6 +166,15 @@
       "crawledat": "2026-12-25T18:19:44.606Z"
     },
     {
+      "id": "78361",
+      "title": "Observer家族新成员之CPU压力监测PressureObserver",
+      "link": "https://www.zhangxinxu.com/wordpress/2026/12/cpu-pressure-observer/",
+      "rsslink": "http://www.zhangxinxu.com/wordpress/?feed=rss2",
+      "blogname": "张鑫旭-鑫空间-鑫生活",
+      "createdat": "2026-12-21T11:48:51.000Z",
+      "crawledat": "2026-12-28T00:34:12.030Z"
+    },
+    {
       "id": "76816",
       "title": "PCDN 刷流量怎么办：让 AI 自动出 IP/ASN 黑名单",
       "link": "https://blog.renfei.net/posts/1626402130325676147",
@@ -110,78 +182,6 @@
       "blogname": "任霏博客",
       "createdat": "2026-12-21T11:19:37.000Z",
       "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76899",
-      "title": "怀北滑雪体验",
-      "link": "http://www.popsite.cn/2026/12/21/20261221-huaibei-snowing/",
-      "rsslink": "https://popsite.cn/atom.xml",
-      "blogname": "大江小浪",
-      "createdat": "2026-12-21T10:22:06.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76827",
-      "title": "Podman教程2: 进阶实践——GPU透传、GUI、输入法与避坑经验",
-      "link": "https://localfreedom.pages.dev/p/podman%E6%95%99%E7%A8%8B2-%E8%BF%9B%E9%98%B6%E5%AE%9E%E8%B7%B5gpu%E9%80%8F%E4%BC%A0gui%E8%BE%93%E5%85%A5%E6%B3%95%E4%B8%8E%E9%81%BF%E5%9D%91%E7%BB%8F%E9%AA%8C/",
-      "rsslink": "https://localfreedom.pages.dev/index.xml",
-      "blogname": "局域自由",
-      "createdat": "2026-12-21T10:12:22.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76879",
-      "title": "美国立法要求数据中心自付新增用电成本，居民电费会降吗？",
-      "link": "https://yangxuan.ai/data-center-grid-costs/",
-      "rsslink": "https://yangxuan.ai/feed/",
-      "blogname": "杨轩的博客:AI×投资实盘记录",
-      "createdat": "2026-12-21T09:29:35.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76709",
-      "title": "人类的未来是 Platonic 主宰的吗？",
-      "link": "https://blog.est.im/2026/stdin-26",
-      "rsslink": "http://feeds.feedburner.com/initiative",
-      "blogname": "Est's Blog",
-      "createdat": "2026-12-21T09:04:00.000Z",
-      "crawledat": "2026-12-21T14:15:21.858Z"
-    },
-    {
-      "id": "76765",
-      "title": "每执行一次 mtp-detect，Kindle 就断开 USB 连接",
-      "link": "https://sjdhome.com/posts/kindle-libmtp-reset-on-close/",
-      "rsslink": "https://sjdhome.com/blog/atom.xml",
-      "blogname": "sjdhome blog",
-      "createdat": "2026-12-21T09:02:50.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "77348",
-      "title": "Notion 写完自动发布到 Hugo：我用豆包工作搭的博客发布工作流",
-      "link": "https://sheep5.net/archives/notion-hugo-publish-workflow",
-      "rsslink": "https://sheep5.net/feed/",
-      "blogname": "Sheep5",
-      "createdat": "2026-12-21T07:48:57.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "77349",
-      "title": "从 Typecho 迁移到 Hugo：我为什么放弃动态博客，改用静态博客？",
-      "link": "https://sheep5.net/archives/26122115",
-      "rsslink": "https://sheep5.net/feed/",
-      "blogname": "Sheep5",
-      "createdat": "2026-12-21T07:21:24.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "77097",
-      "title": "假面试连穿币安和 1Password",
-      "link": "https://madneal.com/post/fake-interview-binance-1password/",
-      "rsslink": "https://madneal.com/index.xml",
-      "blogname": "Neal 的博客",
-      "createdat": "2026-12-21T07:00:00.000Z",
-      "crawledat": "2026-12-22T20:40:53.890Z"
     }
   ]
 }

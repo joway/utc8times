@@ -4,6 +4,69 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77566",
+      "title": "ELF 符号表 .symtab 与 .dynsym 区别及 -fvisibility 符号可见性控制",
+      "link": "https://perrinyong.com/notes/elf-symbol-table-visibility/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77567",
+      "title": "ELF 文件格式详解：链接与执行视图、readelf 拆解与 PT_LOAD 页对齐",
+      "link": "https://perrinyong.com/notes/elf-file-format/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77568",
+      "title": "ELF DWARF 与 .eh_frame 详解：CFI/CFA 状态机与无帧指针栈回溯原理",
+      "link": "https://perrinyong.com/notes/elf-dwarf-format/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77569",
+      "title": "ELF PLT/GOT 重定位实战解析：readelf 与 objdump 逐地址追踪",
+      "link": "https://perrinyong.com/notes/example-main-program-elf/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77570",
+      "title": "Emscripten C++ 编译到 Wasm 全流程：Clang、wasm-ld 与 Binaryen",
+      "link": "https://perrinyong.com/notes/emscripten-cpp-compile-workflow/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77571",
+      "title": "Emscripten emcc 编译选项详解：产物模式、C++ 符号导出与调试参数",
+      "link": "https://perrinyong.com/notes/emscripten-cpp-to-wasm-mechanism/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77572",
+      "title": "Git 使用规范与 Unity 版本控制实践：SSH 认证边界、分支协作与 .gitignore 配置",
+      "link": "https://perrinyong.com/notes/git-usage-best-practices/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77573",
       "title": "GPU 硬件架构与运行机制：SIMT 线程束、SM 管线与 Early-Z",
       "link": "https://perrinyong.com/notes/cg-gpu-hardware-architecture/",
@@ -115,69 +178,6 @@
       "id": "77585",
       "title": "PCL 点云库架构与数据格式：核心模块、PolygonMesh 与 PCD v0.7 规范",
       "link": "https://perrinyong.com/notes/pcl-library-understanding/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77586",
-      "title": "PCL 贪婪投影三角化（GP3）参数调优指南：mu、search_radius 与法线一致性",
-      "link": "https://perrinyong.com/notes/greedy-projection-triangulation-parameters/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77587",
-      "title": "PCL GP3 贪婪投影三角化：算法原理、mu 与 search_radius 距离阈值",
-      "link": "https://perrinyong.com/notes/gpt-conceptual-understanding/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77588",
-      "title": "PyQt 与 PySide6 QSS 选择器语法指南：动态属性刷新与样式加载",
-      "link": "https://perrinyong.com/notes/pyqt-qss-selector-syntax/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77589",
-      "title": "PySide6 多线程、信号槽与桌面 UI 模块化开发实践",
-      "link": "https://perrinyong.com/notes/python-qt-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77590",
-      "title": "PySide6 与 PyQt .qrc 资源系统指南：pyside6-rcc 编译、图标与 QSS 路径",
-      "link": "https://perrinyong.com/notes/python-qt-resource-system/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77591",
-      "title": "PySide6 与 PyQt6 开发环境配置：Designer、UIC/RCC 工具链与 UI 主题库",
-      "link": "https://perrinyong.com/notes/pyqt-dev-resources-tools-env/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77592",
-      "title": "PySide6/Qt Model-View-Delegate 与 MVC 架构：职责边界与自定义 Model 实现",
-      "link": "https://perrinyong.com/notes/mvc-framework/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
