@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77502",
+      "title": "计算机图形学 3D 数学基础：坐标系手性、MVP 变换、NDC 深度与法线矩阵",
+      "link": "https://perrinyong.com/notes/cg-3d-math-fundamentals/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77503",
+      "title": "计算机图形学齐次坐标原理：射影几何、w 分量与 4x4 透视投影变换",
+      "link": "https://perrinyong.com/notes/homogeneous-coordinates-transform/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77504",
+      "title": "浏览器 H5、App WebView 与微信/抖音小游戏 WebGL 运行环境差异对比",
+      "link": "https://perrinyong.com/notes/h5-webgl-framework-comparison/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77505",
+      "title": "浏览器 WebGL 跨平台运行边界：ANGLE 图形转译、沙盒限制与小游戏容器",
+      "link": "https://perrinyong.com/notes/webgl-unity3d-framework-quick-reference/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77506",
       "title": "密码学基础与 C# 加密实践：哈希、数字签名与 AES/RSA 常见陷阱",
       "link": "https://perrinyong.com/notes/infosec-cryptography/",
@@ -142,42 +178,6 @@
       "id": "77521",
       "title": "Airtest 与 Poco 底层架构剖析：UIObjectProxy 惰性求值、JSON-RPC 与 Unity SDK 扩展",
       "link": "https://perrinyong.com/notes/airtest-poco-architecture-internals/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77522",
-      "title": "Airtest 与 Poco 游戏自动化测试指南：图像识别与控件树选型架构",
-      "link": "https://perrinyong.com/notes/airtest-project-knowledge-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77523",
-      "title": "Android 应用启动流程：ATMS/AMS、Zygote Fork 与 ActivityThread",
-      "link": "https://perrinyong.com/notes/android-application-launch-process/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77524",
-      "title": "Android 应用签名与 CI 密钥管理：zipalign、apksigner 与 AAB",
-      "link": "https://perrinyong.com/notes/android-app-signing-key-management/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77525",
-      "title": "Android 游戏自动化测试：ADB Shell、Monkey 压测与 Logcat 排障",
-      "link": "https://perrinyong.com/notes/android-game-automation-adb-monkey-log/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

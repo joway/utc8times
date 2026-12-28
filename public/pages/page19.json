@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77642",
+      "title": "Unity C# LINQ 延迟执行与 GC 性能剖析：堆分配来源、闭包陷阱与零分配替代方案",
+      "link": "https://perrinyong.com/notes/unity-linq-usage-performance/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77643",
+      "title": "Unity Compute Shader 详解：线程组、groupshared 共享内存与性能优化",
+      "link": "https://perrinyong.com/notes/cg-gpu-programming-compute-shader/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77644",
+      "title": "Unity Draw Call 与 Batching 合批详解：Batch、SetPass Call 区别与合批选型",
+      "link": "https://perrinyong.com/notes/unity-draw-call-batching/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77645",
+      "title": "Unity Editor 进入 Play Mode 回调顺序：InitializeOnLoad、静态初始化与域重载",
+      "link": "https://perrinyong.com/notes/unity-script-lifecycle-execution-order/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77646",
       "title": "Unity Gamma 与 Linear 颜色空间详解：伽马校正、sRGB 公式与贴图采样排障",
       "link": "https://perrinyong.com/notes/gamma-correction-unity-linear-workflow/",
@@ -142,42 +178,6 @@
       "id": "77661",
       "title": "Unity Object.Destroy 与 DestroyImmediate：销毁时机、Fake Null 判空与内存边界",
       "link": "https://perrinyong.com/notes/unity-destroy/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77662",
-      "title": "Unity Overdraw 优化实战：Scene 视图盲区与 UGUI 降填充率指南",
-      "link": "https://perrinyong.com/notes/unity-overdraw/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77663",
-      "title": "Unity Resources.UnloadAsset 卸载 Sprite：为何 Texture2D 仍驻留内存",
-      "link": "https://perrinyong.com/notes/uwa-answer-resources-unload-asset-behavior/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77664",
-      "title": "Unity ScriptableObject 详解：共享配置数据、生命周期与运行时持久化边界",
-      "link": "https://perrinyong.com/notes/unity-scriptable-object/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77665",
-      "title": "Unity ShaderLab 语法详解：标签、渲染状态与 HLSL 语义绑定",
-      "link": "https://perrinyong.com/notes/unity-shader-shaderlab-syntax/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

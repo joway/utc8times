@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77602",
+      "title": "Unity 编辑器扩展 IMGUI 指南：OnGUI 事件循环、布局接口与 UI Toolkit 对比",
+      "link": "https://perrinyong.com/notes/unity-editor-extension-imgui/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77603",
+      "title": "Unity 编辑器扩展 MenuItem 与 ContextMenu 详解：菜单挂载、快捷键、校验函数与 Undo",
+      "link": "https://perrinyong.com/notes/unity-editor-extension/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77604",
+      "title": "Unity 材质贴图冗余引用排查：m_SavedProperties、GetDependencies 与 AB 包剔除边界",
+      "link": "https://perrinyong.com/notes/uwa-answer-unity-material-texture-redundancy/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77605",
+      "title": "Unity 场景异步加载详解：LoadSceneAsync 0.9 卡点、Additive 与内存释放",
+      "link": "https://perrinyong.com/notes/unity-scene-management/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77606",
       "title": "Unity 动画系统架构详解：Generic 与 Humanoid、Root Motion 与状态机",
       "link": "https://perrinyong.com/notes/unity-animation-system/",
@@ -142,42 +178,6 @@
       "id": "77621",
       "title": "Unity 渲染顺序优先级详解：Camera Depth、RenderQueue 与 Sorting Layer",
       "link": "https://perrinyong.com/notes/unity-rendering-order/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77622",
-      "title": "Unity 移动端自动化测试实战：ADB、Airtest 与 Poco 命令行及排障",
-      "link": "https://perrinyong.com/notes/adb-airtest-poco-tips-tricks/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77623",
-      "title": "Unity 原生插件开发：C# 与 C++ P/Invoke 互调、回调与 Android ABI",
-      "link": "https://perrinyong.com/notes/unity-native-programming-csharp-cpp-interop/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77624",
-      "title": "Unity 运行时内存组成：Managed 堆、Native 堆、GC 与 OOM 峰值",
-      "link": "https://perrinyong.com/notes/unity-memory-composition/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77625",
-      "title": "Unity 转 Unreal Engine C++ 对照：Actor 架构、生命周期与蓝图加载",
-      "link": "https://perrinyong.com/notes/unity-vs-unreal/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
