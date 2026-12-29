@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77522",
+      "title": "Airtest 与 Poco 游戏自动化测试指南：图像识别与控件树选型架构",
+      "link": "https://perrinyong.com/notes/airtest-project-knowledge-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77523",
+      "title": "Android 应用启动流程：ATMS/AMS、Zygote Fork 与 ActivityThread",
+      "link": "https://perrinyong.com/notes/android-application-launch-process/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77524",
+      "title": "Android 应用签名与 CI 密钥管理：zipalign、apksigner 与 AAB",
+      "link": "https://perrinyong.com/notes/android-app-signing-key-management/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77525",
+      "title": "Android 游戏自动化测试：ADB Shell、Monkey 压测与 Logcat 排障",
+      "link": "https://perrinyong.com/notes/android-game-automation-adb-monkey-log/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77526",
       "title": "Android ART、Dalvik 与 JVM 对比：DEX 构建、混合编译与 JNI 原生边界",
       "link": "https://perrinyong.com/notes/android-app-runtime-environment/",
@@ -142,42 +178,6 @@
       "id": "77541",
       "title": "C# 可空类型与空值运算符：值与引用可空边界、?. / ?? 短路与假空陷阱",
       "link": "https://perrinyong.com/notes/csharp-nullable-types-null-operators/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77542",
-      "title": "C# 委托与事件底层原理：MulticastDelegate 不可变性、IL 封装与内存泄漏边界",
-      "link": "https://perrinyong.com/notes/csharp-delegate-event-deep-dive/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77543",
-      "title": "C# 异常处理机制详解：throw 与 throw ex 堆栈差异、InnerException 与重抛规范",
-      "link": "https://perrinyong.com/notes/csharp-exception-handling/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77544",
-      "title": "C# CIL/IL 中间语言指南：求值栈模型、call 与 callvirt 及装箱指令解析",
-      "link": "https://perrinyong.com/notes/cil-language-learning/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77545",
-      "title": "C# GetHashCode 与 Equals 重写详解：Dictionary 哈希冲突与 IEquatable",
-      "link": "https://perrinyong.com/notes/csharp-gethashcode/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

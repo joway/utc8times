@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77622",
+      "title": "Unity 移动端自动化测试实战：ADB、Airtest 与 Poco 命令行及排障",
+      "link": "https://perrinyong.com/notes/adb-airtest-poco-tips-tricks/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77623",
+      "title": "Unity 原生插件开发：C# 与 C++ P/Invoke 互调、回调与 Android ABI",
+      "link": "https://perrinyong.com/notes/unity-native-programming-csharp-cpp-interop/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77624",
+      "title": "Unity 运行时内存组成：Managed 堆、Native 堆、GC 与 OOM 峰值",
+      "link": "https://perrinyong.com/notes/unity-memory-composition/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77625",
+      "title": "Unity 转 Unreal Engine C++ 对照：Actor 架构、生命周期与蓝图加载",
+      "link": "https://perrinyong.com/notes/unity-vs-unreal/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77626",
       "title": "Unity 资源 GUID、FileID 与内存卸载机制：UnloadAsset 与 Destroy 边界",
       "link": "https://perrinyong.com/notes/unity-asset-memory-load-unload/",
@@ -142,42 +178,6 @@
       "id": "77641",
       "title": "Unity C# CPU 耗时优化：跨层调用开销、Transform 缓存与高频 API 避坑",
       "link": "https://perrinyong.com/notes/unity-csharp-cpu-performance-optimization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77642",
-      "title": "Unity C# LINQ 延迟执行与 GC 性能剖析：堆分配来源、闭包陷阱与零分配替代方案",
-      "link": "https://perrinyong.com/notes/unity-linq-usage-performance/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77643",
-      "title": "Unity Compute Shader 详解：线程组、groupshared 共享内存与性能优化",
-      "link": "https://perrinyong.com/notes/cg-gpu-programming-compute-shader/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77644",
-      "title": "Unity Draw Call 与 Batching 合批详解：Batch、SetPass Call 区别与合批选型",
-      "link": "https://perrinyong.com/notes/unity-draw-call-batching/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77645",
-      "title": "Unity Editor 进入 Play Mode 回调顺序：InitializeOnLoad、静态初始化与域重载",
-      "link": "https://perrinyong.com/notes/unity-script-lifecycle-execution-order/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
