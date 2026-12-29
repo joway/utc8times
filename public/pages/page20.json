@@ -4,6 +4,24 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77597",
+      "title": "Snapdragon Profiler 安卓 Adreno GPU 性能分析：抓帧模式、硬件计数器与瓶颈排查",
+      "link": "https://perrinyong.com/notes/snapdragon-profiler-usage/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77598",
+      "title": "SVN 命令行与 Unity 管理指南：忽略规则、Peg Revision 与 Authz 权限",
+      "link": "https://perrinyong.com/notes/svn-usage-management-guide/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77599",
       "title": "Three.js 与 Babylon.js 架构对比：渲染循环、工具链与 WebGPU 选型",
       "link": "https://perrinyong.com/notes/webgl-threejs-babylonjs-overview/",
@@ -160,24 +178,6 @@
       "id": "77616",
       "title": "Unity 纹理导入与压缩详解：ASTC 内存计算、Mipmap、Read/Write 与 Alpha 溢色",
       "link": "https://perrinyong.com/notes/unity-texture-knowledge/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77617",
-      "title": "Unity 相机与视口机制：视锥体投影计算、Clear Flags 与分层剔除",
-      "link": "https://perrinyong.com/notes/unity-camera-screen/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77618",
-      "title": "Unity 性能优化排查清单：CPU、GPU 与内存瓶颈定位总纲",
-      "link": "https://perrinyong.com/notes/unity-performance-optimization-knowledge-map/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
