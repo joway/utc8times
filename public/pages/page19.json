@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77579",
+      "title": "Linux 与 Android 二进制程序加载执行对比：execve、动态链接器与 Zygote 机制",
+      "link": "https://perrinyong.com/notes/linux-android-binary-load-execution/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77580",
+      "title": "Linux 与 Android Native Hook 原理对比：PLT/GOT、Inline 跳板与适用边界",
+      "link": "https://perrinyong.com/notes/native-hook-techniques-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77581",
+      "title": "Linux 与 macOS 环境变量加载机制：Bash/Zsh 启动顺序与 SSH 非交互差异",
+      "link": "https://perrinyong.com/notes/unix-environment-variable-issues/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77582",
       "title": "Linux 自建 CI/CD 与代码评审实践：Jenkins、Gerrit、Review Board 与 SVN",
       "link": "https://perrinyong.com/notes/linux-cicd-server-svn-jenkins-gerrit/",
@@ -151,33 +178,6 @@
       "id": "77598",
       "title": "SVN 命令行与 Unity 管理指南：忽略规则、Peg Revision 与 Authz 权限",
       "link": "https://perrinyong.com/notes/svn-usage-management-guide/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77599",
-      "title": "Three.js 与 Babylon.js 架构对比：渲染循环、工具链与 WebGPU 选型",
-      "link": "https://perrinyong.com/notes/webgl-threejs-babylonjs-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77600",
-      "title": "UE 二进制插件兼容问题与延伸：BuildId 校验、模块加载失败与 C++ ABI 边界",
-      "link": "https://perrinyong.com/notes/ue-binary-plugin-compatibility/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77601",
-      "title": "Unity 3D 世界空间 UI 合批打断排查：SpriteRenderer、TextMeshPro 与遮挡权衡",
-      "link": "https://perrinyong.com/notes/uwa-answer-unity-world-space-ui-batching-break/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

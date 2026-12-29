@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77559",
+      "title": "Cocos Creator 3.8 JSB 手动绑定：C++ 与 se::ScriptEngine 机制详解",
+      "link": "https://perrinyong.com/notes/cocos-jsb/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77560",
+      "title": "Cocos Creator 3.x 双内核架构解析：Web 端 TS/Wasm 与原生 C++ JSB 运行时",
+      "link": "https://perrinyong.com/notes/cocos-engine-tech/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77561",
+      "title": "Cocos2d-x 3.x 架构与老项目维护指南：C++ 核心模块与 Android NDK 构建",
+      "link": "https://perrinyong.com/notes/cocos2dx-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77562",
       "title": "Cocos2d-x 3.x Lua 与 JSB C++ 绑定：tolua++ 与 SpiderMonkey 机制详解",
       "link": "https://perrinyong.com/notes/cocos2dx-binding/",
@@ -151,33 +178,6 @@
       "id": "77578",
       "title": "Linux 端口占用、进程信号与防火墙排查指南：ss、lsof 与 firewalld/iptables",
       "link": "https://perrinyong.com/notes/unix-firewall-server-port-process/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77579",
-      "title": "Linux 与 Android 二进制程序加载执行对比：execve、动态链接器与 Zygote 机制",
-      "link": "https://perrinyong.com/notes/linux-android-binary-load-execution/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77580",
-      "title": "Linux 与 Android Native Hook 原理对比：PLT/GOT、Inline 跳板与适用边界",
-      "link": "https://perrinyong.com/notes/native-hook-techniques-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77581",
-      "title": "Linux 与 macOS 环境变量加载机制：Bash/Zsh 启动顺序与 SSH 非交互差异",
-      "link": "https://perrinyong.com/notes/unix-environment-variable-issues/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

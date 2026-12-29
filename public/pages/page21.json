@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77619",
+      "title": "Unity 序列化规则详解：SerializeField、类型边界与数据持久化选型",
+      "link": "https://perrinyong.com/notes/unity-serialization-deserialization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77620",
+      "title": "Unity 渲染路径与光源类型：前向（Forward）与延迟渲染（Deferred）对比",
+      "link": "https://perrinyong.com/notes/rendering-paths-light-types/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77621",
+      "title": "Unity 渲染顺序优先级详解：Camera Depth、RenderQueue 与 Sorting Layer",
+      "link": "https://perrinyong.com/notes/unity-rendering-order/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77622",
       "title": "Unity 移动端自动化测试实战：ADB、Airtest 与 Poco 命令行及排障",
       "link": "https://perrinyong.com/notes/adb-airtest-poco-tips-tricks/",
@@ -151,33 +178,6 @@
       "id": "77638",
       "title": "Unity BatchMode 命令行调用指南：-executeMethod、退出码与自动化脚本",
       "link": "https://perrinyong.com/notes/unity-batch-mode/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77639",
-      "title": "Unity C# 内存与 GC 优化：增量 GC 边界、装箱闭包与零分配实践",
-      "link": "https://perrinyong.com/notes/unity-csharp-memory-gc-optimization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77640",
-      "title": "Unity C# 预处理指令与 Conditional 特性对比：平台宏重叠陷阱与条件编译规范",
-      "link": "https://perrinyong.com/notes/unity-csharp-preprocessor-directives/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77641",
-      "title": "Unity C# CPU 耗时优化：跨层调用开销、Transform 缓存与高频 API 避坑",
-      "link": "https://perrinyong.com/notes/unity-csharp-cpu-performance-optimization/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

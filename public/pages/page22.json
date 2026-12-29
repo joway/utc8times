@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77639",
+      "title": "Unity C# 内存与 GC 优化：增量 GC 边界、装箱闭包与零分配实践",
+      "link": "https://perrinyong.com/notes/unity-csharp-memory-gc-optimization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77640",
+      "title": "Unity C# 预处理指令与 Conditional 特性对比：平台宏重叠陷阱与条件编译规范",
+      "link": "https://perrinyong.com/notes/unity-csharp-preprocessor-directives/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77641",
+      "title": "Unity C# CPU 耗时优化：跨层调用开销、Transform 缓存与高频 API 避坑",
+      "link": "https://perrinyong.com/notes/unity-csharp-cpu-performance-optimization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77642",
       "title": "Unity C# LINQ 延迟执行与 GC 性能剖析：堆分配来源、闭包陷阱与零分配替代方案",
       "link": "https://perrinyong.com/notes/unity-linq-usage-performance/",
@@ -151,33 +178,6 @@
       "id": "77658",
       "title": "Unity Mesh 网格结构详解：顶点裂变、16/32 位索引、SubMesh 合批与优化",
       "link": "https://perrinyong.com/notes/unity-mesh/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77659",
-      "title": "Unity MonoBehaviour 回调开销与 UpdateManager 优化：原理、收益与边界",
-      "link": "https://perrinyong.com/notes/unity-monobehaviour-message-optimization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77660",
-      "title": "Unity NavMesh 寻路原理：A* 路径走廊、漏斗算法、RVO 避障与动态挖洞",
-      "link": "https://perrinyong.com/notes/unity-navmesh/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77661",
-      "title": "Unity Object.Destroy 与 DestroyImmediate：销毁时机、Fake Null 判空与内存边界",
-      "link": "https://perrinyong.com/notes/unity-destroy/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77659",
+      "title": "Unity MonoBehaviour 回调开销与 UpdateManager 优化：原理、收益与边界",
+      "link": "https://perrinyong.com/notes/unity-monobehaviour-message-optimization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77660",
+      "title": "Unity NavMesh 寻路原理：A* 路径走廊、漏斗算法、RVO 避障与动态挖洞",
+      "link": "https://perrinyong.com/notes/unity-navmesh/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77661",
+      "title": "Unity Object.Destroy 与 DestroyImmediate：销毁时机、Fake Null 判空与内存边界",
+      "link": "https://perrinyong.com/notes/unity-destroy/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77662",
       "title": "Unity Overdraw 优化实战：Scene 视图盲区与 UGUI 降填充率指南",
       "link": "https://perrinyong.com/notes/unity-overdraw/",
@@ -151,33 +178,6 @@
       "id": "77678",
       "title": "Unity WebGL DllImport 与 .jslib 调用全链路：符号链接与字符串传递",
       "link": "https://perrinyong.com/notes/webgl-wasm-js-interop-principles/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77679",
-      "title": "Unity、Mono、IL2CPP 与 .NET 的关系详解：脚本后端选型与 AOT 边界",
-      "link": "https://perrinyong.com/notes/unity-mono-il2cpp-dotnet-relationship/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77680",
-      "title": "Unreal 多模块插件开发与编译：Build.cs 依赖隔离、_API 导出宏与 LNK2019 排障",
-      "link": "https://perrinyong.com/notes/unreal-plugin-multi-module-build/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77681",
-      "title": "Unreal 构建与打包系统详解：UBT、UAT BuildCookRun 与 CI 自动化排障",
-      "link": "https://perrinyong.com/notes/unreal-build-system/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

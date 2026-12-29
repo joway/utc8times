@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77449",
+      "title": "线性代数基变换与相似矩阵（P⁻¹AP）：坐标翻译机制与 3D 图形学应用",
+      "link": "https://perrinyong.com/notes/linear-algebra-basis-transformation/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77450",
+      "title": "向量化编程（SIMD）与面向数据批处理（ECS/SoA）：缓存局部性与 OOP 边界",
+      "link": "https://perrinyong.com/notes/vectorized-programming/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77451",
+      "title": "游戏程序员核心竞争力：计算机底层基础、引擎深耕与工具链交付",
+      "link": "https://perrinyong.com/notes/game-programmer-core-competency/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77452",
       "title": "游戏研发生命周期：七大阶段、里程碑门禁与 QA 准出标准",
       "link": "https://perrinyong.com/notes/game-development-lifecycle/",
@@ -151,33 +178,6 @@
       "id": "77468",
       "title": "Linux tar/zip 与 Bandizip（bz.exe）命令行：压缩解压参数与 CI 避坑指南",
       "link": "https://perrinyong.com/notes/compression-decompression-tools/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77469",
-      "title": "macOS 开发环境配置指南：终端工具、Python/Java 多版本与 SSH 远程访问",
-      "link": "https://perrinyong.com/notes/macos-dev-usage-tips/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77470",
-      "title": "macOS Homebrew 路径架构：Apple Silicon 与 Intel 差异、Mono 与快捷键指南",
-      "link": "https://perrinyong.com/notes/macos-usage-tips/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77471",
-      "title": "npm 依赖管理与构建脚本机制：package-lock、npm ci 与生命周期钩子",
-      "link": "https://perrinyong.com/notes/web-ecosystem-technologies/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-26T00:00:00.000Z",
