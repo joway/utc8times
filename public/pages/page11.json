@@ -4,6 +4,123 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77474",
+      "title": "OpenGL 与 Win32 C++ 窗口创建：WGL 上下文初始化与宽窄字符集（C2664）排查",
+      "link": "https://perrinyong.com/notes/computer-graphics-opengl-notes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77475",
+      "title": "OpenGL 帧缓冲详解：前后双缓冲、SwapBuffers、深度模板缓冲与离屏 FBO",
+      "link": "https://perrinyong.com/notes/cg-front-back-other-buffers/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77476",
+      "title": "Python 3 核心机制与工程脚本实践：迭代器、生成器与 subprocess",
+      "link": "https://perrinyong.com/notes/python3-fundamentals/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77477",
+      "title": "Sobel 算子边缘检测：梯度卷积核推导、方向角与 Shader 实现",
+      "link": "https://perrinyong.com/notes/sobel-operator/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77478",
+      "title": "Sublime Text 配置 MinGW 编译运行 C/C++：CMD 控制台输入与编码配置",
+      "link": "https://perrinyong.com/notes/sublime-compile-run-c/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77479",
+      "title": "TypeScript 与 JavaScript 编译机制详解：类型擦除、类降级与私有字段差异",
+      "link": "https://perrinyong.com/notes/javascript-typescript-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77480",
+      "title": "Unity 引擎源码与内部实现排查指南：UnityCsReference、ILSpy/dnSpy 与 C++ 边界",
+      "link": "https://perrinyong.com/notes/unity-engine-research-tips/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77481",
+      "title": "Unity 主线程阻塞、脚本异常隔离与 IDisposable 非托管资源释放机制",
+      "link": "https://perrinyong.com/notes/unity-engine-architecture/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77482",
+      "title": "Unity Cubemap 与 Skybox 实现详解：六面体、全景图配置与接缝排查",
+      "link": "https://perrinyong.com/notes/unity-cubemap-skybox/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77483",
+      "title": "Unity Material、Texture、Map 与 Shader 区别详解：职责边界、sRGB 与着色绑定",
+      "link": "https://perrinyong.com/notes/unity-map-material-texture-relationship/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77484",
+      "title": "Unity OnValidate、Gizmos 与组件 enabled 详解：触发边界与 SetActive 区别",
+      "link": "https://perrinyong.com/notes/unity-tips-and-tools/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77485",
+      "title": "Unix/Linux Shell 脚本基础：Shebang、source 作用域与文件权限",
+      "link": "https://perrinyong.com/notes/shell-unix-scripting-basics/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77486",
+      "title": "Webhook 原理与实战指南：HTTP 事件回调、HMAC 验签与 curl 调试",
+      "link": "https://perrinyong.com/notes/webhook-basics/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77713",
       "title": "WeKnora NAS 部署：SSRF、外置盘 S3 与只读 MCP 排坑",
       "link": "https://blog.always1ov.com/posts/weknora-nas-deploy/",
@@ -64,123 +181,6 @@
       "rsslink": "https://peagothedreamer.github.io/index.xml",
       "blogname": "peago · 空想家",
       "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-27T19:26:19.495Z"
-    },
-    {
-      "id": "78014",
-      "title": "比四大发明还牛！我国这 3 样东西，让全世界掏了两千年腰包",
-      "link": "https://shilongzai.com/posts/p-7fb897046756af86/",
-      "rsslink": "https://shilongzai.com/feed.xml",
-      "blogname": "石龙仔文库",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-27T19:26:19.495Z"
-    },
-    {
-      "id": "78024",
-      "title": "传闻：Mac 触屏下放要等多久？Air 最早 2028",
-      "link": "https://yggf.net/macbook-touchscreen-rollout-timeline-rumors/",
-      "rsslink": "https://yggf.net/index.xml",
-      "blogname": "一个果粉",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-27T19:26:19.495Z"
-    },
-    {
-      "id": "78562",
-      "title": "不装数据库的博客",
-      "link": "https://blog.samoye.bond/posts/desk-objects-and-blog/",
-      "rsslink": "https://blog.samoye.bond/feed.xml",
-      "blogname": "余白 · YOHAKU",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-28T21:58:49.039Z"
-    },
-    {
-      "id": "78563",
-      "title": "冬夜便利店与热罐装咖啡",
-      "link": "https://blog.samoye.bond/posts/winter-convenience-store-coffee/",
-      "rsslink": "https://blog.samoye.bond/feed.xml",
-      "blogname": "余白 · YOHAKU",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-28T21:58:49.039Z"
-    },
-    {
-      "id": "77413",
-      "title": "这篇文章已被删除",
-      "link": "https://www.seis-jun.xyz/blog/2026-12-26-this-paper-has-been-deleted.html",
-      "rsslink": "https://www.seis-jun.xyz/atom.xml",
-      "blogname": "seisamuse",
-      "createdat": "2026-12-25T23:40:43.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77768",
-      "title": "AI 说测试通过了，然后呢？",
-      "link": "https://www.tortorse.com/archives/ai-says-tests-passed-now-what/",
-      "rsslink": "https://www.tortorse.com/atom.xml",
-      "blogname": "愆伏",
-      "createdat": "2026-12-25T23:08:57.000Z",
-      "crawledat": "2026-12-27T19:26:19.495Z"
-    },
-    {
-      "id": "77429",
-      "title": "群体智能的表现与泛化",
-      "link": "https://dreams.plus/blog/2026/0026-qun-ti-zhi-neng-de-fan-hua",
-      "rsslink": "https://dreams.plus/rss.xml",
-      "blogname": "但为君故",
-      "createdat": "2026-12-25T22:47:41.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77424",
-      "title": "给自己魔改了个 Mac 资源监控：极轻量宽屏驾驶舱版 AirStats",
-      "link": "https://www.mereith.com/post/211",
-      "rsslink": "https://www.mereith.com/feed.xml",
-      "blogname": "Mereith's Blog",
-      "createdat": "2026-12-25T22:10:26.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77232",
-      "title": "写在言泉输入法项目启动一周年 续",
-      "link": "https://nicrosoft.net/blog/2355/",
-      "rsslink": "https://nicrosoft.net/blog/feed/",
-      "blogname": "农码生涯 无酒无花",
-      "createdat": "2026-12-25T17:58:13.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "77233",
-      "title": "How I Run My Own Qwen4 at Home and Access It from Anywhere for Free",
-      "link": "https://garymeng.com/4000.html",
-      "rsslink": "https://garymeng.com/feed/",
-      "blogname": "Gary's Blog",
-      "createdat": "2026-12-25T16:59:49.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "78375",
-      "title": "公共生活与私人生活中的退出权",
-      "link": "https://stephenleng.com/cn/tui-chu-quan/",
-      "rsslink": "https://stephenleng.com/cn/feed/",
-      "blogname": "心的道理",
-      "createdat": "2026-12-25T16:47:59.000Z",
-      "crawledat": "2026-12-28T00:34:12.030Z"
-    },
-    {
-      "id": "77276",
-      "title": "查内控的人，自己没做内控",
-      "link": "https://lu.wiki/blog/2026-12-26-audit-ai-rules/",
-      "rsslink": "https://lu.wiki/feed.xml",
-      "blogname": "迷鹿 MiLu · Leo Lu",
-      "createdat": "2026-12-25T16:00:00.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "77720",
-      "title": "2026年终总结：2026，也没什么大不了",
-      "link": "https://hijiangtao.github.io/2026/12/26/Letter-to-2026/",
-      "rsslink": "https://hijiangtao.github.io/feed.xml",
-      "blogname": "Joe's Blog",
-      "createdat": "2026-12-25T16:00:00.000Z",
       "crawledat": "2026-12-27T19:26:19.495Z"
     }
   ]

@@ -4,6 +4,123 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77624",
+      "title": "Unity 运行时内存组成：Managed 堆、Native 堆、GC 与 OOM 峰值",
+      "link": "https://perrinyong.com/notes/unity-memory-composition/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77625",
+      "title": "Unity 转 Unreal Engine C++ 对照：Actor 架构、生命周期与蓝图加载",
+      "link": "https://perrinyong.com/notes/unity-vs-unreal/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77626",
+      "title": "Unity 资源 GUID、FileID 与内存卸载机制：UnloadAsset 与 Destroy 边界",
+      "link": "https://perrinyong.com/notes/unity-asset-memory-load-unload/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77627",
+      "title": "Unity 资源路径与文件加载：特殊目录、StreamingAssets 与跨平台路径边界",
+      "link": "https://perrinyong.com/notes/unity-asset-path-file-loading/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77628",
+      "title": "Unity 自定义 UPM 资源包开发规范：目录布局、package.json 与 Git 分发",
+      "link": "https://perrinyong.com/notes/unity-upm-custom-package/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77629",
+      "title": "Unity 自定义实现 MeshRenderer 效果：脚本绘制 Mesh 与 Scene 视图点击拾取",
+      "link": "https://perrinyong.com/notes/uwa-answer-implement-mesh-renderer-effect/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77630",
+      "title": "Unity Android 跨语言互调实战：C#、Java JNI 与 Native C++ 链式调用",
+      "link": "https://perrinyong.com/notes/unity-csharp-java-native-interop/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77631",
+      "title": "Unity Android 内存管理机制：分页映射、zRAM、kswapd 与 lmkd",
+      "link": "https://perrinyong.com/notes/unity-android-memory-management/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77632",
+      "title": "Unity Android 真机调试全流程：ADB 无线连接、Profiler、断点与 Logcat",
+      "link": "https://perrinyong.com/notes/unity-android-debug-workflow/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77633",
+      "title": "Unity API 兼容级别与 .NET 版本选型：.NET Standard 2.1 与 csc.rsp 配置",
+      "link": "https://perrinyong.com/notes/dotnet-version-notes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77634",
+      "title": "Unity Assembly Definition (.asmdef) 程序集编译隔离与包管理依赖机制",
+      "link": "https://perrinyong.com/notes/unity-assembly-definition-package-manager/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77635",
+      "title": "Unity AssetBundle 内存生命周期：LZ4/LZMA 压缩、加载 API 与 Unload 卸载策略",
+      "link": "https://perrinyong.com/notes/unity-asset-bundle/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77636",
+      "title": "Unity AssetPostprocessor 动画导入后处理：曲线剔除、精度裁剪与缓存避坑",
+      "link": "https://perrinyong.com/notes/unity-asset-import-postprocess-animation-optimization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77637",
       "title": "Unity AudioClip 加载方式：Vorbis、ADPCM 与内存开销取舍",
       "link": "https://perrinyong.com/notes/unity-audio/",
@@ -61,123 +178,6 @@
       "id": "77643",
       "title": "Unity Compute Shader 详解：线程组、groupshared 共享内存与性能优化",
       "link": "https://perrinyong.com/notes/cg-gpu-programming-compute-shader/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77644",
-      "title": "Unity Draw Call 与 Batching 合批详解：Batch、SetPass Call 区别与合批选型",
-      "link": "https://perrinyong.com/notes/unity-draw-call-batching/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77645",
-      "title": "Unity Editor 进入 Play Mode 回调顺序：InitializeOnLoad、静态初始化与域重载",
-      "link": "https://perrinyong.com/notes/unity-script-lifecycle-execution-order/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77646",
-      "title": "Unity Gamma 与 Linear 颜色空间详解：伽马校正、sRGB 公式与贴图采样排障",
-      "link": "https://perrinyong.com/notes/gamma-correction-unity-linear-workflow/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77647",
-      "title": "Unity GC 与 .NET GC 的关系：Boehm 垃圾回收、IL2CPP 与原生内存协同",
-      "link": "https://perrinyong.com/notes/uwa-answer-unity-and-dotnet-garbage-collection/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77648",
-      "title": "Unity GPU Instancing 详解：材质实例化、DrawMeshInstanced 与间接剔除",
-      "link": "https://perrinyong.com/notes/gpu-instancing-applications/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77649",
-      "title": "Unity Graphics Tier 与 Quality Level 详解：Shader 变体、画质分档与 URP 演进",
-      "link": "https://perrinyong.com/notes/unity-graphics-tier-quality-level/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77650",
-      "title": "Unity Graphics.DrawMesh、GL 与 RenderTexture：直接绘制与 MRT 接口详解",
-      "link": "https://perrinyong.com/notes/unity-graphics-api/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77651",
-      "title": "Unity IL2CPP 原理剖析：AOT 编译管线、libil2cpp 运行时与常见误区",
-      "link": "https://perrinyong.com/notes/unity-il2cpp/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77652",
-      "title": "Unity iOS 自动化构建：导出 Xcode 工程、证书签名与 xcodebuild 打包 IPA",
-      "link": "https://perrinyong.com/notes/unity-xcode-ios-build-pipeline/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77653",
-      "title": "Unity Legacy 动画精度裁剪（f3）后 Rotation 曲线自动补帧与体积膨胀解析",
-      "link": "https://perrinyong.com/notes/uwa-answer-legacy-animation-compression-rotation-frames/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77654",
-      "title": "Unity Linear 空间 RenderTexture 色值变大详解：sRGB 公式与 ReadWrite 设置",
-      "link": "https://perrinyong.com/notes/uwa-answer-linear-color-space-render-texture-value/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77655",
-      "title": "Unity LOD 技术与工具调研：LODGroup、HLOD、Shader LOD 与减面边界",
-      "link": "https://perrinyong.com/notes/lod-tools-survey/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77656",
-      "title": "Unity Material 材质参数详解：Standard/URP Lit 通道、渲染模式与实例化避坑",
-      "link": "https://perrinyong.com/notes/unity-material/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

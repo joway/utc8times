@@ -4,6 +4,123 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77116",
+      "title": "知识获取、整理与复用",
+      "link": "https://perrinyong.com/notes/knowledge-acquisition-organization-reuse/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-20T00:00:00.000Z",
+      "crawledat": "2026-12-22T20:40:53.890Z"
+    },
+    {
+      "id": "77257",
+      "title": "独立开发周记 201：本周的主线就是离线",
+      "link": "https://shudao.wang/blog/weekly/weekly-201",
+      "rsslink": "https://www.shudao.wang/feed.xml",
+      "blogname": "Indie Dev Weekly",
+      "createdat": "2026-12-20T00:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
+      "id": "76704",
+      "title": "晚餐",
+      "link": "https://www.seis-jun.xyz/blog/2026-12-20-dinner.html",
+      "rsslink": "https://www.seis-jun.xyz/atom.xml",
+      "blogname": "seisamuse",
+      "createdat": "2026-12-19T23:40:43.000Z",
+      "crawledat": "2026-12-21T03:59:24.682Z"
+    },
+    {
+      "id": "76740",
+      "title": "开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单",
+      "link": "https://icodeq.com/2026/9ee22d38feb6/",
+      "rsslink": "https://icodeq.com/feed.xml",
+      "blogname": "ZkeqのCoding日志",
+      "createdat": "2026-12-19T22:11:48.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "76924",
+      "title": "把整张卡片飞进文章页",
+      "link": "https://blog.gogei.top/posts/c8a71f30/",
+      "rsslink": "https://blog.gogei.top/atom.xml",
+      "blogname": "Gogei 的静默日志",
+      "createdat": "2026-12-19T21:30:00.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "76742",
+      "title": "软盘考古学：如何存档软盘",
+      "link": "https://blog.save-web.org/blog/2026/12/19/floppy-archaeology-how-to/",
+      "rsslink": "https://blog.save-web.org/feed/",
+      "blogname": "Save The Web Project",
+      "createdat": "2026-12-19T21:16:05.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "72714",
+      "title": "让一台电脑同时跑 macOS 和 Windows：装 PVE 前先迁移 EFI 引导",
+      "link": "https://time-friend.com/zh/archive/move-windows-efi-before-installing-pve/",
+      "rsslink": "https://time-friend.com/zh/index.xml",
+      "blogname": "Time Friend",
+      "createdat": "2026-12-19T20:00:00.000Z",
+      "crawledat": "2026-12-09T09:42:47.813Z"
+    },
+    {
+      "id": "77181",
+      "title": "果园里挂满了各种水果，享受你够得到并且味道还不坏的那个",
+      "link": "https://timqian.com/posts/2026-12-19-2/",
+      "rsslink": "https://timqian.com/feed.xml",
+      "blogname": "Tim Qian",
+      "createdat": "2026-12-19T17:50:36.000Z",
+      "crawledat": "2026-12-22T20:40:53.890Z"
+    },
+    {
+      "id": "76987",
+      "title": "苹果大战2：从一张图片到一段动画，我用 AI 完成了一次视频创作实验",
+      "link": "https://www.irubik.cn/ai/apple-battle-2.html",
+      "rsslink": "https://www.irubik.cn/rss.xml",
+      "blogname": "irubik · 魔方与 AI 学习笔记",
+      "createdat": "2026-12-19T17:17:27.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "76997",
+      "title": "88.com 完美邮箱，活得没我的博客长",
+      "link": "https://www.ntiy.com/2395.html",
+      "rsslink": "https://www.ntiy.com/feed",
+      "blogname": "非理勿试",
+      "createdat": "2026-12-19T17:00:06.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "76699",
+      "title": "更新Movabletype 9.3.2",
+      "link": "https://seo.g2soft.net/2026/12/19/upgrade-movabletype-932.html",
+      "rsslink": "https://seo.g2soft.net/atom.xml",
+      "blogname": "SEO 网站优化及网站推广",
+      "createdat": "2026-12-19T16:39:50.000Z",
+      "crawledat": "2026-12-20T16:50:30.181Z"
+    },
+    {
+      "id": "76919",
+      "title": "分不开的不是技术，是没人罚它",
+      "link": "https://lu.wiki/blog/2026-12-20-google-ai-separation-fine/",
+      "rsslink": "https://lu.wiki/feed.xml",
+      "blogname": "迷鹿 MiLu · Leo Lu",
+      "createdat": "2026-12-19T16:00:00.000Z",
+      "crawledat": "2026-12-21T22:22:39.978Z"
+    },
+    {
+      "id": "77316",
+      "title": "Orca 反超 VS Code 之后：先别急着养一支 AI 团队",
+      "link": "https://shenye.indevs.in/post/5",
+      "rsslink": "https://shenye.indevs.in/rss.xml",
+      "blogname": "深夜频段 · BY K",
+      "createdat": "2026-12-19T16:00:00.000Z",
+      "crawledat": "2026-12-25T18:19:44.606Z"
+    },
+    {
       "id": "77317",
       "title": "折腾个人多源音乐站的几条心得",
       "link": "https://shenye.indevs.in/post/1",
@@ -65,123 +182,6 @@
       "blogname": "极客沙盒 Apple Lab",
       "createdat": "2026-12-19T13:02:30.000Z",
       "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76734",
-      "title": "Mikusa Annual Issue 6.5",
-      "link": "https://www.himiku.com/archives/mikusa-annual-issue-6-5.html",
-      "rsslink": "https://www.himiku.com/feed",
-      "blogname": "初之音",
-      "createdat": "2026-12-19T11:00:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "77049",
-      "title": "这十天，我把网站磨成了想要的样子",
-      "link": "https://xu219.cn/%e8%bf%99%e5%8d%81%e5%a4%a9%ef%bc%8c%e6%88%91%e6%8a%8a%e7%bd%91%e7%ab%99%e7%a3%a8%e6%88%90%e4%ba%86%e6%83%b3%e8%a6%81%e7%9a%84%e6%a0%b7%e5%ad%90-kvvtqb/",
-      "rsslink": "https://xu219.cn/feed/",
-      "blogname": "徐结华",
-      "createdat": "2026-12-19T10:53:05.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "77304",
-      "title": "这十天，我把网站磨成了想要的样子",
-      "link": "https://xu219.cn/p/3237/",
-      "rsslink": "https://xu219.cn/feed/",
-      "blogname": "徐结华",
-      "createdat": "2026-12-19T10:53:05.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "76913",
-      "title": "Workflowy 极简优化（开关版）",
-      "link": "https://pens.me/workflowy-focus-stylus/",
-      "rsslink": "https://pens.me/feed/",
-      "blogname": "Pens.me",
-      "createdat": "2026-12-19T09:38:42.785Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "78048",
-      "title": "电动车仪表坏了还能骑吗？一次真实维修记录",
-      "link": "https://sheep5.net/archives/26121916",
-      "rsslink": "https://sheep5.net/feed/",
-      "blogname": "Sheep5",
-      "createdat": "2026-12-19T08:16:00.000Z",
-      "crawledat": "2026-12-27T19:26:19.495Z"
-    },
-    {
-      "id": "76736",
-      "title": "Almaden Lake Park 徒步",
-      "link": "https://leimao.github.io/life/Almaden-Lake-Park-2026-12-19/",
-      "rsslink": "https://leimao.github.io/atom.xml",
-      "blogname": "Lei Mao's Log Book",
-      "createdat": "2026-12-19T08:00:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76737",
-      "title": "Almaden Lake Park",
-      "link": "https://leimao.github.io/photography/Almaden-Lake-Park-2026-12-19/",
-      "rsslink": "https://leimao.github.io/atom.xml",
-      "blogname": "Lei Mao's Log Book",
-      "createdat": "2026-12-19T08:00:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76886",
-      "title": "校勘難明",
-      "link": "https://white-ceiling.bearblog.dev/3065/",
-      "rsslink": "https://white-ceiling.bearblog.dev/feed/",
-      "blogname": "鵝庵筆記",
-      "createdat": "2026-12-19T07:35:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76892",
-      "title": "改个大小写，就能接管 LiteLLM 网关",
-      "link": "https://madneal.com/post/litellm-proxy-cvss-9-9-bypass/",
-      "rsslink": "https://madneal.com/index.xml",
-      "blogname": "Neal 的博客",
-      "createdat": "2026-12-19T06:46:00.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "77182",
-      "title": "先写些垃圾出来 & You are what you say",
-      "link": "https://timqian.com/posts/2026-12-19/",
-      "rsslink": "https://timqian.com/feed.xml",
-      "blogname": "Tim Qian",
-      "createdat": "2026-12-19T05:34:31.000Z",
-      "crawledat": "2026-12-22T20:40:53.890Z"
-    },
-    {
-      "id": "76246",
-      "title": "UU 远程收费后，我用开源方案把鸿蒙平板连回了工作电脑",
-      "link": "https://www.irubik.cn/life/harmony-pad-remote-office.html",
-      "rsslink": "https://www.irubik.cn/rss.xml",
-      "blogname": "irubik · 魔方与 AI 学习笔记",
-      "createdat": "2026-12-19T04:00:00.000Z",
-      "crawledat": "2026-12-18T17:37:55.850Z"
-    },
-    {
-      "id": "76830",
-      "title": "#192 – 六年的轉變 / 為什麼我沒有五年目標 / AI 剪輯課早鳥 ®️雷蒙週報",
-      "link": "https://raymondhouch.com/newsletter/192/",
-      "rsslink": "https://raymondhouch.com/feed",
-      "blogname": "雷蒙三十",
-      "createdat": "2026-12-19T03:23:59.000Z",
-      "crawledat": "2026-12-21T22:22:39.978Z"
-    },
-    {
-      "id": "76705",
-      "title": "风骚律师s03e07",
-      "link": "https://www.seis-jun.xyz/blog/2026-12-19-better-call-saul-s03e07.html",
-      "rsslink": "https://www.seis-jun.xyz/atom.xml",
-      "blogname": "seisamuse",
-      "createdat": "2026-12-19T03:22:46.000Z",
-      "crawledat": "2026-12-21T03:59:24.682Z"
     }
   ]
 }

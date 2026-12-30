@@ -4,6 +4,123 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77454",
+      "title": "元认知（Metacognition）详解：Flavell 概念起源、计划-监控-评估模型与应用边界",
+      "link": "https://perrinyong.com/notes/metacognition-origin-development-application/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77455",
+      "title": "云服务商 GPU 实例命名与芯片核验：NVIDIA、AMD 与出口管制边界",
+      "link": "https://perrinyong.com/notes/cloud-provider-gpu-nvidia-analysis/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77456",
+      "title": "正则表达式语法与前后预查详解：零宽断言、JS/.NET 差异与回溯防坑",
+      "link": "https://perrinyong.com/notes/regular-expressions/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77457",
+      "title": "Android 系统架构六层详解：Linux 内核、HAL、ART、NDK 与 Framework",
+      "link": "https://perrinyong.com/notes/android-system-architecture/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77458",
+      "title": "C/C++ 静态链接库与动态链接库区别：.lib/.a 与 .dll/.so/.dylib 跨平台加载与 ABI 边界",
+      "link": "https://perrinyong.com/notes/static-vs-dynamic-library/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77459",
+      "title": "C# 工厂模式详解：简单工厂、工厂方法与抽象工厂对比及代码示例",
+      "link": "https://perrinyong.com/notes/factory-pattern/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77460",
+      "title": "C# 核心类型系统与语言机制参考：值/引用类型、接口、委托与特性",
+      "link": "https://perrinyong.com/notes/csharp-fundamentals/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77461",
+      "title": "C++ STL 常用容器详解：std::stack、std::set 与 std::map 用法与陷阱",
+      "link": "https://perrinyong.com/notes/cpp-common-containers/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77462",
+      "title": "CentOS 7 与 RHEL 系列网络配置指南：nmcli 静态 IP、网卡激活与排障",
+      "link": "https://perrinyong.com/notes/centos7-network-configuration/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77463",
+      "title": "Cocos2d-x 与 Cocos Creator 区别及生态演进：架构对比与选型边界",
+      "link": "https://perrinyong.com/notes/cocos-tech-ecosystem/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77464",
+      "title": "iOS 打包签名报错 errSecInternalComponent 排查：Jenkins/SSH 钥匙串解锁与权限",
+      "link": "https://perrinyong.com/notes/ios-code-signing-error/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77465",
+      "title": "ISO/IEC 25010 与 9126 软件质量模型：标准演进与产品化检查清单",
+      "link": "https://perrinyong.com/notes/software-quality-model-productization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77466",
+      "title": "Java HashMap 底层结构与复杂度：容量对齐、树化阈值与 equals/hashCode 契约",
+      "link": "https://perrinyong.com/notes/java-hashmap-structure-complexity/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77467",
       "title": "Linux Shell 重定向 2>&1、xargs 管道传参与 chmod 权限实战",
       "link": "https://perrinyong.com/notes/shell-advanced-techniques/",
@@ -61,123 +178,6 @@
       "id": "77473",
       "title": "OpenGL 核心机制与工具库详解：状态机上下文、GLFW/GLUT 与 GLAD/GLEW 选型",
       "link": "https://perrinyong.com/notes/opengl-notes/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77474",
-      "title": "OpenGL 与 Win32 C++ 窗口创建：WGL 上下文初始化与宽窄字符集（C2664）排查",
-      "link": "https://perrinyong.com/notes/computer-graphics-opengl-notes/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77475",
-      "title": "OpenGL 帧缓冲详解：前后双缓冲、SwapBuffers、深度模板缓冲与离屏 FBO",
-      "link": "https://perrinyong.com/notes/cg-front-back-other-buffers/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77476",
-      "title": "Python 3 核心机制与工程脚本实践：迭代器、生成器与 subprocess",
-      "link": "https://perrinyong.com/notes/python3-fundamentals/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77477",
-      "title": "Sobel 算子边缘检测：梯度卷积核推导、方向角与 Shader 实现",
-      "link": "https://perrinyong.com/notes/sobel-operator/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77478",
-      "title": "Sublime Text 配置 MinGW 编译运行 C/C++：CMD 控制台输入与编码配置",
-      "link": "https://perrinyong.com/notes/sublime-compile-run-c/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77479",
-      "title": "TypeScript 与 JavaScript 编译机制详解：类型擦除、类降级与私有字段差异",
-      "link": "https://perrinyong.com/notes/javascript-typescript-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77480",
-      "title": "Unity 引擎源码与内部实现排查指南：UnityCsReference、ILSpy/dnSpy 与 C++ 边界",
-      "link": "https://perrinyong.com/notes/unity-engine-research-tips/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77481",
-      "title": "Unity 主线程阻塞、脚本异常隔离与 IDisposable 非托管资源释放机制",
-      "link": "https://perrinyong.com/notes/unity-engine-architecture/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77482",
-      "title": "Unity Cubemap 与 Skybox 实现详解：六面体、全景图配置与接缝排查",
-      "link": "https://perrinyong.com/notes/unity-cubemap-skybox/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77483",
-      "title": "Unity Material、Texture、Map 与 Shader 区别详解：职责边界、sRGB 与着色绑定",
-      "link": "https://perrinyong.com/notes/unity-map-material-texture-relationship/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77484",
-      "title": "Unity OnValidate、Gizmos 与组件 enabled 详解：触发边界与 SetActive 区别",
-      "link": "https://perrinyong.com/notes/unity-tips-and-tools/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77485",
-      "title": "Unix/Linux Shell 脚本基础：Shebang、source 作用域与文件权限",
-      "link": "https://perrinyong.com/notes/shell-unix-scripting-basics/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77486",
-      "title": "Webhook 原理与实战指南：HTTP 事件回调、HMAC 验签与 curl 调试",
-      "link": "https://perrinyong.com/notes/webhook-basics/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-26T00:00:00.000Z",

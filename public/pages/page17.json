@@ -4,6 +4,123 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77524",
+      "title": "Android 应用签名与 CI 密钥管理：zipalign、apksigner 与 AAB",
+      "link": "https://perrinyong.com/notes/android-app-signing-key-management/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77525",
+      "title": "Android 游戏自动化测试：ADB Shell、Monkey 压测与 Logcat 排障",
+      "link": "https://perrinyong.com/notes/android-game-automation-adb-monkey-log/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77526",
+      "title": "Android ART、Dalvik 与 JVM 对比：DEX 构建、混合编译与 JNI 原生边界",
+      "link": "https://perrinyong.com/notes/android-app-runtime-environment/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77527",
+      "title": "Android JAR、AAR 与 DEX 格式对比：归档结构、D8 编译与本地依赖陷阱",
+      "link": "https://perrinyong.com/notes/android-jar-aar/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77528",
+      "title": "Android Native PLT Hook 原理与实战：GOT 重定位偏移计算、页权限与 xHook",
+      "link": "https://perrinyong.com/notes/native-hook-plt-hook/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77529",
+      "title": "Android OS 启动流程：内核、Init、Zygote 与 SystemServer",
+      "link": "https://perrinyong.com/notes/android-os-boot-sequence/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77530",
+      "title": "Android PSS 内存与 dumpsys meminfo：Unity 内存组成与排查方法",
+      "link": "https://perrinyong.com/notes/android-pss-memory-analysis/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77531",
+      "title": "C/C++ 函数调用栈帧原理：EBP/ESP 压栈过程与调用约定对比",
+      "link": "https://perrinyong.com/notes/cpp-function-call-stack-mechanism/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77532",
+      "title": "C/C++ 进程内存布局与存储期详解：栈、堆、.bss 与内存对齐",
+      "link": "https://perrinyong.com/notes/cpp-memory-model/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77533",
+      "title": "C/C++ 内存与系统编程陷阱：sigaction 生命周期、C 字符串与 malloc/calloc",
+      "link": "https://perrinyong.com/notes/cpp-programming-pitfalls/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77534",
+      "title": "C/C++ 项目构建全解：Makefile、现代 CMake 目标依赖与 Android NDK 配置",
+      "link": "https://perrinyong.com/notes/c-project-build-makefile-cmake/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77535",
+      "title": "C/C++ 字符串指针传参与内存分配陷阱：char* 值传递、二级指针与悬垂指针",
+      "link": "https://perrinyong.com/notes/cpp-string-pointer-param-memory-allocation/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77536",
+      "title": "C# .NET 反射机制详解：元数据层次、Activator 与 ConstructorInfo 实例化及性能优化",
+      "link": "https://perrinyong.com/notes/csharp-reflection/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77537",
       "title": "C# 多线程与异步并发全解：Thread、同步锁原语、线程池与 Task 机制",
       "link": "https://perrinyong.com/notes/csharp-multithreading/",
@@ -61,123 +178,6 @@
       "id": "77543",
       "title": "C# 异常处理机制详解：throw 与 throw ex 堆栈差异、InnerException 与重抛规范",
       "link": "https://perrinyong.com/notes/csharp-exception-handling/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77544",
-      "title": "C# CIL/IL 中间语言指南：求值栈模型、call 与 callvirt 及装箱指令解析",
-      "link": "https://perrinyong.com/notes/cil-language-learning/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77545",
-      "title": "C# GetHashCode 与 Equals 重写详解：Dictionary 哈希冲突与 IEquatable",
-      "link": "https://perrinyong.com/notes/csharp-gethashcode/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77546",
-      "title": "C# IEnumerable 与 foreach 机制详解：yield 状态机、结构体枚举器与 Cast/OfType 区别",
-      "link": "https://perrinyong.com/notes/csharp-ienumerable/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77547",
-      "title": "C# Process 调用 Shell 命令：规避管道死锁与跨平台 CMD / Bash 实践",
-      "link": "https://perrinyong.com/notes/csharp-shell-command-invocation/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77548",
-      "title": "C# where 泛型约束详解：unmanaged、notnull 规则与免装箱机制",
-      "link": "https://perrinyong.com/notes/csharp-generic-where-constraint/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77549",
-      "title": "C++ 编译流程：Clang 预处理、AST、LLVM IR 与链接机制",
-      "link": "https://perrinyong.com/notes/cpp-compilation-pipeline/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77550",
-      "title": "C++ 构造、虚析构与生命周期规则：非虚构造、多态删除 UB 与局部指针返回",
-      "link": "https://perrinyong.com/notes/cpp-faq-and-notes/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77551",
-      "title": "C++ 内置数组与 std::array 对比：零开销布局、指针退化与边界检查",
-      "link": "https://perrinyong.com/notes/cpp-builtin-array-vs-std-array/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77552",
-      "title": "C++ 虚函数与多态原理：vptr/vtable 内存布局与分派规则",
-      "link": "https://perrinyong.com/notes/cpp-virtual-function-polymorphism/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77553",
-      "title": "C++ 主流工具链对比与演进：GCC、Clang/LLVM 与 MSVC 的架构、LTO 及 ABI 边界",
-      "link": "https://perrinyong.com/notes/cpp-toolchain-history/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77554",
-      "title": "C++ cpp-httplib 使用指南：客户端、服务端、Multipart 与流式传输",
-      "link": "https://perrinyong.com/notes/cpp-httplib-usage-guide/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77555",
-      "title": "C++ std::map 与 std::unordered_map 对比：复杂度、迭代器失效与选型",
-      "link": "https://perrinyong.com/notes/cpp-map-vs-unordered-map/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77556",
-      "title": "C++ std::sort（Introsort）与快速排序详解：混合策略、严格弱序陷阱与 stable_sort",
-      "link": "https://perrinyong.com/notes/cpp-sorting-review/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
