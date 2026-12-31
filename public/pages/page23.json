@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77632",
+      "title": "Unity Android 真机调试全流程：ADB 无线连接、Profiler、断点与 Logcat",
+      "link": "https://perrinyong.com/notes/unity-android-debug-workflow/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77633",
+      "title": "Unity API 兼容级别与 .NET 版本选型：.NET Standard 2.1 与 csc.rsp 配置",
+      "link": "https://perrinyong.com/notes/dotnet-version-notes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77634",
+      "title": "Unity Assembly Definition (.asmdef) 程序集编译隔离与包管理依赖机制",
+      "link": "https://perrinyong.com/notes/unity-assembly-definition-package-manager/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77635",
+      "title": "Unity AssetBundle 内存生命周期：LZ4/LZMA 压缩、加载 API 与 Unload 卸载策略",
+      "link": "https://perrinyong.com/notes/unity-asset-bundle/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77636",
       "title": "Unity AssetPostprocessor 动画导入后处理：曲线剔除、精度裁剪与缓存避坑",
       "link": "https://perrinyong.com/notes/unity-asset-import-postprocess-animation-optimization/",
@@ -142,42 +178,6 @@
       "id": "77651",
       "title": "Unity IL2CPP 原理剖析：AOT 编译管线、libil2cpp 运行时与常见误区",
       "link": "https://perrinyong.com/notes/unity-il2cpp/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77652",
-      "title": "Unity iOS 自动化构建：导出 Xcode 工程、证书签名与 xcodebuild 打包 IPA",
-      "link": "https://perrinyong.com/notes/unity-xcode-ios-build-pipeline/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77653",
-      "title": "Unity Legacy 动画精度裁剪（f3）后 Rotation 曲线自动补帧与体积膨胀解析",
-      "link": "https://perrinyong.com/notes/uwa-answer-legacy-animation-compression-rotation-frames/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77654",
-      "title": "Unity Linear 空间 RenderTexture 色值变大详解：sRGB 公式与 ReadWrite 设置",
-      "link": "https://perrinyong.com/notes/uwa-answer-linear-color-space-render-texture-value/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77655",
-      "title": "Unity LOD 技术与工具调研：LODGroup、HLOD、Shader LOD 与减面边界",
-      "link": "https://perrinyong.com/notes/lod-tools-survey/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

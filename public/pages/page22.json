@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77612",
+      "title": "Unity 全局光照详解：Baked、Mixed 混合模式与光照探针",
+      "link": "https://perrinyong.com/notes/rendering-global-illumination/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77613",
+      "title": "Unity 特效 Overdraw 检测指标详解：峰值、均值公式失真与相机采样陷阱",
+      "link": "https://perrinyong.com/notes/uwa-answer-effect-overdraw-in-local-resource-check/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77614",
+      "title": "Unity 剔除技术详解：视锥剔除、遮挡剔除、layerCullDistances 与 CullingGroup",
+      "link": "https://perrinyong.com/notes/unity-culling-techniques/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77615",
+      "title": "Unity 贴图 Alpha 通道与内存占用：ASTC 固定块及 ETC2/DXT 对比",
+      "link": "https://perrinyong.com/notes/uwa-answer-alpha-channel-image-size/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77616",
       "title": "Unity 纹理导入与压缩详解：ASTC 内存计算、Mipmap、Read/Write 与 Alpha 溢色",
       "link": "https://perrinyong.com/notes/unity-texture-knowledge/",
@@ -142,42 +178,6 @@
       "id": "77631",
       "title": "Unity Android 内存管理机制：分页映射、zRAM、kswapd 与 lmkd",
       "link": "https://perrinyong.com/notes/unity-android-memory-management/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77632",
-      "title": "Unity Android 真机调试全流程：ADB 无线连接、Profiler、断点与 Logcat",
-      "link": "https://perrinyong.com/notes/unity-android-debug-workflow/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77633",
-      "title": "Unity API 兼容级别与 .NET 版本选型：.NET Standard 2.1 与 csc.rsp 配置",
-      "link": "https://perrinyong.com/notes/dotnet-version-notes/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77634",
-      "title": "Unity Assembly Definition (.asmdef) 程序集编译隔离与包管理依赖机制",
-      "link": "https://perrinyong.com/notes/unity-assembly-definition-package-manager/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77635",
-      "title": "Unity AssetBundle 内存生命周期：LZ4/LZMA 压缩、加载 API 与 Unload 卸载策略",
-      "link": "https://perrinyong.com/notes/unity-asset-bundle/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

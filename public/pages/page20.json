@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77572",
+      "title": "Git 使用规范与 Unity 版本控制实践：SSH 认证边界、分支协作与 .gitignore 配置",
+      "link": "https://perrinyong.com/notes/git-usage-best-practices/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77573",
+      "title": "GPU 硬件架构与运行机制：SIMT 线程束、SM 管线与 Early-Z",
+      "link": "https://perrinyong.com/notes/cg-gpu-hardware-architecture/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77574",
+      "title": "Icosphere 正二十面体细分球详解：柏拉图对偶拓扑、顶点数公式与程序化网格生成",
+      "link": "https://perrinyong.com/notes/icosphere/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77575",
+      "title": "JavaScript 与 C++ 互操作对比：原生 JSB/SWIG 绑定与 WebAssembly Embind",
+      "link": "https://perrinyong.com/notes/javascript-cpp-interop-jsb/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77576",
       "title": "Jenkins SVN 凭据管理实践：withCredentials、禁用认证缓存与 macOS 钥匙串避坑",
       "link": "https://perrinyong.com/notes/jenkins-svn-credential-management/",
@@ -142,42 +178,6 @@
       "id": "77591",
       "title": "PySide6 与 PyQt6 开发环境配置：Designer、UIC/RCC 工具链与 UI 主题库",
       "link": "https://perrinyong.com/notes/pyqt-dev-resources-tools-env/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77592",
-      "title": "PySide6/Qt Model-View-Delegate 与 MVC 架构：职责边界与自定义 Model 实现",
-      "link": "https://perrinyong.com/notes/mvc-framework/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77593",
-      "title": "Python __main__.py 与 __init__.py：python -m 包入口与安全文件改写",
-      "link": "https://perrinyong.com/notes/python-fundamentals-and-applications/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77594",
-      "title": "Python 桌面应用打包与代码保护：PyInstaller、Nuitka 与安装包签名",
-      "link": "https://perrinyong.com/notes/python-desktop-app-build-publish-protection/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77595",
-      "title": "Python asyncio 异步 TCP 服务端与客户端：Task 调度、Stream 读写与分帧",
-      "link": "https://perrinyong.com/notes/async-tcp-implementation/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

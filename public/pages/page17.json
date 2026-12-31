@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77512",
+      "title": "微信小游戏与小程序架构对比：运行时模型与 WebGL 适配边界",
+      "link": "https://perrinyong.com/notes/wechat-minigame-vs-miniprogram-framework-diff/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77513",
+      "title": "纹理滤波与采样原理详解：双线性、三线性、Mipmap 与各向异性过滤",
+      "link": "https://perrinyong.com/notes/texture-filtering-techniques/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77514",
+      "title": "虚拟内存与物理内存的区别与联系：分页映射、缺页中断与 Swap",
+      "link": "https://perrinyong.com/notes/virtual-vs-physical-memory/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77515",
+      "title": "游戏 UI 自动化参数化测试实践：pytest、Airtest 与 UnityPoco 状态隔离",
+      "link": "https://perrinyong.com/notes/game-automation-parameterized-coverage/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77516",
       "title": "游戏研发 Git 与 SVN 版本管理实践：多分支发布与代码资源分仓 CI",
       "link": "https://perrinyong.com/notes/software-version-control-practice/",
@@ -142,42 +178,6 @@
       "id": "77531",
       "title": "C/C++ 函数调用栈帧原理：EBP/ESP 压栈过程与调用约定对比",
       "link": "https://perrinyong.com/notes/cpp-function-call-stack-mechanism/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77532",
-      "title": "C/C++ 进程内存布局与存储期详解：栈、堆、.bss 与内存对齐",
-      "link": "https://perrinyong.com/notes/cpp-memory-model/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77533",
-      "title": "C/C++ 内存与系统编程陷阱：sigaction 生命周期、C 字符串与 malloc/calloc",
-      "link": "https://perrinyong.com/notes/cpp-programming-pitfalls/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77534",
-      "title": "C/C++ 项目构建全解：Makefile、现代 CMake 目标依赖与 Android NDK 配置",
-      "link": "https://perrinyong.com/notes/c-project-build-makefile-cmake/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77535",
-      "title": "C/C++ 字符串指针传参与内存分配陷阱：char* 值传递、二级指针与悬垂指针",
-      "link": "https://perrinyong.com/notes/cpp-string-pointer-param-memory-allocation/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
