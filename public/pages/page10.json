@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77446",
+      "title": "软件配置管理（SCM）详解：配置项基线、SemVer 版本规范与 Git/SVN 选型",
+      "link": "https://perrinyong.com/notes/software-configuration-management-concepts/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77447",
       "title": "图形 API、显卡驱动（WDDM）与 GPU 架构演进：OpenGL、DirectX 与 Vulkan",
       "link": "https://perrinyong.com/notes/cg-gpu-driver-graphics-api/",
@@ -169,15 +178,6 @@
       "id": "77465",
       "title": "ISO/IEC 25010 与 9126 软件质量模型：标准演进与产品化检查清单",
       "link": "https://perrinyong.com/notes/software-quality-model-productization/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77466",
-      "title": "Java HashMap 底层结构与复杂度：容量对齐、树化阈值与 equals/hashCode 契约",
-      "link": "https://perrinyong.com/notes/java-hashmap-structure-complexity/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-26T00:00:00.000Z",

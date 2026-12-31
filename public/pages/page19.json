@@ -4,6 +4,15 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77556",
+      "title": "C++ std::sort（Introsort）与快速排序详解：混合策略、严格弱序陷阱与 stable_sort",
+      "link": "https://perrinyong.com/notes/cpp-sorting-review/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77557",
       "title": "CentOS 7 停服迁移受支持 Linux 发行版指南：环境盘点、蓝绿切换与数据回滚检查清单",
       "link": "https://perrinyong.com/notes/linux-distro-migration-checklist/",
@@ -169,15 +178,6 @@
       "id": "77575",
       "title": "JavaScript 与 C++ 互操作对比：原生 JSB/SWIG 绑定与 WebAssembly Embind",
       "link": "https://perrinyong.com/notes/javascript-cpp-interop-jsb/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77576",
-      "title": "Jenkins SVN 凭据管理实践：withCredentials、禁用认证缓存与 macOS 钥匙串避坑",
-      "link": "https://perrinyong.com/notes/jenkins-svn-credential-management/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
