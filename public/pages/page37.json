@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77675",
+      "title": "Unity WebGL .jslib 与 C/C++ 插件编写指南：字符串、内存释放与异步回调",
+      "link": "https://perrinyong.com/notes/unity-webgl-csharp-js-native-interop-guide/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77676",
+      "title": "Unity WebGL 构建产物与加载流程：Loader、createUnityInstance 与 Nginx 配置",
+      "link": "https://perrinyong.com/notes/unity3d-webgl-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77677",
+      "title": "Unity WebGL C#、JS 与 Native 互操作底层原理：IL2CPP、Wasm 与内存封送",
+      "link": "https://perrinyong.com/notes/unity-webgl-csharp-js-native-interop-internals/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77678",
       "title": "Unity WebGL DllImport 与 .jslib 调用全链路：符号链接与字符串传递",
       "link": "https://perrinyong.com/notes/webgl-wasm-js-interop-principles/",
@@ -151,33 +178,6 @@
       "id": "77694",
       "title": "WebGL 跨域（CORS）配置与排障：Nginx、阿里云 OSS/CDN 缓存陷阱与微信小游戏差异",
       "link": "https://perrinyong.com/notes/webgl-browser-http-cors-issues/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77695",
-      "title": "WebGL 应用宿主能力接口解析：JS 引擎、浏览器 Web IDL 与小游戏 wx 接口差异",
-      "link": "https://perrinyong.com/notes/webgl-platform-capability-api/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77696",
-      "title": "WebGL 与 Wasm 浏览器文件系统：MEMFS、IDBFS、OPFS 与 Unity 存档持久化",
-      "link": "https://perrinyong.com/notes/webgl-browser-filesystem/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77697",
-      "title": "WebGL 与 WebAssembly 多线程机制：Web Worker、SharedArrayBuffer 与小游戏边界",
-      "link": "https://perrinyong.com/notes/webgl-multithreading-issues/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

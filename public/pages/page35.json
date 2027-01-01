@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77635",
+      "title": "Unity AssetBundle 内存生命周期：LZ4/LZMA 压缩、加载 API 与 Unload 卸载策略",
+      "link": "https://perrinyong.com/notes/unity-asset-bundle/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77636",
+      "title": "Unity AssetPostprocessor 动画导入后处理：曲线剔除、精度裁剪与缓存避坑",
+      "link": "https://perrinyong.com/notes/unity-asset-import-postprocess-animation-optimization/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77637",
+      "title": "Unity AudioClip 加载方式：Vorbis、ADPCM 与内存开销取舍",
+      "link": "https://perrinyong.com/notes/unity-audio/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77638",
       "title": "Unity BatchMode 命令行调用指南：-executeMethod、退出码与自动化脚本",
       "link": "https://perrinyong.com/notes/unity-batch-mode/",
@@ -151,33 +178,6 @@
       "id": "77654",
       "title": "Unity Linear 空间 RenderTexture 色值变大详解：sRGB 公式与 ReadWrite 设置",
       "link": "https://perrinyong.com/notes/uwa-answer-linear-color-space-render-texture-value/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77655",
-      "title": "Unity LOD 技术与工具调研：LODGroup、HLOD、Shader LOD 与减面边界",
-      "link": "https://perrinyong.com/notes/lod-tools-survey/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77656",
-      "title": "Unity Material 材质参数详解：Standard/URP Lit 通道、渲染模式与实例化避坑",
-      "link": "https://perrinyong.com/notes/unity-material/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77657",
-      "title": "Unity Mesh 内存占用精确计算：顶点通道、骨骼权重（32B）与 Read/Write 口径",
-      "link": "https://perrinyong.com/notes/uwa-answer-mesh-memory-usage/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77495",
+      "title": "产品数据分析与 GA4 埋点：核心 KPI 口径、User-ID 与 Measurement Protocol",
+      "link": "https://perrinyong.com/notes/user-behavior-tracking-analysis/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77496",
+      "title": "从 C++ 到汇编：对象内存布局、虚表（vtable）与 Itanium ABI 落地机制",
+      "link": "https://perrinyong.com/notes/cpp-to-assembly-oop-implementation/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77497",
+      "title": "从拉普拉斯方程到球谐函数：球坐标分离变量推导、勒让德多项式与球谐基函数",
+      "link": "https://perrinyong.com/notes/laplacian-equation-to-spherical-harmonics/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77498",
       "title": "从硬件到进程的内存上限：CPU 物理寻址、MMIO、系统与虚拟地址空间",
       "link": "https://perrinyong.com/notes/memory-limits-hardware-to-process/",
@@ -151,33 +178,6 @@
       "id": "77514",
       "title": "虚拟内存与物理内存的区别与联系：分页映射、缺页中断与 Swap",
       "link": "https://perrinyong.com/notes/virtual-vs-physical-memory/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77515",
-      "title": "游戏 UI 自动化参数化测试实践：pytest、Airtest 与 UnityPoco 状态隔离",
-      "link": "https://perrinyong.com/notes/game-automation-parameterized-coverage/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77516",
-      "title": "游戏研发 Git 与 SVN 版本管理实践：多分支发布与代码资源分仓 CI",
-      "link": "https://perrinyong.com/notes/software-version-control-practice/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77517",
-      "title": "游戏研发中的 DevOps 与 CI/CD：敏捷协作、持续交付边界与质量门禁",
-      "link": "https://perrinyong.com/notes/devops-overview/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

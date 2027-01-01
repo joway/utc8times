@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77655",
+      "title": "Unity LOD 技术与工具调研：LODGroup、HLOD、Shader LOD 与减面边界",
+      "link": "https://perrinyong.com/notes/lod-tools-survey/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77656",
+      "title": "Unity Material 材质参数详解：Standard/URP Lit 通道、渲染模式与实例化避坑",
+      "link": "https://perrinyong.com/notes/unity-material/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77657",
+      "title": "Unity Mesh 内存占用精确计算：顶点通道、骨骼权重（32B）与 Read/Write 口径",
+      "link": "https://perrinyong.com/notes/uwa-answer-mesh-memory-usage/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77658",
       "title": "Unity Mesh 网格结构详解：顶点裂变、16/32 位索引、SubMesh 合批与优化",
       "link": "https://perrinyong.com/notes/unity-mesh/",
@@ -151,33 +178,6 @@
       "id": "77674",
       "title": "Unity URP BRDF 公式与 SIGGRAPH 标准 PBR 差异推导：移动端 GGX 近似与实测",
       "link": "https://perrinyong.com/notes/uwa-answer-urp-brdf-formula-difference/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77675",
-      "title": "Unity WebGL .jslib 与 C/C++ 插件编写指南：字符串、内存释放与异步回调",
-      "link": "https://perrinyong.com/notes/unity-webgl-csharp-js-native-interop-guide/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77676",
-      "title": "Unity WebGL 构建产物与加载流程：Loader、createUnityInstance 与 Nginx 配置",
-      "link": "https://perrinyong.com/notes/unity3d-webgl-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77677",
-      "title": "Unity WebGL C#、JS 与 Native 互操作底层原理：IL2CPP、Wasm 与内存封送",
-      "link": "https://perrinyong.com/notes/unity-webgl-csharp-js-native-interop-internals/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

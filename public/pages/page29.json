@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77515",
+      "title": "游戏 UI 自动化参数化测试实践：pytest、Airtest 与 UnityPoco 状态隔离",
+      "link": "https://perrinyong.com/notes/game-automation-parameterized-coverage/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77516",
+      "title": "游戏研发 Git 与 SVN 版本管理实践：多分支发布与代码资源分仓 CI",
+      "link": "https://perrinyong.com/notes/software-version-control-practice/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77517",
+      "title": "游戏研发中的 DevOps 与 CI/CD：敏捷协作、持续交付边界与质量门禁",
+      "link": "https://perrinyong.com/notes/devops-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77518",
       "title": "友链与星图邻居",
       "link": "https://perrinyong.com/notes/friends/",
@@ -151,33 +178,6 @@
       "id": "77534",
       "title": "C/C++ 项目构建全解：Makefile、现代 CMake 目标依赖与 Android NDK 配置",
       "link": "https://perrinyong.com/notes/c-project-build-makefile-cmake/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77535",
-      "title": "C/C++ 字符串指针传参与内存分配陷阱：char* 值传递、二级指针与悬垂指针",
-      "link": "https://perrinyong.com/notes/cpp-string-pointer-param-memory-allocation/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77536",
-      "title": "C# .NET 反射机制详解：元数据层次、Activator 与 ConstructorInfo 实例化及性能优化",
-      "link": "https://perrinyong.com/notes/csharp-reflection/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77537",
-      "title": "C# 多线程与异步并发全解：Thread、同步锁原语、线程池与 Task 机制",
-      "link": "https://perrinyong.com/notes/csharp-multithreading/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
