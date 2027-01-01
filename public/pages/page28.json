@@ -4,6 +4,150 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77498",
+      "title": "从硬件到进程的内存上限：CPU 物理寻址、MMIO、系统与虚拟地址空间",
+      "link": "https://perrinyong.com/notes/memory-limits-hardware-to-process/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77499",
+      "title": "点云到网格重建核心数据结构与算法：流形拓扑、半边结构、八叉树、SDF 与 Marching Cubes",
+      "link": "https://perrinyong.com/notes/pointcloud-to-mesh-reconstruction-course/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77500",
+      "title": "点云三维表面重建全流程指南：配准、滤波降采样、法线估计与 PCL 网格化选型",
+      "link": "https://perrinyong.com/notes/reconstruction-3d-study-notes/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77501",
+      "title": "法线与切线空间法线贴图详解：TBN 矩阵、Shader 变换与 DXT5nm 解码",
+      "link": "https://perrinyong.com/notes/normals-normal-mapping/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77502",
+      "title": "计算机图形学 3D 数学基础：坐标系手性、MVP 变换、NDC 深度与法线矩阵",
+      "link": "https://perrinyong.com/notes/cg-3d-math-fundamentals/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77503",
+      "title": "计算机图形学齐次坐标原理：射影几何、w 分量与 4x4 透视投影变换",
+      "link": "https://perrinyong.com/notes/homogeneous-coordinates-transform/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77504",
+      "title": "浏览器 H5、App WebView 与微信/抖音小游戏 WebGL 运行环境差异对比",
+      "link": "https://perrinyong.com/notes/h5-webgl-framework-comparison/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77505",
+      "title": "浏览器 WebGL 跨平台运行边界：ANGLE 图形转译、沙盒限制与小游戏容器",
+      "link": "https://perrinyong.com/notes/webgl-unity3d-framework-quick-reference/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77506",
+      "title": "密码学基础与 C# 加密实践：哈希、数字签名与 AES/RSA 常见陷阱",
+      "link": "https://perrinyong.com/notes/infosec-cryptography/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77507",
+      "title": "泊松表面重建（Poisson）数学原理：指示函数、散度变分与 Screened Poisson",
+      "link": "https://perrinyong.com/notes/poisson-reconstruction-concepts/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77508",
+      "title": "三维表面重建算法分类综述：显式（Delaunay/BPA/GP3）与隐式（RBF/MLS/Poisson）对比",
+      "link": "https://perrinyong.com/notes/surface-reconstruction-algorithm-taxonomy/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77509",
+      "title": "什么是语言运行时（Runtime）：C CRT、JVM、.NET、CPython 与 FFI 互操作机制",
+      "link": "https://perrinyong.com/notes/what-is-runtime/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77510",
+      "title": "实时渲染基础光照模型：辐射度学、Lambert 漫反射与 Phong/Blinn-Phong 着色",
+      "link": "https://perrinyong.com/notes/rendering-basic-lighting/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77511",
+      "title": "手机游戏版本发布测试框架：六维上线门禁、真机分层与自动化分工清单",
+      "link": "https://perrinyong.com/notes/mobile-game-release-testing-framework/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77512",
+      "title": "微信小游戏与小程序架构对比：运行时模型与 WebGL 适配边界",
+      "link": "https://perrinyong.com/notes/wechat-minigame-vs-miniprogram-framework-diff/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77513",
+      "title": "纹理滤波与采样原理详解：双线性、三线性、Mipmap 与各向异性过滤",
+      "link": "https://perrinyong.com/notes/texture-filtering-techniques/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77514",
       "title": "虚拟内存与物理内存的区别与联系：分页映射、缺页中断与 Swap",
       "link": "https://perrinyong.com/notes/virtual-vs-physical-memory/",
@@ -34,150 +178,6 @@
       "id": "77517",
       "title": "游戏研发中的 DevOps 与 CI/CD：敏捷协作、持续交付边界与质量门禁",
       "link": "https://perrinyong.com/notes/devops-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77518",
-      "title": "友链与星图邻居",
-      "link": "https://perrinyong.com/notes/friends/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77519",
-      "title": "桌面应用与 Python GUI 框架选型：PySide6 与 PyQt 商用许可对比",
-      "link": "https://perrinyong.com/notes/desktop-app-tech-stack-selection/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77520",
-      "title": "字符编码基础与 C# 子进程输出乱码排查：UTF-8、GBK 代码页与 StandardOutputEncoding",
-      "link": "https://perrinyong.com/notes/string-encoding-basics/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77521",
-      "title": "Airtest 与 Poco 底层架构剖析：UIObjectProxy 惰性求值、JSON-RPC 与 Unity SDK 扩展",
-      "link": "https://perrinyong.com/notes/airtest-poco-architecture-internals/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77522",
-      "title": "Airtest 与 Poco 游戏自动化测试指南：图像识别与控件树选型架构",
-      "link": "https://perrinyong.com/notes/airtest-project-knowledge-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77523",
-      "title": "Android 应用启动流程：ATMS/AMS、Zygote Fork 与 ActivityThread",
-      "link": "https://perrinyong.com/notes/android-application-launch-process/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77524",
-      "title": "Android 应用签名与 CI 密钥管理：zipalign、apksigner 与 AAB",
-      "link": "https://perrinyong.com/notes/android-app-signing-key-management/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77525",
-      "title": "Android 游戏自动化测试：ADB Shell、Monkey 压测与 Logcat 排障",
-      "link": "https://perrinyong.com/notes/android-game-automation-adb-monkey-log/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77526",
-      "title": "Android ART、Dalvik 与 JVM 对比：DEX 构建、混合编译与 JNI 原生边界",
-      "link": "https://perrinyong.com/notes/android-app-runtime-environment/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77527",
-      "title": "Android JAR、AAR 与 DEX 格式对比：归档结构、D8 编译与本地依赖陷阱",
-      "link": "https://perrinyong.com/notes/android-jar-aar/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77528",
-      "title": "Android Native PLT Hook 原理与实战：GOT 重定位偏移计算、页权限与 xHook",
-      "link": "https://perrinyong.com/notes/native-hook-plt-hook/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77529",
-      "title": "Android OS 启动流程：内核、Init、Zygote 与 SystemServer",
-      "link": "https://perrinyong.com/notes/android-os-boot-sequence/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77530",
-      "title": "Android PSS 内存与 dumpsys meminfo：Unity 内存组成与排查方法",
-      "link": "https://perrinyong.com/notes/android-pss-memory-analysis/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77531",
-      "title": "C/C++ 函数调用栈帧原理：EBP/ESP 压栈过程与调用约定对比",
-      "link": "https://perrinyong.com/notes/cpp-function-call-stack-mechanism/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77532",
-      "title": "C/C++ 进程内存布局与存储期详解：栈、堆、.bss 与内存对齐",
-      "link": "https://perrinyong.com/notes/cpp-memory-model/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77533",
-      "title": "C/C++ 内存与系统编程陷阱：sigaction 生命周期、C 字符串与 malloc/calloc",
-      "link": "https://perrinyong.com/notes/cpp-programming-pitfalls/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
