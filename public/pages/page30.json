@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77531",
+      "title": "C/C++ 函数调用栈帧原理：EBP/ESP 压栈过程与调用约定对比",
+      "link": "https://perrinyong.com/notes/cpp-function-call-stack-mechanism/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77532",
+      "title": "C/C++ 进程内存布局与存储期详解：栈、堆、.bss 与内存对齐",
+      "link": "https://perrinyong.com/notes/cpp-memory-model/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77533",
+      "title": "C/C++ 内存与系统编程陷阱：sigaction 生命周期、C 字符串与 malloc/calloc",
+      "link": "https://perrinyong.com/notes/cpp-programming-pitfalls/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77534",
+      "title": "C/C++ 项目构建全解：Makefile、现代 CMake 目标依赖与 Android NDK 配置",
+      "link": "https://perrinyong.com/notes/c-project-build-makefile-cmake/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77535",
       "title": "C/C++ 字符串指针传参与内存分配陷阱：char* 值传递、二级指针与悬垂指针",
       "link": "https://perrinyong.com/notes/cpp-string-pointer-param-memory-allocation/",
@@ -142,42 +178,6 @@
       "id": "77550",
       "title": "C++ 构造、虚析构与生命周期规则：非虚构造、多态删除 UB 与局部指针返回",
       "link": "https://perrinyong.com/notes/cpp-faq-and-notes/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77551",
-      "title": "C++ 内置数组与 std::array 对比：零开销布局、指针退化与边界检查",
-      "link": "https://perrinyong.com/notes/cpp-builtin-array-vs-std-array/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77552",
-      "title": "C++ 虚函数与多态原理：vptr/vtable 内存布局与分派规则",
-      "link": "https://perrinyong.com/notes/cpp-virtual-function-polymorphism/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77553",
-      "title": "C++ 主流工具链对比与演进：GCC、Clang/LLVM 与 MSVC 的架构、LTO 及 ABI 边界",
-      "link": "https://perrinyong.com/notes/cpp-toolchain-history/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77554",
-      "title": "C++ cpp-httplib 使用指南：客户端、服务端、Multipart 与流式传输",
-      "link": "https://perrinyong.com/notes/cpp-httplib-usage-guide/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

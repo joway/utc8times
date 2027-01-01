@@ -4,6 +4,42 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77482",
+      "title": "Unity Cubemap 与 Skybox 实现详解：六面体、全景图配置与接缝排查",
+      "link": "https://perrinyong.com/notes/unity-cubemap-skybox/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77483",
+      "title": "Unity Material、Texture、Map 与 Shader 区别详解：职责边界、sRGB 与着色绑定",
+      "link": "https://perrinyong.com/notes/unity-map-material-texture-relationship/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77484",
+      "title": "Unity OnValidate、Gizmos 与组件 enabled 详解：触发边界与 SetActive 区别",
+      "link": "https://perrinyong.com/notes/unity-tips-and-tools/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77485",
+      "title": "Unix/Linux Shell 脚本基础：Shebang、source 作用域与文件权限",
+      "link": "https://perrinyong.com/notes/shell-unix-scripting-basics/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77486",
       "title": "Webhook 原理与实战指南：HTTP 事件回调、HMAC 验签与 curl 调试",
       "link": "https://perrinyong.com/notes/webhook-basics/",
@@ -146,42 +182,6 @@
       "blogname": "Mereith's Blog",
       "createdat": "2026-12-25T22:10:26.000Z",
       "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77232",
-      "title": "写在言泉输入法项目启动一周年 续",
-      "link": "https://nicrosoft.net/blog/2355/",
-      "rsslink": "https://nicrosoft.net/blog/feed/",
-      "blogname": "农码生涯 无酒无花",
-      "createdat": "2026-12-25T17:58:13.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "77233",
-      "title": "How I Run My Own Qwen4 at Home and Access It from Anywhere for Free",
-      "link": "https://garymeng.com/4000.html",
-      "rsslink": "https://garymeng.com/feed/",
-      "blogname": "Gary's Blog",
-      "createdat": "2026-12-25T16:59:49.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
-    },
-    {
-      "id": "78375",
-      "title": "公共生活与私人生活中的退出权",
-      "link": "https://stephenleng.com/cn/tui-chu-quan/",
-      "rsslink": "https://stephenleng.com/cn/feed/",
-      "blogname": "心的道理",
-      "createdat": "2026-12-25T16:47:59.000Z",
-      "crawledat": "2026-12-28T00:34:12.030Z"
-    },
-    {
-      "id": "77276",
-      "title": "查内控的人，自己没做内控",
-      "link": "https://lu.wiki/blog/2026-12-26-audit-ai-rules/",
-      "rsslink": "https://lu.wiki/feed.xml",
-      "blogname": "迷鹿 MiLu · Leo Lu",
-      "createdat": "2026-12-25T16:00:00.000Z",
-      "crawledat": "2026-12-25T18:19:44.606Z"
     }
   ]
 }
