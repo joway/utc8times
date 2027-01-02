@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77479",
+      "title": "TypeScript 与 JavaScript 编译机制详解：类型擦除、类降级与私有字段差异",
+      "link": "https://perrinyong.com/notes/javascript-typescript-overview/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77480",
+      "title": "Unity 引擎源码与内部实现排查指南：UnityCsReference、ILSpy/dnSpy 与 C++ 边界",
+      "link": "https://perrinyong.com/notes/unity-engine-research-tips/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77481",
+      "title": "Unity 主线程阻塞、脚本异常隔离与 IDisposable 非托管资源释放机制",
+      "link": "https://perrinyong.com/notes/unity-engine-architecture/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77482",
       "title": "Unity Cubemap 与 Skybox 实现详解：六面体、全景图配置与接缝排查",
       "link": "https://perrinyong.com/notes/unity-cubemap-skybox/",
@@ -154,33 +181,6 @@
       "rsslink": "https://www.seis-jun.xyz/atom.xml",
       "blogname": "seisamuse",
       "createdat": "2026-12-25T23:40:43.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77768",
-      "title": "AI 说测试通过了，然后呢？",
-      "link": "https://www.tortorse.com/archives/ai-says-tests-passed-now-what/",
-      "rsslink": "https://www.tortorse.com/atom.xml",
-      "blogname": "愆伏",
-      "createdat": "2026-12-25T23:08:57.000Z",
-      "crawledat": "2026-12-27T19:26:19.495Z"
-    },
-    {
-      "id": "77429",
-      "title": "群体智能的表现与泛化",
-      "link": "https://dreams.plus/blog/2026/0026-qun-ti-zhi-neng-de-fan-hua",
-      "rsslink": "https://dreams.plus/rss.xml",
-      "blogname": "但为君故",
-      "createdat": "2026-12-25T22:47:41.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77424",
-      "title": "给自己魔改了个 Mac 资源监控：极轻量宽屏驾驶舱版 AirStats",
-      "link": "https://www.mereith.com/post/211",
-      "rsslink": "https://www.mereith.com/feed.xml",
-      "blogname": "Mereith's Blog",
-      "createdat": "2026-12-25T22:10:26.000Z",
       "crawledat": "2026-12-26T00:53:55.279Z"
     }
   ]

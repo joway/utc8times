@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "78676",
+      "title": "5.5 分布式一致性ZooKeeper",
+      "link": "https://java4u.cn/algorithms/3823.html",
+      "rsslink": "https://java4u.cn/feed",
+      "blogname": "Java for You",
+      "createdat": "2026-12-26T00:32:17.000Z",
+      "crawledat": "2026-12-31T21:11:57.249Z"
+    },
+    {
+      "id": "78677",
+      "title": "手写的第一个 Java 应用程序，执行的时候发生了什么",
+      "link": "https://java4u.cn/java_base/3820.html",
+      "rsslink": "https://java4u.cn/feed",
+      "blogname": "Java for You",
+      "createdat": "2026-12-26T00:32:05.000Z",
+      "crawledat": "2026-12-31T21:11:57.249Z"
+    },
+    {
+      "id": "77441",
+      "title": "关明生《策略与领袖力的要诀》讲座笔记：阿里战略落地与 PDCA 绩效闭环",
+      "link": "https://perrinyong.com/notes/kwan-ming-sang-strategy-leadership/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-26T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77442",
       "title": "面向 C# 开发者的 JavaScript 迁移指南：类型陷阱、动态 this 与异步事件循环",
       "link": "https://perrinyong.com/notes/javascript-for-csharp-developers/",
@@ -151,33 +178,6 @@
       "id": "77458",
       "title": "C/C++ 静态链接库与动态链接库区别：.lib/.a 与 .dll/.so/.dylib 跨平台加载与 ABI 边界",
       "link": "https://perrinyong.com/notes/static-vs-dynamic-library/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77459",
-      "title": "C# 工厂模式详解：简单工厂、工厂方法与抽象工厂对比及代码示例",
-      "link": "https://perrinyong.com/notes/factory-pattern/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77460",
-      "title": "C# 核心类型系统与语言机制参考：值/引用类型、接口、委托与特性",
-      "link": "https://perrinyong.com/notes/csharp-fundamentals/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-26T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77461",
-      "title": "C++ STL 常用容器详解：std::stack、std::set 与 std::map 用法与陷阱",
-      "link": "https://perrinyong.com/notes/cpp-common-containers/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-26T00:00:00.000Z",

@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77648",
+      "title": "Unity GPU Instancing 详解：材质实例化、DrawMeshInstanced 与间接剔除",
+      "link": "https://perrinyong.com/notes/gpu-instancing-applications/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77649",
+      "title": "Unity Graphics Tier 与 Quality Level 详解：Shader 变体、画质分档与 URP 演进",
+      "link": "https://perrinyong.com/notes/unity-graphics-tier-quality-level/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77650",
+      "title": "Unity Graphics.DrawMesh、GL 与 RenderTexture：直接绘制与 MRT 接口详解",
+      "link": "https://perrinyong.com/notes/unity-graphics-api/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77651",
       "title": "Unity IL2CPP 原理剖析：AOT 编译管线、libil2cpp 运行时与常见误区",
       "link": "https://perrinyong.com/notes/unity-il2cpp/",
@@ -151,33 +178,6 @@
       "id": "77667",
       "title": "Unity Sprite Atlas 图集：延迟绑定、合批机制与 AB 分包策略",
       "link": "https://perrinyong.com/notes/unity-atlas-sprite-atlas/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77668",
-      "title": "Unity SpriteAtlasManager.atlasRequested：编辑器与启动期过早触发排障",
-      "link": "https://perrinyong.com/notes/uwa-answer-editor-loaded-texture-atlas-conflict/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77669",
-      "title": "Unity UGUI 动态列表项 Draw Call 优化：Canvas 深度合批与交叠边界",
-      "link": "https://perrinyong.com/notes/uwa-answer-ugui-dynamic-item-draw-call/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77670",
-      "title": "Unity UGUI 核心机制：Canvas 渲染模式、Canvas Scaler 适配公式与透明网格剔除",
-      "link": "https://perrinyong.com/notes/unity-ugui/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",

@@ -4,6 +4,33 @@
   "totalPages": 50,
   "items": [
     {
+      "id": "77568",
+      "title": "ELF DWARF 与 .eh_frame 详解：CFI/CFA 状态机与无帧指针栈回溯原理",
+      "link": "https://perrinyong.com/notes/elf-dwarf-format/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77569",
+      "title": "ELF PLT/GOT 重定位实战解析：readelf 与 objdump 逐地址追踪",
+      "link": "https://perrinyong.com/notes/example-main-program-elf/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
+      "id": "77570",
+      "title": "Emscripten C++ 编译到 Wasm 全流程：Clang、wasm-ld 与 Binaryen",
+      "link": "https://perrinyong.com/notes/emscripten-cpp-compile-workflow/",
+      "rsslink": "https://www.pystone.net/atom.xml",
+      "blogname": "石心 · 见林知识笔记",
+      "createdat": "2026-12-25T00:00:00.000Z",
+      "crawledat": "2026-12-26T00:53:55.279Z"
+    },
+    {
       "id": "77571",
       "title": "Emscripten emcc 编译选项详解：产物模式、C++ 符号导出与调试参数",
       "link": "https://perrinyong.com/notes/emscripten-cpp-to-wasm-mechanism/",
@@ -151,33 +178,6 @@
       "id": "77587",
       "title": "PCL GP3 贪婪投影三角化：算法原理、mu 与 search_radius 距离阈值",
       "link": "https://perrinyong.com/notes/gpt-conceptual-understanding/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77588",
-      "title": "PyQt 与 PySide6 QSS 选择器语法指南：动态属性刷新与样式加载",
-      "link": "https://perrinyong.com/notes/pyqt-qss-selector-syntax/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77589",
-      "title": "PySide6 多线程、信号槽与桌面 UI 模块化开发实践",
-      "link": "https://perrinyong.com/notes/python-qt-overview/",
-      "rsslink": "https://www.pystone.net/atom.xml",
-      "blogname": "石心 · 见林知识笔记",
-      "createdat": "2026-12-25T00:00:00.000Z",
-      "crawledat": "2026-12-26T00:53:55.279Z"
-    },
-    {
-      "id": "77590",
-      "title": "PySide6 与 PyQt .qrc 资源系统指南：pyside6-rcc 编译、图标与 QSS 路径",
-      "link": "https://perrinyong.com/notes/python-qt-resource-system/",
       "rsslink": "https://www.pystone.net/atom.xml",
       "blogname": "石心 · 见林知识笔记",
       "createdat": "2026-12-25T00:00:00.000Z",
